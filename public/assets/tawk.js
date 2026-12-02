@@ -6,10 +6,9 @@ var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
   var ready = false, wantOpen = false, fallbackTimer;
 
   // Open the chat window roughly centred above the launcher on wide screens (full width on phones).
-  function centreOffset() { return Math.max(0, Math.round((window.innerWidth - 370) / 2)); }
   Tawk_API.customStyle = { visibility: {
-    desktop: { position: 'bl', xOffset: centreOffset(), yOffset: 84 },
-    mobile: { position: 'bl', xOffset: 0, yOffset: 0 }
+    desktop: { position: 'br', xOffset: 24, yOffset: 84 },
+    mobile: { position: 'br', xOffset: 14, yOffset: 72 }
   } };
 
   function openChat() {
@@ -38,7 +37,7 @@ var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
       // If tawk.to cannot load (blocked network or ad-blocker), fall back to WhatsApp after a few seconds.
       clearTimeout(fallbackTimer);
       fallbackTimer = setTimeout(function () {
-        if (!ready) { launcher.removeAttribute('aria-busy'); wantOpen = false; window.open('/whatsapp', '_blank', 'noopener'); }
+        if (!ready) { launcher.removeAttribute('aria-busy'); wantOpen = false; window.open('https://wa.me/14062315371?text=Hello%20Ultimate%20Hacker%20Jerry%2C%20I%27d%20like%20to%20make%20an%20enquiry.', '_blank', 'noopener'); }
       }, 8000);
     });
   }
