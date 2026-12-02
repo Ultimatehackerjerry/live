@@ -5,6 +5,7 @@ import { thirdFiveBlogArticles } from './blog-third-five.js';
 import { fourthFiveBlogArticles } from './blog-fourth-five.js';
 import { fifthFiveBlogArticles } from './blog-fifth-five.js';
 import { sixthFiveBlogArticles } from './blog-sixth-five.js';
+import { seventhFiveBlogArticles } from './blog-seventh-five.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -136,6 +137,7 @@ export const blog = blogTopics.map(([title, action], position) => {
   if (position >= 15 && position < 20) return fourthFiveBlogArticles[position - 15];
   if (position >= 20 && position < 25) return fifthFiveBlogArticles[position - 20];
   if (position >= 25 && position < 30) return sixthFiveBlogArticles[position - 25];
+  if (position >= 30 && position < 35) return seventhFiveBlogArticles[position - 30];
   const group = collections[[17, 18, 30, 37, 38, 39].includes(position) ? 3 : ([19, 20, 21, 22, 23, 43].includes(position) ? 4 : ([16, 24, 25, 26, 27, 28, 29, 35, 40, 41, 42, 45, 47, 48].includes(position) ? 0 : 2))];
   return { slug: slugify(title), title, summary: action, kind: 'Field Notes', sections: [
     ['Start here', action],
