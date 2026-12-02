@@ -172,3 +172,18 @@ body{background:linear-gradient(180deg,#fffdf6 0%,#fff6dc 55%,#ffffff 100%) fixe
 :where(.service-card,.article-card,.collection-links a,.related,.form-block):hover{scale:1.03;box-shadow:0 14px 34px #c9922a33}
 :where(.form-block,.entry-form,.chat-panel,.related):hover :where(p,label,h2,h3){scale:1.02}
 @media(prefers-reduced-motion:reduce){*:hover{scale:none!important}}
+
+/* GitHub Pages floating controls: WhatsApp left, local chatbot centre, Tawk.to right */
+.float.whatsapp{left:24px;right:auto;background:#208846;color:#fff}
+.float.chat-toggle{left:50%;right:auto;transform:translateX(-50%);background:var(--gold);color:#20170b}
+.float.chat-toggle:hover{transform:translate(-50%,-3px)}
+.float.livechat{left:auto;right:24px;transform:none}
+.float.livechat:hover{transform:translateY(-3px)}
+.chat-panel{left:50%;right:auto;transform:translateX(-50%);bottom:88px}
+@media(max-width:680px){
+ .float.whatsapp{left:14px;right:auto}
+ .float.chat-toggle{left:50%;right:auto}
+ .float.livechat{left:auto;right:14px}
+ .chat-panel{left:50%;right:auto;transform:translateX(-50%);width:min(360px,calc(100% - 28px))}
+}
+@media(max-width:370px){.float{width:44px;height:44px}.livechat{padding:0 11px;font-size:12px}}
