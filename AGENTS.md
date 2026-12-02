@@ -1,0 +1,10 @@
+# Project guide
+
+- This is a Netlify Server project without a framework. `netlify/server/index.ts` owns page and API routing. `netlify/server/views.js` renders markup; do not add a catch-all rewrite that prevents server routing.
+- `public/assets/` contains first-party SVG artwork, site styles and browser interactions. Keep pages usable with normal links and native form submissions; use client JavaScript to enhance those flows. Escape all untrusted values in rendered HTML and use `textContent` for untrusted text in the browser.
+- `netlify/server/editorial.js` builds stable article slugs from editorial angles and sector scenarios. `netlify/server/guidance.js` provides one specific recommendation per angle in the same order. Keep the five 500-guide collections distinct and retain 50 editorial blog entries. Do not pass evergreen explainers off as dated news.
+- `db/schema.ts` and `db/index.ts` define the Drizzle schema and Netlify Database client. Include a generated migration with any schema change. Unpublished posts and comments must never be returned by public queries. Leads are private; only visitors’ chosen display names and approved content are public.
+- `netlify/server/support.js` uses AI solely to classify general support questions. Keep the bounded replies, no model-driven tools or actions, and collect quote fields separately from model input. Keep the guidance defensive, within documented authorisation, and realistic about investigation outcomes.
+- Use UK spelling in business copy, keep shared navigation and floating buttons in the layout, and retain the brand spelling Ultimate Hacker Jerry.
+- Quote enquiries are saved to the database, then `netlify/server/notify.js` forwards them server-side to the Netlify Form `case-enquiry` (skeleton in `public/__forms.html`, excluded from server routing) so Netlify emails them via submission notifications. Keep field names in the skeleton identical to the forwarded fields. Resend is optional when `RESEND_API_KEY` is set.
+- The theme is gold and white (variables at the top of `site.css`); the hover "bubble" effect uses the CSS `scale` property so it never overrides existing `transform` values.

@@ -1,0 +1,133 @@
+import { guidance } from './guidance.js';
+
+export const collections = [
+  { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
+  { slug: 'news', name: 'News', icon: 'news', intro: 'Security briefings on recurring risks, defensive decisions and investigation readiness. These are evergreen explainers, not breaking-news reports.', approach: 'We translate security developments into questions you can ask of your own controls, reports and service providers. Any technical verification stays within separately agreed written scope.', outcome: 'A short decision brief with priorities, owners and questions that need verification.' },
+  { slug: 'hire-a-hacker', name: 'Hire A Hacker', icon: 'terminal', intro: 'How to commission authorised ethical hacking, define a safe scope and get findings your team can fix.', approach: 'We agree the assets, permissions, testing window, excluded activities and stop conditions before work. We focus on defensible observations, remediation and optional verification after fixes.', outcome: 'An agreed scope, a risk-ranked report and a practical remediation or retest plan.' },
+  { slug: 'asset-tracing', name: 'Asset Tracing', icon: 'layers', intro: 'Lawful tracing guides for reconciling records, recording asset movements and briefing advisers.', approach: 'We organise client-provided records and lawful public sources into a timeline. We record identifiers and conflicting information without assuming that a reference proves someone owns or controls an asset.', outcome: 'A traceable record map and an evidence summary to support discussions with qualified advisers.' },
+  { slug: 'crypto-investigations', name: 'Crypto Investigations', icon: 'coin', intro: 'Blockchain evidence, cryptocurrency tracing, fraud documentation and realistic recovery expectations.', approach: 'We compare public on-chain records with information you are authorised to provide. We use transaction references rather than passwords or seed phrases and document the difference between observed movements and attribution hypotheses.', outcome: 'A transaction chronology and documented observations. Tracing does not guarantee attribution or recovery.' },
+];
+
+const scenarios = `
+Small businesses|limited response capacity and a single point of contact
+Retail teams|order records and payment-provider handoffs
+Charities|donor confidentiality and volunteer account access
+Financial operations|approval trails and separation of duties
+Manufacturers|uptime constraints and segmented operational systems
+Logistics teams|third-party portals and shipment documentation
+Healthcare organisations|sensitive records and business continuity
+Schools|safeguarding obligations and restricted records
+SaaS providers|customer tenancy and shared infrastructure
+Professional practices|client confidentiality and privileged material
+Property managers|payment instructions and contractor accounts
+Creative agencies|temporary collaborators and client-owned assets
+Online marketplaces|seller identity records and disputed orders
+Membership organisations|member privacy and role changes
+Hospitality teams|seasonal staff and separately managed payment systems
+Remote-first teams|device custody and identity-provider logs
+Startups|fast-changing ownership and informal approval processes
+Acquisition teams|transfer documentation and newly inherited access
+Procurement teams|supplier verification and exceptions to approval rules
+Accountancy teams|reconciliation and retention of supporting records
+Cloud operations|shared responsibility and administrative visibility
+Customer support teams|identity checks and escalation transcripts
+Legal operations|evidence provenance and review boundaries
+Executive teams|decision authority and briefing requirements
+Community organisations|limited budgets and proportionate record collection
+`.trim().split('\n').map((line) => line.split('|'));
+
+const angles = {
+  'private-investigator': `Record preservation|Evidence provenance|Incident chronologies|Access review boundaries|Disputed communications|Witness account reconciliation|Case intake questions|Document authenticity|Sensitive information handling|Lawful public-source research|Duplicate evidence|Missing records|Chain of custody|Internal escalation|Cross-team handoffs|Investigation closure|Conflicting timestamps|Report readability|Third-party record requests|Separating fact from inference`,
+  news: `What access governance changes mean|Security review priorities|Reporting suspicious activity|Supplier assurance questions|Incident readiness briefings|Evidence retention trade-offs|Secure defaults to review|Monitoring coverage gaps|Identity lifecycle practices|Security ownership changes|Preparing an executive briefing|Assessing a vendor announcement|Handling an ambiguous alert|Measuring remediation progress|Reviewing new service exposure|Reducing unnecessary access|Lessons for response exercises|Planning a security budget|Preparing for a policy review|Understanding breach uncertainty`,
+  'hire-a-hacker': `Scoping a vulnerability assessment|Authorising web application testing|Planning an endpoint review|Assessing network boundaries|Checking configuration baselines|Designing a consent-based awareness review|Planning a safe test window|Confirming asset ownership|Prioritising findings|Commissioning a retest|Getting permission for cloud systems|Defining stop conditions|Choosing a test environment|Setting reporting expectations|Protecting test data|Managing vendor exclusions|Reviewing privileged access|Comparing testing and threat modelling|Coordinating a remediation workshop|Estimating a testing engagement`,
+  'asset-tracing': `Mapping ownership records|Reconstructing transfer timelines|Reconciling duplicate references|Reviewing ambiguous asset identifiers|Recording provenance|Organising asset registers|Preparing a counsel briefing|Documenting disputed instructions|Prioritising records for review|Flagging inconsistent dates|Reviewing payment references|Comparing authorised source records|Planning cross-border referrals|Documenting evidence gaps|Retaining original documents|Recording changes of control|Understanding attribution limits|Defining a tracing scope|Separating asset and payment trails|Preparing a tracing handover`,
+  'crypto-investigations': `Recording transaction identifiers|Distinguishing assets and networks|Reconciling exchange statements|Reading timestamp differences|Documenting suspicious transfers|Preparing a provider report|Preserving wallet evidence safely|Understanding attribution limits|Distinguishing observed and inferred activity|Documenting disputed deposits|Checking duplicate transaction reports|Handling missing transaction references|Reviewing transaction fees in records|Organising a multi-network timeline|Capturing transfer confirmations|Recognising recovery scams|Understanding custodial handoffs|Preparing records for counsel|Scoping an on-chain review|Reporting the limits of recovery`,
+};
+
+const lenses = [
+  ['Define the decision', 'Write down what outcome would change your next decision, who can authorise the work and which systems or records are excluded.'],
+  ['Record the baseline', 'Keep a dated inventory of relevant accounts or records, their custodians and the policies that governed them at the time.'],
+  ['Track the evidence', 'Keep originals separate from working copies and record when and from whom each item was received. Flag information that could not be independently checked.'],
+  ['Coordinate the handoff', 'Identify a named owner for the next decision and agree what can be shared, with whom, and through which approved channel.'],
+  ['Verify the outcome', 'Agree in advance what would count as enough supporting evidence or an effective fix. Record unresolved questions rather than closing them by assumption.'],
+];
+
+function slugify(text) {
+  return text.toLowerCase().replace(/[^a-z\d]+/g, '-').replace(/^-|-$/g, '');
+}
+
+const blogTopics = `
+What written authorisation should cover|List the systems, owners, working hours and activities excluded from the agreement.
+Reading a penetration test report|Ask for the affected asset, business impact, proposed owner and criteria for closure.
+When a vulnerability scan falls short|Check whether the problem depends on business context, access rules or a process a scanner cannot see.
+What to ask before a retest|Record which fixes shipped, whether the original scope still applies and how exceptions should be reported.
+Choosing a safe test window|Identify maintenance conflicts and name someone who can halt the engagement.
+Building a security asset inventory|Record the owner, service purpose, environment and last review date for each asset.
+Checking inherited cloud access|Review administrator assignments, service accounts and unmanaged exceptions before accepting the handover.
+Reviewing access after a member leaves|Tie account closure to a named owner and keep a record of the completion date.
+Why least privilege helps teams|Compare a role’s permissions to the actions its users actually need to perform.
+Running a configuration review|Compare the agreed baseline to documented settings and record exceptions separately from defects.
+Preparing for a web application review|Gather role definitions, fictional test accounts and ownership approvals before sharing the scope.
+What to document about third-party access|Identify vendors, access expiry, points of contact and offboarding responsibilities.
+Choosing evidence for a board briefing|Use verified observations and distinguish remaining uncertainty from decisions that need immediate attention.
+Where threat modelling fits|Start by mapping sensitive records, their users and the places where responsibilities change hands.
+Deciding what to log|Identify which decisions require a reliable audit trail and name an owner for retention.
+Making incident exercises useful|Choose one plausible scenario and record action owners instead of grading participants.
+Keeping an incident chronology|Use consistent time zones and label estimates differently from recorded timestamps.
+What to preserve after a suspicious payment|Retain original correspondence, payment references and the time you contacted your provider.
+How to speak to your bank about a disputed transfer|Prepare the amount, date, reference and relevant correspondence for the provider’s approved channel.
+Avoiding a second loss after a scam|Reject requests for seed phrases or additional payments tied to a guaranteed recovery.
+Understanding transaction hashes|Treat a hash as a network-specific reference and record which chain it belongs to.
+Why a wallet address is not an identity|Separate the public transaction reference from the evidence connecting an address to a person or organisation.
+Preparing an exchange support request|Collect references from the exchange’s own records and use its independently verified support channel.
+Handling a missing confirmation|Keep the expected amount, network and date together and avoid assuming that an unconfirmed record proves a loss.
+Making sense of time zones in evidence|Preserve source timestamps and add a separate normalised time for comparison.
+Keeping sensitive information out of public reports|Prepare a separate summary and leave personal details in restricted source records.
+What chain of custody shows|Record who collected an item, where it was stored and each transfer of responsibility.
+When to involve counsel|Identify confidentiality, jurisdiction or disclosure questions for a qualified professional before broadening the case.
+Building a case file without overcollecting|Write down the question each requested record helps answer before collecting it.
+Comparing two versions of a record|Keep both originals and note the origin of each before summarising differences.
+Checking supplier payment changes|Verify new instructions via an independently established contact channel.
+Creating a remediation register|Give every finding an owner, target date and a specific verification step.
+What a security exception should say|Record the reason, accountable owner, compensating controls and expiry date.
+Planning a security handover|List assets still without owners and risks requiring explicit acceptance.
+Reviewing endpoint responsibilities|Clarify who deploys updates, checks coverage and responds when devices stop reporting.
+Supporting a remote incident response|Agree on decision authority and use a communication channel unaffected by the incident.
+How to scope a staff awareness review|Agree safeguards for consent, confidentiality and support for participants before the exercise.
+Keeping contact notes safe|Avoid unnecessary account details and store notes where only the case team can access them.
+Preparing a lawful asset trace|Gather the records you are entitled to disclose and define which asset or payment is in scope.
+Comparing competing asset references|Record the identifiers, date and source of each match rather than declaring them equivalent.
+Reading an investigation conclusion|Look for supporting observations, competing explanations and any caveats about missing material.
+Why evidence provenance matters|Document how each record reached you and avoid assigning the same weight to originals and summaries.
+Asking for defensible triage|Separate the urgent safety decisions from the questions that can wait for a full review.
+Setting expectations for cryptocurrency recovery|Distinguish observing a transfer from having authority and a viable route to reverse or recover it.
+Planning follow-up after containment|Identify what would demonstrate that controls have improved and what still needs independent review.
+Handling security alerts with limited context|Preserve the initial report before deciding whether it represents known activity or a new issue.
+Checking the boundaries of a consultant brief|Ask whether the organisation has authority over each asset and whether third parties are excluded.
+Writing a fact-based executive summary|State what happened, what you can verify and what decision you need next.
+Knowing when to close a case|Record unresolved questions, retention requirements and the reason further work is not proportionate.
+Choosing an independent security partner|Ask for a written scope, a sample deliverable structure and realistic language about outcomes.
+`.trim().split('\n').map((line) => line.split('|'));
+
+export const library = new Map(collections.map((group) => [group.slug,
+  angles[group.slug].split('|').flatMap((angle, angleIndex) => scenarios.map(([scenario, risk], scenarioIndex) => {
+    const [heading, action] = lenses[(angleIndex + scenarioIndex) % lenses.length];
+    const firstStep = guidance[group.slug].trim().split('\n')[angleIndex];
+    const title = `${angle} for ${scenario.toLowerCase()}`;
+    return { slug: slugify(title), title, summary: `A practical look at ${risk} when ${scenario.toLowerCase()} need to make an informed decision.`, kind: group.name, sections: [
+      ['The issue to address', `For ${scenario.toLowerCase()}, this topic needs to account for ${risk}. ${firstStep}`],
+      [heading, action],
+      ['How we can assist', `${group.approach} For this engagement, ask your internal owner to identify how ${risk} could affect what we are allowed to review.`],
+      ['Why choose us', `We agree the boundaries up front, work from evidence and explain where certainty ends. What you can expect: ${group.outcome}`],
+    ] };
+  }))]));
+
+export const blog = blogTopics.map(([title, action], position) => {
+  const group = collections[[17, 18, 30, 37, 38, 39].includes(position) ? 3 : ([19, 20, 21, 22, 23, 43].includes(position) ? 4 : ([16, 24, 25, 26, 27, 28, 29, 35, 40, 41, 42, 45, 47, 48].includes(position) ? 0 : 2))];
+  return { slug: slugify(title), title, summary: action, kind: 'Field Notes', sections: [
+    ['Start here', action],
+    ['What to bring to a review', 'Bring the records you are allowed to share, the decision you need to make and the name of the person responsible for approving any work. Leave credentials and unrelated personal records out of initial discussions.'],
+    ['How we can help', group.approach],
+    ['What to expect', group.outcome],
+  ] };
+});
