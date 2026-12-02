@@ -42,6 +42,10 @@ export const seventhFiveBlogArticles = [
       [
         "A defensible payment-control outcome",
         "A well-run supplier change process can show what was requested, how the request was verified, who authorised it and when the record changed. It should also show what happened when verification was unavailable. These records help finance teams explain a decision, support an internal review and provide accurate information to a bank or adviser if a payment is disputed. They do not guarantee that fraud will be prevented, and they cannot replace a bank's own controls or professional advice. They do, however, reduce dependence on informal trust and make exceptions visible. Keep the procedure current, test it with realistic scenarios and revise it when supplier systems or payment responsibilities change."
+      ],
+      [
+        "A short verification checklist",
+        "Before releasing a payment, confirm that the change request is preserved, the verification route came from an existing trusted record, the supplier contact independently confirmed the instruction and the required approver reviewed the evidence. Confirm that the master record was changed by an authorised person and that the payment file uses the approved details. If any step is incomplete, keep the previous verified instruction in place and escalate. After the payment, reconcile the transaction against the approved supplier record and retain the reference in the restricted finance system. This checklist should support the procedure, not replace judgement when warning signs or conflicting information arise. Review it with finance staff and test it against realistic supplier-change scenarios."
       ]
     ]
   },
@@ -88,6 +92,10 @@ export const seventhFiveBlogArticles = [
       [
         "Keep the register useful over time",
         "A register should be reviewed at a defined cadence and whenever a major incident, system change or new assessment materially changes the risk picture. Remove duplicates carefully, preserve references to the records they replaced and archive closed items according to policy. Check that owners still hold the relevant roles and that accepted-risk decisions have not expired unnoticed. Use a consistent vocabulary for statuses, such as open, planned, in progress, awaiting verification, accepted and closed. A simple, maintained register is more valuable than a sophisticated dashboard with unreliable data. Its purpose is to turn findings into accountable action and to make the evidence for each decision easy to locate."
+      ],
+      [
+        "Use the register in routine governance",
+        "Review the register at a regular operational meeting and use it to resolve blockers, not merely to read out status colours. Ask owners to bring evidence for items marked complete and explain what changed since the previous review. Escalate repeated deadline extensions, dependencies without owners and exceptions approaching expiry. When a finding affects several systems, decide whether one coordinated action or separate asset-specific tasks will produce clearer accountability. Keep meeting decisions linked to the relevant register entries and update the record promptly. Periodically compare the register with assessment reports and ticketing systems to identify omissions. This routine makes the register a dependable management record rather than a snapshot prepared only for an audit."
       ]
     ]
   },
@@ -134,6 +142,10 @@ export const seventhFiveBlogArticles = [
       [
         "A complete exception supports a defensible decision",
         "A strong record states what is different, why it is necessary, what risk remains, which safeguards apply, who approved it and when it must be reconsidered. It gives implementers clear instructions and gives reviewers evidence to test. It also makes clear that acceptance is limited to the documented scope and does not grant permission to ignore unrelated controls. If the business cannot explain the exposure or name an accountable owner, the request is not ready for approval. Treat exceptions as controlled decisions with an end point, not as shortcuts around governance. That approach preserves operational flexibility while keeping responsibility visible."
+      ],
+      [
+        "Do not let renewal become automatic",
+        "A renewal request should explain what has changed since the original approval, whether compensating controls operated as intended and why the permanent fix remains incomplete. Reassess the current threat, business impact and scope rather than copying the previous risk statement. The original approver may have changed roles, so confirm that the new decision-maker has authority to accept the exposure. Where the risk has increased or the safeguards failed, consider rejecting the renewal and requiring a safer operating arrangement. Keep the old approval and the new decision linked but distinct. This creates a history of how the organisation's understanding evolved and prevents a temporary exception from surviving indefinitely through administrative repetition."
       ]
     ]
   },
@@ -180,6 +192,10 @@ export const seventhFiveBlogArticles = [
       [
         "Close the handover with evidence",
         "The final record should identify the scope, effective date, outgoing and incoming owners, assets transferred, access changes, open risks, missing information and agreed follow-up actions. Record acceptance by the authorised receiving owner and any conditions that remain. Schedule a post-transfer review to check that monitoring, backups, support routes and escalation processes function as expected. If an incident or service failure occurs during the transition, preserve the relevant handover records as part of the chronology. A clear handover cannot remove every operational risk, but it can show who was responsible, what information was available and which issues were knowingly left open."
+      ],
+      [
+        "Confirm practical readiness after transfer",
+        "The receiving owner should confirm that routine work can be performed without relying on undocumented knowledge held by the outgoing team. That may include locating the authoritative inventory, accessing approved monitoring, finding the current escalation contacts and understanding how changes are authorised. Ask the receiving team to explain what it would do if a critical alert arrived or a supplier access request needed urgent review. Record any gaps as actions with owners and dates. Do not interpret a successful walkthrough as proof that every control is effective; it is evidence that the team understands the documented process. Follow up after the first operating cycle to check whether the arrangements work under normal conditions."
       ]
     ]
   },
@@ -226,6 +242,10 @@ export const seventhFiveBlogArticles = [
       [
         "Review responsibilities when the environment changes",
         "Revisit the responsibility map when the organisation adopts a new device platform, changes suppliers, introduces remote work, acquires another business or supports a new class of operational equipment. Confirm that ownership, contracts, monitoring and incident procedures still match the environment. Include the endpoint responsibilities in staff onboarding, supplier onboarding and service handover documentation. Retain the approval record and note unresolved gaps with owners and dates. A clear endpoint model does not require one team to do everything. It requires every important activity to have an accountable owner, a defined boundary and evidence that the work is being performed."
+      ],
+      [
+        "Include lifecycle events in the responsibility map",
+        "Document who is responsible when a device is issued, reassigned, repaired, lost, returned, retired or transferred to another owner. These lifecycle events often create gaps: a returned laptop may retain data, a replacement may not yet be enrolled, or a contractor's device may continue to access a service after the contract ends. Define the approval and evidence required at each stage. Include asset disposal and secure data removal in the process, using approved methods appropriate to the device and information classification. Confirm that asset records, identity permissions and management tools are updated together. A lifecycle view helps teams see endpoint security as an ongoing responsibility rather than a one-time deployment task."
       ]
     ]
   }
