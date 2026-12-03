@@ -1192,6 +1192,28 @@ library.set('asset-tracing', [
   ...library.get('asset-tracing').slice(300)
 ]);
 
+
+const assetTracingFourthHundred = library.get('asset-tracing').slice(300, 400).map((item,index) => {
+  const article = assetTracingLongFormArticle(item,index+300);
+  const audience = item.audience || item.scenario || 'the review team';
+  const subject = item.topic || item.title;
+  article.sections.push(
+    { heading: 'Separate asset records from payment records', body: `For ${subject}, an asset movement and a payment connected with that movement are related but distinct events. Record the asset's custody, location, registration or control separately from the money's payer, payee, account, value date and reference. A payment may relate to a deposit, loan, fee, refund, purchase price or unrelated obligation; proximity in time alone does not establish its purpose. Link the records only where an invoice, contract, instruction, ledger entry or other reliable source supports the connection. This separation helps ${audience} avoid treating a financial entry as conclusive proof that a particular asset changed hands.` },
+    { heading: 'Verify instructions and authority before relying on them', body: `An instruction to transfer, sell, release or re-register an asset should be assessed for authenticity, scope and authority. Preserve the original instruction and its delivery context, identify the person or system that issued it, and compare the signatory or approver with the authority records effective at that time. Check whether approval limits, joint-signature rules, delegated powers or subsequent amendments applied. A familiar email address or copied signature is not, by itself, proof of authority. Where the instruction is disputed, record the competing accounts without choosing one prematurely. ${audience} can then refer the specific authority question for appropriate legal or compliance review.` },
+    { heading: 'Trace custody and location as separate dimensions', body: `Physical possession, operational custody, registered title and beneficial interest may sit with different parties. Build a custody schedule that records who held or controlled the asset, the location or system in which it was recorded, the period involved and the evidence for each change. For movable property, distinguish a delivery note from proof of receipt or continued possession. For digital or account-based assets, distinguish access permissions from ownership evidence. Note temporary storage, agents, custodians and subcontractors where supported. This gives ${audience} a clearer view of the asset's path without assuming that every custodian became an owner.` },
+    { heading: 'Assess cross-border records with jurisdictional care', body: `When records span countries, identify the jurisdiction governing the register, contract, entity or transaction rather than assuming one country's rules answer every question. Record the original language, issuing authority, document date, retrieval method and any translation used. Keep the source document alongside a translation and flag terms that may not have an exact equivalent. Check whether names, dates, currencies, address formats and company identifiers have been normalised, preserving the originals for comparison. A record found in one jurisdiction may be incomplete or have a different evidential meaning elsewhere. ${audience} should route questions about recognition, disclosure, limitation periods and formal requests to qualified local advisers.` },
+    { heading: 'Maintain a defensible chain of handling', body: `For every important record, note who obtained it, when and how it was received, whether it is an original or copy, where it is stored and whether any conversion or annotation was made. Preserve file names, metadata and available verification information before creating working copies. Restrict access to people with a defined role and keep a log of exports or changes where proportionate. If a record is supplied by a third party, identify that source and any limits on permitted use. These handling notes allow ${audience} to explain how the material entered the review and help a later adviser assess whether further authentication is required.` }
+  );
+  article.description = `${item.title}: practical guidance on payment links, authorised instructions, custody, cross-border records and evidence handling.`;
+  article.summary = `Explains how ${audience.toLowerCase()} can distinguish payment and asset trails, test authority, map custody and preserve records for cross-border review.`;
+  return article;
+});
+library.set('asset-tracing', [
+  ...library.get('asset-tracing').slice(0,300),
+  ...assetTracingFourthHundred,
+  ...library.get('asset-tracing').slice(400)
+]);
+
 export const blog = blogTopics.map(([title, action], position) => {
   // Keep the established slugs while serving individually researched long-form copy.
   if (position < firstFiveBlogArticles.length) return firstFiveBlogArticles[position];
