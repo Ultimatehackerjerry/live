@@ -1022,6 +1022,52 @@ const hireAFirstFive = [
     evidence: 'network diagrams, asset criticality ratings, vendor restrictions, maintenance calendars, safety contacts and written exclusions for production systems',
     outcome: 'a staged assessment plan that keeps production boundaries explicit and gives engineering, IT and management separate actions'
   }
+  ,
+  {
+    audience: 'healthcare organisations', focus: 'sensitive patient information, clinical availability and continuity of care',
+    detail: 'Healthcare environments combine clinical applications, identity services, diagnostic systems, appointment platforms and suppliers that may process sensitive records. The scope must distinguish systems owned by the organisation from hosted services and connected clinical equipment. Clinical leadership, privacy staff, IT owners and the relevant supplier should agree what can be tested, when it can be tested and what must remain untouched.',
+    priority: 'patient safety, continuity of care and confidentiality of health information',
+    example: 'the public website, staff identity tenant, patient-facing appointment portal and a non-production clinical application populated with synthetic records',
+    risk: 'an intrusive check could interrupt access to clinical information, expose sensitive patient records or affect a supplier-managed system beyond the organisation’s authority',
+    evidence: 'data-flow diagrams, system-owner approvals, supplier testing terms, clinical change windows, privacy requirements and synthetic test accounts',
+    outcome: 'a carefully bounded assessment plan with clinical escalation contacts, explicit data safeguards and findings assigned to the correct service owners'
+  },
+  {
+    audience: 'schools', focus: 'safeguarding obligations, student privacy and term-time availability',
+    detail: 'Schools and education providers often depend on learning platforms, student information systems, staff accounts, parent portals and specialist safeguarding tools. Access may be shared across employees, temporary staff, contractors and authorised guardians. The assessment should use synthetic student records, respect safeguarding procedures and avoid testing that could disrupt teaching, examinations or essential communications.',
+    priority: 'student safeguarding, confidentiality of education records and dependable access to teaching services',
+    example: 'the school-owned website, staff identity controls, a test learning-management environment and a parent portal configured with fictional family accounts',
+    risk: 'poorly coordinated testing could expose student information, trigger safeguarding escalations or interrupt lessons and examination administration',
+    evidence: 'system inventories, role and guardian-access matrices, safeguarding escalation procedures, supplier permissions and the academic calendar',
+    outcome: 'a school-specific scope that protects student data, identifies who can approve each system and schedules checks around critical education activities'
+  },
+  {
+    audience: 'SaaS providers', focus: 'customer tenancy boundaries, shared infrastructure and service availability',
+    detail: 'A software-as-a-service provider operates a product in which customer data and permissions may share application code, infrastructure and operational tooling. Testing must establish tenant boundaries and verify that test identities cannot access another customer’s information. The provider should identify cloud and platform responsibilities, obtain any required provider approval and use dedicated test tenants populated with synthetic data.',
+    priority: 'tenant isolation, protection of customer information and reliable service operation',
+    example: 'the provider-owned application, dedicated test tenants, administrative control plane and approved staging environment, with cloud-provider infrastructure excluded unless separately authorised',
+    risk: 'an unclear test boundary could cross tenant isolation, expose another customer’s data or trigger provider controls against shared production infrastructure',
+    evidence: 'architecture and data-flow diagrams, tenant test plans, cloud-provider policies, staging parity notes, role matrices and written approval from service owners',
+    outcome: 'a repeatable assessment scope that tests agreed tenant controls without crossing customer boundaries or implying authority over the underlying cloud provider'
+  },
+  {
+    audience: 'professional practices', focus: 'client confidentiality, privileged material and matter-based access',
+    detail: 'Professional practices may hold confidential client files, privileged communications, financial records and matter-specific collaboration spaces. Access often depends on engagement teams, external counsel, consultants and document-management providers. The assessment should test permissions with fictional matters and designated test users, while preserving confidentiality and keeping actual client content outside proof material.',
+    priority: 'client confidentiality, integrity of matter records and controlled access to privileged information',
+    example: 'the practice-owned website, staff identity platform, document-management test workspace and a fictional client portal with no live matter files',
+    risk: 'testing with real client documents or uncontrolled accounts could disclose confidential material, compromise privilege or create uncertainty about who accessed a matter',
+    evidence: 'matter-access policies, role assignments, supplier agreements, retention rules, written client or provider approvals where needed and synthetic document sets',
+    outcome: 'a defensible report that separates technical access weaknesses from matter-governance issues and protects confidential client information throughout testing'
+  },
+  {
+    audience: 'property managers', focus: 'tenant privacy, payment instructions and contractor account access',
+    detail: 'Property managers coordinate tenant portals, maintenance contractors, building systems, rent records and payment instructions across multiple owners and service providers. The organisation may administer a platform without owning every connected building system or supplier account. Scope each property, portal and provider relationship separately, and use fictional tenant and payment records for validation.',
+    priority: 'tenant privacy, accurate payment administration and continuity of essential property services',
+    example: 'the management company’s website, staff identity tenant, a test resident portal and a sandbox maintenance-request workflow',
+    risk: 'an uncoordinated assessment could expose tenant records, generate misleading payment changes or interfere with building systems controlled by landlords or contractors',
+    evidence: 'property and platform ownership schedules, contractor permissions, payment workflow maps, role lists, building-system exclusions and approved test records',
+    outcome: 'a property-by-property scope that identifies authorised systems, protects tenant information and assigns remediation to the responsible manager or supplier'
+  }
 ];
 
 function hireAFirstFiveArticle(item, index) {
