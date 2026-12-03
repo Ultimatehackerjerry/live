@@ -1,3 +1,26 @@
+# GitHub Pages deployment
+
+This repository is set up to publish as a static website on GitHub Pages. No server, database or Netlify account is needed.
+
+## Publish it (one-time setup)
+1. Create a GitHub repository and push this project to the `main` branch.
+2. In the repository go to **Settings → Pages**. Under **Build and deployment → Source**, choose **GitHub Actions**.
+3. Open the **Actions** tab. The "Deploy to GitHub Pages" workflow builds the site and publishes it (about a minute). The address appears on the finished run and under Settings → Pages.
+4. After the first deploy, submit `<your site address>/sitemap.xml` in Google Search Console.
+
+The workflow works out your site address by itself (user site, project site or custom domain), so canonical links and sitemaps match wherever it is hosted. For a custom domain, add it under Settings → Pages.
+
+## Build it on your own computer (optional)
+With Node 22.6 or newer: `npm run build` writes the finished site to `dist/`. Set `SITE_URL=https://example.com` and, for a project site, `BASE_PATH=/repo-name` first.
+
+## What is different from the Netlify version
+- **Contact page:** the quote form is replaced by email and WhatsApp buttons.
+- **Community posts, comments and the AI chat assistant are removed** because they need a server and database. The tawk.to live-chat button still works.
+- **Article search** now runs in the browser.
+- **Retired URLs:** GitHub Pages cannot send real 301 redirects, so each of the 2,500 old guide addresses is a small page that redirects instantly and points search engines to the new guide.
+- Hub pages list all articles on one page instead of paginating.
+- The server code is still in `netlify/` if you ever go back to Netlify.
+
 # Ultimate Hacker Jerry
 
 A gold-and-black website for GreyHat Security’s UK cybersecurity, digital forensics and lawful tracing consultancy. It includes service and contact pages, five searchable libraries of 20 in-depth topic guides each (about 450-550 words of original text per guide, plus sector notes), 50 editorial blog posts, moderated community contributions and an AI-assisted support and quote intake.

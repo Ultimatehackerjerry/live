@@ -22,3 +22,8 @@ Core pages, blog, community/quote features, database, chat, styling and verifica
 
 ## Still to do (needs your expertise)
 The articles are general, practical guidance. Have a qualified person review them (especially the legal references and anything about UK law) and add your own case examples, service details and contact calls to action where you want them.
+
+## GitHub Pages version
+- `build-static.mjs` renders every page to plain HTML (166 pages, 100 unique guides, 50 blog posts), 2,502 redirect pages for retired URLs, `404.html`, `robots.txt` and sitemaps, then checks every internal link.
+- `.github/workflows/pages.yml` builds and deploys on every push to `main`.
+- `static/site.js` replaces the server-dependent script (menu and client-side search only).
