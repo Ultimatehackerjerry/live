@@ -6,7 +6,7 @@ export const email = 'ultimateHjerry@hackermail.com';
 // The WhatsApp number is only used server-side for the /whatsapp redirect; it is never printed in page markup.
 export const whatsappTarget = 'https://wa.me/14062315371?text=Hello%20Ultimate%20Hacker%20Jerry%2C%20I%27d%20like%20to%20make%20an%20enquiry.';
 export const whatsappPath = '/whatsapp';
-export const siteUrl = (typeof process !== 'undefined' && process.env?.SITE_URL ? process.env.SITE_URL : 'https://ultimatehackerjerry.netlify.app').replace(/\/+$/, '');
+export const siteUrl = (typeof process !== 'undefined' && process.env?.SITE_URL ? process.env.SITE_URL : 'https://ultimatehackerjerry.github.io/live').replace(/\/+$/, '');
 export const googleVerification = '988QyJFXDH-Qrf_a96feRNZPrwwtPdiJobY_UCrEk6I';
 export const homeTitle = 'Ultimate Hacker Jerry | UK Cybersecurity & Digital Forensics';
 export const services = [
