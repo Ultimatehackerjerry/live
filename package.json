@@ -2,12 +2,7 @@
   "name": "ultimate-hacker-jerry",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=24" },
-  "dependencies": {
-    "@netlify/database": "latest",
-    "@netlify/server": "latest",
-    "drizzle-orm": "beta",
-    "openai": "latest"
-  },
-  "devDependencies": { "drizzle-kit": "beta" }
+  "engines": {
+    "node": ">=24"
+  }
 }
