@@ -969,6 +969,131 @@ for (const [collectionSlug, items] of library) {
 }
 
 
+// First five Hire A Hacker guides: dedicated long-form, audience-specific editorial.
+const hireAFirstFive = [
+  {
+    audience: 'small businesses', focus: 'limited response capacity and a single point of contact',
+    detail: 'A small company may have one person coordinating its website, supplier relationships, employee devices and customer support. The assessment must fit around that reality: identify a primary contact and a deputy, agree how urgent questions will be handled, and avoid creating a reporting process that assumes a full-time security department.',
+    priority: 'continuity of the services that generate revenue and support customers',
+    example: 'a company website, its customer login, the cloud identity tenant and the managed service provider responsible for hosting',
+    risk: 'a test that interrupts a booking, sales or customer-support workflow can create immediate operational cost even when the underlying weakness is real',
+    evidence: 'a current asset list, hosting and supplier agreements, named system owners, an approved test window and a short escalation contact sheet',
+    outcome: 'a concise set of prioritised findings, each with a named owner, a realistic action and a verification method'
+  },
+  {
+    audience: 'retail teams', focus: 'order records and payment-provider handoffs',
+    detail: 'Retail environments often connect storefronts, inventory tools, fulfilment services, customer accounts and payment providers. These components may be operated by different organisations, and a merchant may control its own configuration without owning the provider infrastructure. The scope should map those handoffs and identify exactly which party can authorise each test.',
+    priority: 'protecting checkout availability, order integrity and the confidentiality of customer information',
+    example: 'the merchant-controlled storefront, staff administration portal, inventory integration and a sandbox payment workflow approved by the payment provider',
+    risk: 'an uncoordinated test can disrupt checkout, generate confusing test orders or touch a third-party payment environment outside the merchant’s authority',
+    evidence: 'a system ownership map, payment-provider testing instructions, fictional customer accounts, a sandbox plan and a list of operational contacts',
+    outcome: 'a risk-ranked report that distinguishes merchant-controlled weaknesses from provider dependencies and assigns the right party to each action'
+  },
+  {
+    audience: 'charities', focus: 'donor confidentiality and volunteer account access',
+    detail: 'Charities may rely on a small paid team, trustees, volunteers and external fundraising platforms. Access can change frequently as people join short campaigns or leave after an event. The assessment should recognise safeguarding responsibilities, donor expectations and the need to avoid collecting personal information that is not required to test a control.',
+    priority: 'maintaining donor trust while protecting fundraising, casework and volunteer systems',
+    example: 'the charity-owned website, donation administration roles, volunteer collaboration space and the identity controls protecting staff accounts',
+    risk: 'a broad test may expose donor records or create anxiety among volunteers if the purpose, safeguards and communication plan are not explained',
+    evidence: 'data-flow notes, role definitions, account lifecycle procedures, platform contracts and an approved set of synthetic test records',
+    outcome: 'a practical improvement plan that separates urgent access corrections from longer-term governance and supplier questions'
+  },
+  {
+    audience: 'financial operations teams', focus: 'approval trails and separation of duties',
+    detail: 'Financial workflows depend on clear authority, reliable audit records and separation between people who request, approve and execute sensitive changes. A technical assessment should not bypass financial controls or create live transactions. It should verify the security boundaries around authorised workflows using test records and pre-agreed scenarios.',
+    priority: 'preserving the integrity of approvals, payment instructions and records used for reconciliation',
+    example: 'the internal finance portal, role-based approval configuration, reporting interface and a non-production workflow using synthetic payment data',
+    risk: 'an ill-defined test could trigger a real payment, alter an approval record or make an ordinary control look like a security failure',
+    evidence: 'a process map, role matrix, change approvals, audit-log retention details and written confirmation that test transactions are disabled or isolated',
+    outcome: 'findings mapped to control owners, with clear separation between technical defects, process weaknesses and accepted business risks'
+  },
+  {
+    audience: 'manufacturers', focus: 'uptime constraints and segmented operational systems',
+    detail: 'Manufacturing environments may combine office technology with production networks, specialist equipment and systems that have strict availability or safety requirements. A test of business IT must not be assumed to include operational technology. Asset owners and plant operations staff need to approve boundaries, and any production-system review requires a separate safety-led plan.',
+    priority: 'protecting production availability, personnel safety and the integrity of operational information',
+    example: 'the corporate website, office identity services, approved engineering workstations and a separately identified production environment that remains excluded unless explicitly authorised',
+    risk: 'active probing of fragile or safety-related equipment can cause disruption, invalidate vendor support or affect a production process',
+    evidence: 'network diagrams, asset criticality ratings, vendor restrictions, maintenance calendars, safety contacts and written exclusions for production systems',
+    outcome: 'a staged assessment plan that keeps production boundaries explicit and gives engineering, IT and management separate actions'
+  }
+];
+
+function hireAFirstFiveArticle(item, index) {
+  const profile = hireAFirstFive[index];
+  const title = item.title;
+  const audience = profile.audience;
+  const sections = [
+    ['Why a precise scope matters', [
+      `A vulnerability assessment is a structured review of defined technology assets and the controls protecting them. It is not permission to explore every system connected to an organisation. For ${audience}, the useful starting point is a business question: what decision should the assessment help the organisation make? That may be whether a recently changed service has obvious weaknesses, whether access controls match current responsibilities, or whether a supplier-managed component creates an exposure that needs contractual attention. A clear question keeps the work proportionate and makes the final report easier to act on.`,
+      profile.detail
+    ]],
+    ['Set the business objective and success criteria', [
+      `Write the objective in terms that a business owner can recognise. “Assess the security of the customer portal before its next release” is more useful than “hack the network”. Define what a successful engagement will produce: an inventory of in-scope assets, verified observations, an explanation of business impact, a prioritised remediation register and, if requested, a retest plan. Decide what is outside the objective. A vulnerability assessment does not automatically include a full penetration test, source-code review, social engineering exercise, compliance certification or incident investigation. If those activities are needed, scope and authorise them separately.`,
+      `Agree acceptance criteria before testing begins. For example, decide how the assessor should report an issue that is suspected but cannot be safely validated, how duplicate findings will be grouped, and what evidence is sufficient to close a remediation item. Success should not be measured by the number of vulnerabilities found. A concise report that identifies a small number of material issues and gives the organisation a reliable route to fix them can be more valuable than a large list of low-context scanner output.`
+    ]],
+    ['Build an asset and ownership register', [
+      `List each proposed asset with its business purpose, technical owner, hosting location or provider, environment, criticality and authorisation status. Include domains, applications, APIs, cloud accounts, endpoints or network ranges only when they are relevant to the objective. Record whether the asset is production, staging, development or a supplier-operated service. A hostname appearing in a company document does not prove that the company owns the underlying infrastructure. Confirm control through contracts, provider consoles, asset registers or written statements from the responsible owner.`,
+      `For this audience, the initial scope should explicitly account for ${profile.focus}. Treat ${profile.example} as examples to discuss with the asset owners, not as an assumption that every component is authorised. Identify the party who can approve testing of each item. If an asset is jointly managed, hosted by a supplier or connected to a partner service, record the approval needed from that party before including it.`
+    ]],
+    ['Separate owned systems from third-party services', [
+      `Modern organisations depend on hosting companies, cloud platforms, payment processors, software vendors and managed service providers. A contract for a service rarely grants unlimited permission to test the provider’s wider infrastructure. Identify the customer-controlled configuration and the provider-controlled components, then review the provider’s published testing policy and contract terms. Obtain explicit written approval where required. If approval is not available, exclude the third-party system and document the dependency as a limitation or a separate assurance question.`,
+      `Do not test another tenant, shared platform, supplier portal or external address merely because it appears in a trace, configuration file or network diagram. Do not assume that a supplier’s verbal reassurance replaces written authority. Where a vendor offers its own assurance report or testing programme, record the report date, scope and exclusions, and decide whether it addresses the organisation’s actual concern.`
+    ]],
+    ['Define permitted methods and prohibited activity', [
+      `The rules of engagement should state the techniques permitted, the systems on which they may be used, and the evidence that may be collected. They should also list prohibited actions. A safe assessment normally avoids destructive testing, denial-of-service activity, persistence, covert access, data extraction beyond agreed proof, password spraying against real users and attempts to access unrelated accounts. If authenticated testing is required, use dedicated test identities with limited privileges and an agreed expiry date. Never use employee passwords or personal accounts as convenient test material.`,
+      `Agree how the assessor will demonstrate a finding without exposing sensitive information. A minimal proof may be enough to establish that a control is missing; downloading a database or opening real customer records is not an acceptable substitute for careful validation. Where a weakness could expose confidential data, stop at the least intrusive evidence that supports the conclusion and notify the named contact through the agreed channel.`
+    ]],
+    ['Protect availability and choose a safe test window', [
+      `Identify business-critical periods, maintenance freezes, release dates, seasonal peaks and dependencies that cannot tolerate interruption. Agree a test window with a start time, end time, time zone and named person who can pause the work. Define how the assessor should behave if an application slows down, an alert is triggered, a supplier raises a concern or an unexpected system appears in scope. A stop request must be clear, immediate and respected. The organisation should not need to debate commercial consequences while an operational issue is unfolding.`,
+      `The test window should include enough time for the owner to observe normal service and respond to questions. Consider whether monitoring teams, help desks and suppliers need advance notice or a controlled notification. Avoid giving unnecessary detail to people who do not need it, but do not create an undisclosed exercise that causes responders to mistake authorised activity for a real incident. Record the agreed notification plan and the person responsible for communicating any change.`
+    ]],
+    ['Prepare test data and access safely', [
+      `Use synthetic records wherever possible. Create test accounts that represent the roles being assessed without containing real personal information, live payment details or confidential business material. Give each account the minimum access needed for the agreed checks and record who approved it. Store credentials in an approved secret-sharing mechanism, never in ordinary email or a public issue tracker. Agree how credentials will be rotated or disabled when the engagement ends. If production access is unavoidable, document the reason, restrictions and additional safeguards before it is used.`,
+      `Decide how evidence will be captured, encrypted, transferred, retained and deleted. Screenshots, request samples, configuration exports and logs can contain personal data or security-sensitive details. Define who may see the raw evidence and what may appear in the final report. Keep a record of transfers and do not place confidential evidence in public repositories, shared demonstration environments or unapproved collaboration tools.`
+    ]],
+    ['Agree communication, escalation and stop conditions', [
+      `Name one accountable business contact and one technical contact, with deputies for absence. Provide an approved channel for routine questions and a separate urgent route for suspected impact. Set expectations for response times during the test window. The assessor should know who can approve a scope change, who can authorise a pause and who receives an urgent notification. A project manager who cannot make technical or operational decisions should not be the only escalation contact.`,
+      `Write stop conditions in observable terms. Examples include unexpected service degradation, contact with data outside the agreed test set, discovery of a system not listed in the scope, a third-party objection or uncertainty about ownership. State what the assessor should do immediately, what evidence may safely be retained and who decides whether work can resume. Restarting after a pause should require an explicit confirmation, not an assumption that silence means approval.`
+    ]],
+    ['Understand the assessment approach and its limits', [
+      `A vulnerability assessment may combine asset discovery within the authorised range, configuration review, version and patch checks, controlled validation and manual analysis of relevant application or infrastructure controls. Automated tools can identify patterns efficiently, but they can also produce false positives, miss business-logic weaknesses and misinterpret unusual configurations. Manual review adds context but is still bounded by the agreed access, time and methods. Ask the assessor to explain which checks were performed, which were not possible and why.`,
+      `The final report should distinguish confirmed findings from indicators that need further validation. It should identify the affected asset, evidence, conditions required to reproduce the issue, likely impact and recommended fix. It should not claim that a system is completely secure because no issue was found during a limited review. A point-in-time assessment is a sample of exposure under defined conditions, not a guarantee against future attacks or undiscovered weaknesses.`
+    ]],
+    ['Prioritise findings by business risk', [
+      `Severity labels are useful for triage, but they are not a substitute for business context. Consider exploitability, exposure, privileges required, affected information, operational consequence, compensating controls and the likelihood that the weakness is reachable in the organisation’s actual environment. A technically serious issue on an isolated test service may need a different response from a moderate weakness on a public-facing system used by customers. Ask the assessor to explain the rationale and assumptions behind each rating.`,
+      `Turn the report into an action register. Each item should have an owner, target date, proposed treatment, dependency and closure evidence. Separate urgent containment from permanent remediation and accepted risk. If a fix depends on a supplier, assign an internal owner to manage the request rather than leaving the item in an unowned queue. Record who can formally accept residual risk and when that decision must be reviewed.`
+    ]],
+    ['Coordinate remediation without losing evidence', [
+      `Do not edit the original assessment evidence when preparing a fix. Keep the report version, relevant logs and supporting records in a controlled location. For each change, record what was changed, who approved it, when it was deployed and which environment was affected. If a configuration adjustment is made under time pressure, preserve the change record and arrange a later review. Remediation should address the underlying cause where practical, not only suppress the symptom that made a scanner alert disappear.`,
+      `Where a weakness cannot be fixed immediately, document the reason, interim safeguards, accountable risk owner and expiry date. An exception should not become permanent merely because a ticket remains open. Review whether the exposure has changed, whether the compensating control is operating and whether a planned supplier or platform change offers a durable solution. Revisit accepted risks when the service, threat environment or business impact changes.`
+    ]],
+    ['Plan an independent retest', [
+      `A retest should verify the specific remediation claims rather than repeat the original engagement without a plan. Identify the findings to revisit, the relevant assets, the version or configuration changed and the evidence that would demonstrate closure. Confirm that the original authorisation still applies and that the test window and third-party approvals remain valid. If the system has materially changed, update the scope before testing. A retest may confirm that a particular weakness is no longer observable under the agreed conditions; it cannot certify that no related or unrelated weakness remains.`,
+      `Record outcomes as fixed, partially fixed, not fixed, unable to verify or no longer applicable, with a short explanation. Preserve the link to the original finding so management can see the history. If the fix introduces a new issue or exposes a dependency, create a separate finding rather than hiding it in a closure note. Close the work only when the evidence, owner and residual risk are clear.`
+    ]],
+    ['What a useful final report should contain', [
+      `Request an executive summary, scope and exclusions, dates and methods, affected assets, findings with evidence, risk rationale, remediation guidance and limitations. Include a short description of what could not be tested and why. The report should be understandable to both technical staff and decision-makers: technical detail must be sufficient to support a fix, while the summary should explain business consequence without sensational language. Ask for a readout meeting so owners can clarify priorities and agree the next actions.`,
+      `For ${audience}, the report should specifically address ${profile.priority}. It should identify whether any issue affects that priority, what evidence supports the conclusion and what remains uncertain. A finding should never be inflated to make the engagement appear more valuable, and a limitation should never be hidden to make the result look cleaner. Honest qualification is a sign of a useful assessment.`
+    ]],
+    ['Practical checklist before signing off', [
+      `Before work begins, confirm the objective, asset inventory, ownership evidence, written approvals, exclusions, permitted methods, test identities, data handling rules, window, escalation contacts and stop conditions. Confirm who can approve changes and how a scope amendment is recorded. Make sure the assessor understands which environments are critical and which third-party services must remain untouched. If any answer is unclear, pause and resolve it rather than relying on an informal assumption.`,
+      `At closure, confirm that temporary accounts are disabled, credentials are rotated where required, evidence has been transferred through the approved channel, and retention or deletion responsibilities are documented. Make sure every finding has an owner and a next action. The engagement is complete when the organisation understands what was examined, what was not examined, what the evidence supports and who is responsible for the remaining decisions.`
+    ]],
+    ['Tailoring the scope to the organisation', [
+      `A proportionate assessment should reflect the organisation’s actual size, dependencies and ability to respond. A small team may need a tightly focused first engagement and a later review of additional systems. A complex environment may need separate work packages for public applications, identity services and internal infrastructure. The scope should be broad enough to answer the stated question but narrow enough to keep authorisation, safety and remediation manageable. Revisit it whenever ownership, architecture or business priorities change.`,
+      `${profile.detail} The assessment should not assume that the organisation has unlimited staff, uninterrupted maintenance windows or a dedicated security operations function. Agree a realistic pace, make responsibilities explicit and ensure that the findings can be acted on with the resources available.`
+    ]],
+    ['Next steps for the service owner', [
+      `The next useful step is to nominate the person accountable for the assessment and ask each proposed asset owner to confirm control, purpose and approval requirements. Collect the minimum documentation needed to map the environment, then hold a short scoping meeting to agree objectives, exclusions, timing and communications. Do not send passwords, private keys, recovery phrases or unrestricted customer data as part of the initial enquiry. The assessor should explain how any necessary test access and evidence will be handled before those materials are shared.`,
+      `A well-scoped engagement gives ${audience} a defensible basis for improving security without confusing technical testing with unrestricted access. It makes the limits visible, protects the people and services affected by the work, and turns findings into accountable decisions. The value lies not in dramatic claims, but in a clear record of what was authorised, what was observed and what should happen next.`
+    ]]
+  ];
+  const summary = `A practical guide to scoping an authorised vulnerability assessment for ${audience}, covering asset ownership, safe testing boundaries, evidence handling, business continuity and remediation priorities.`;
+  return { ...item, summary, description: `Learn how ${audience} can scope an authorised vulnerability assessment, protect ${profile.priority}, confirm ownership and turn verified findings into manageable remediation actions.`, sections };
+}
+library.set('hire-a-hacker', library.get('hire-a-hacker').map((item, index) => index < hireAFirstFive.length ? hireAFirstFiveArticle(item, index) : item));
+
+
 const cryptoFifthHundred = library.get('crypto-investigations').slice(400, 500).map((item, index) => {
   const article = cryptoLongFormArticle(item, index + 400);
   const subject = item.title.split(' for ')[0].toLowerCase();
