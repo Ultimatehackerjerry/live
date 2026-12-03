@@ -21,6 +21,7 @@ import { eightySeventhToOneHundredSixthFiveBlogArticles } from './blog-eighty-se
 import { oneHundredSeventhToOneHundredTwentySixthFiveBlogArticles } from './blog-one-hundred-seventh-to-one-hundred-twenty-sixth-five.js';
 import { oneHundredTwentySeventhToOneHundredFortySixthFiveBlogArticles } from './blog-one-hundred-twenty-seventh-to-one-hundred-forty-sixth-five.js';
 import { privateInvestigatorFirstFiveArticles } from './private-investigator-first-five.js';
+import { privateInvestigatorArticlesSixToOneHundredFive } from './private-investigator-six-to-one-hundred-five.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -815,6 +816,8 @@ export const library = new Map(collections.map((group) => [group.slug,
   angles[group.slug].split('|').flatMap((angle, angleIndex) => scenarios.map(([scenario, risk], scenarioIndex) => {
     const [heading, action] = lenses[(angleIndex + scenarioIndex) % lenses.length];
     if (group.slug === 'private-investigator' && angleIndex === 0 && scenarioIndex < privateInvestigatorFirstFiveArticles.length) return privateInvestigatorFirstFiveArticles[scenarioIndex];
+    const privateInvestigatorPosition = angleIndex * scenarios.length + scenarioIndex;
+    if (group.slug === 'private-investigator' && privateInvestigatorPosition >= 5 && privateInvestigatorPosition < 105) return privateInvestigatorArticlesSixToOneHundredFive[privateInvestigatorPosition - 5];
     const firstStep = guidance[group.slug].trim().split('\n')[angleIndex];
     const title = `${angle} for ${scenario.toLowerCase()}`;
     return { slug: slugify(title), title, summary: `A practical look at ${risk} when ${scenario.toLowerCase()} need to make an informed decision.`, kind: group.name, sections: [
