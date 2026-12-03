@@ -966,6 +966,30 @@ for (const [collectionSlug, items] of library) {
   });
 }
 
+
+const cryptoFifthHundred = library.get('crypto-investigations').slice(400, 500).map((item, index) => {
+  const article = cryptoLongFormArticle(item, index + 400);
+  const subject = item.title.split(' for ')[0].toLowerCase();
+  const audience = item.title.split(' for ').slice(1).join(' for ') || 'case owners';
+  const batchFiveSections = [
+    ['Preserve volatile digital records', `For ${subject}, identify records that may change or disappear before beginning detailed interpretation. Capture the source, access date and time, timezone, account or transaction context and collection method. Retain the original export or capture without editing it; perform filtering and annotation on working copies. Note when a source is dynamic and may later change. Do not bypass access controls or collect material outside the approved scope. This gives ${audience} a clear record of what was available at the time of review.`],
+    ['Build a reproducible transaction chronology', `A chronology should distinguish event time, record-creation time, collection time and the time zone used by each source. Blockchain timestamps, exchange ledger entries, email headers and analyst notes may describe different moments. Preserve original timestamps and add a normalised comparison field only when the conversion method is documented. Account for clock drift, delayed posting, batching and confirmation time. Link every entry to its source record and transaction identifier. If records conflict, show the discrepancy and explain what further evidence could resolve it. A reproducible chronology helps ${audience} test a proposed sequence rather than simply accept a narrative.`],
+    ['Assess attribution and alternative explanations', `Attribution requires more than a transaction match or service label. Consider whether an address is controlled by an individual, shared service, custodian, smart contract, exchange or automated process. Examine the provenance and date of any attribution label, its methodology and independent support. Consider alternatives such as common service infrastructure, pooled funds, internal transfers, automated routing or unrelated users interacting with the same contract. State what the evidence establishes, suggests and leaves unknown. Do not name a person or organisation as controller unless the evidence supports that specific claim. For ${audience}, transparent alternatives reduce the risk of turning technical proximity into an unjustified identity conclusion.`],
+    ['Document gaps, conflicts and limitations', `Maintain a gap register identifying the expected record, whether it was obtained, the source approached, the response and the effect of its absence. Keep conflicting values side by side and note whether differences may arise from fees, conversion rates, timestamps, provider processing or data quality. Distinguish an unavailable source from a source that was searched and returned no result. Record limitations of tools, public explorers, clustering systems and provider responses. Explain which conclusions are unaffected and which should remain provisional. This gives ${audience} a realistic view of the investigation's boundaries and prevents uncertainty from disappearing in the final summary.`],
+    ['Prepare a clear, reviewable final report', `Organise the report around the question, scope, methods, source register, chronology, findings, limitations and recommended next steps. Use plain language for technical concepts and define network-specific terms. For each material finding, cite the supporting record and distinguish direct observation from interpretation. Include unresolved questions and assumptions another reviewer should test. Avoid sensational wording, unsupported certainty and unnecessary personal data. Version the report, record its approval status and retain a clear link between each statement and its evidence. The result should allow ${audience} to understand both the value and limits of the work and decide what further action is justified.`]
+  ];
+  article.sections = [...article.sections, ...batchFiveSections];
+  article.description = article.summary;
+  article.publishedAt = item.publishedAt || '2026-12-02';
+  article.featured = index < 5;
+  return article;
+});
+library.set('crypto-investigations', [
+  ...library.get('crypto-investigations').slice(0, 400),
+  ...cryptoFifthHundred,
+  ...library.get('crypto-investigations').slice(500)
+]);
+
 export const blog = blogTopics.map(([title, action], position) => {
   // Keep the established slugs while serving individually researched long-form copy.
   if (position < firstFiveBlogArticles.length) return firstFiveBlogArticles[position];
