@@ -9,6 +9,7 @@ import { seventhFiveBlogArticles } from './blog-seventh-five.js';
 import { eighthFiveBlogArticles } from './blog-eighth-five.js';
 import { ninthFiveBlogArticles } from './blog-ninth-five.js';
 import { tenthFiveBlogArticles } from './blog-tenth-five.js';
+import { eleventhToFourteenthFiveBlogArticles } from './blog-eleventh-to-fourteenth-five.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -117,6 +118,26 @@ Checking the boundaries of a consultant brief|Ask whether the organisation has a
 Writing a fact-based executive summary|State what happened, what you can verify and what decision you need next.
 Knowing when to close a case|Record unresolved questions, retention requirements and the reason further work is not proportionate.
 Choosing an independent security partner|Ask for a written scope, a sample deliverable structure and realistic language about outcomes.
+Preparing a secure supplier offboarding|Plan the end of a supplier relationship without leaving accounts, data copies or operational dependencies unmanaged.
+Reviewing cloud audit log coverage|Determine whether cloud activity records can answer the operational and investigative questions your organisation may need to ask.
+Documenting a suspected data exposure|Preserve the facts surrounding a possible disclosure while avoiding premature conclusions about scope or impact.
+Building a proportionate incident evidence pack|Select the records needed to support decisions without collecting unrelated personal or business information.
+Measuring whether security controls remain effective|Use repeatable evidence and accountable ownership to establish whether controls work beyond policy statements.
+Managing access for temporary workers|Set clear approval, expiry and monitoring rules for contractors, seasonal staff and short-term collaborators.
+Validating backup restoration evidence|Check that backup claims are supported by documented restoration tests, usable recovery points and assigned responsibilities.
+Reviewing privileged service accounts|Understand non-human identities, their permissions, owners, secrets handling and retirement requirements.
+Coordinating a multi-provider incident|Keep decisions, evidence and responsibilities aligned when several technology providers participate in one response.
+Assessing data retention exceptions|Review whether exceptions to normal retention periods have a documented purpose, owner, authority and end date.
+Creating a secure evidence transfer|Transfer investigation material with clear provenance, access restrictions, integrity checks and receipt confirmation.
+Reviewing identity verification procedures|Assess whether identity checks are proportionate, consistently applied and resistant to predictable bypasses.
+Preparing for a regulatory information request|Organise a controlled response process that preserves source records and routes legal interpretation to qualified advisers.
+Managing security findings across teams|Turn technical observations into owned actions, realistic deadlines and verifiable closure decisions.
+Checking the integrity of exported records|Assess whether exported files remain complete, attributable and understandable after leaving their source system.
+Planning continuity for critical suppliers|Identify the services, dependencies and recovery arrangements that matter if an essential supplier becomes unavailable.
+Reviewing remote access pathways|Map how staff and providers connect remotely, who approves those routes and how access is monitored and withdrawn.
+Recording decisions during incident response|Create a reliable decision log that explains who decided what, when, on which information and with what follow-up.
+Evaluating security awareness outcomes|Measure practical changes in staff behaviour and reporting quality rather than relying on attendance figures alone.
+Preparing an annual security assurance review|Bring together control evidence, unresolved risks, supplier changes and improvement priorities for a structured yearly review.
 `.trim().split('\n').map((line) => line.split('|'));
 
 export const library = new Map(collections.map((group) => [group.slug,
@@ -144,6 +165,7 @@ export const blog = blogTopics.map(([title, action], position) => {
   if (position >= 35 && position < 40) return eighthFiveBlogArticles[position - 35];
   if (position >= 40 && position < 45) return ninthFiveBlogArticles[position - 40];
   if (position >= 45 && position < 50) return tenthFiveBlogArticles[position - 45];
+  if (position >= 50 && position < 70) return eleventhToFourteenthFiveBlogArticles[position - 50];
   const group = collections[[17, 18, 30, 37, 38, 39].includes(position) ? 3 : ([19, 20, 21, 22, 23, 43].includes(position) ? 4 : ([16, 24, 25, 26, 27, 28, 29, 35, 40, 41, 42, 45, 47, 48].includes(position) ? 0 : 2))];
   return { slug: slugify(title), title, summary: action, kind: 'Field Notes', sections: [
     ['Start here', action],
