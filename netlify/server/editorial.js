@@ -1018,6 +1018,28 @@ library.set('asset-tracing', [
   ...library.get('asset-tracing').slice(100)
 ]);
 
+
+const assetTracingSecondHundred = library.get('asset-tracing').slice(100, 200).map((item,index) => {
+  const article = assetTracingLongFormArticle(item,index+100);
+  const audience = item.audience || item.scenario || 'the review team';
+  const subject = item.topic || item.title;
+  article.sections.push(
+    { heading: 'Check source authority and jurisdiction', body: `For ${subject}, a record should be assessed in the context of the body that created or maintains it. Record the issuing organisation, the relevant register or system, the jurisdiction, the date accessed and any reference number. A search result or copied extract may help locate evidence, but it should not silently replace the underlying record. Where the source is an official register, note what the register actually records and what it does not establish. Different jurisdictions may use similar labels for different legal concepts, so preserve the source terminology and obtain qualified advice before treating entries as equivalent. This source check helps ${audience} distinguish an authoritative record from an informal summary.` },
+    { heading: 'Distinguish legal title from beneficial interest', body: `An asset-tracing review should avoid treating every connection with an asset as ownership. Legal title, beneficial interest, control, possession, management authority and an economic entitlement can belong to different people or entities. Record each claimed relationship separately, identify the document or statement supporting it, and mark the status as confirmed, disputed or unverified. A director, signatory, agent, nominee or service provider may appear in records without being the beneficial owner. Equally, a person who benefits economically may not appear as the registered holder. For ${audience}, this distinction prevents a name match from becoming an unsupported conclusion.` },
+    { heading: 'Keep payment trails separate from asset movements', body: `Money used to acquire, maintain or transfer an asset can provide useful context, but a payment is not itself proof that title changed. Build a payment schedule with payer, payee, amount, currency, date, account reference, stated purpose and source document. Build a separate asset-event schedule for acquisition, registration, transfer, encumbrance, sale or change of control. Link the schedules only where reliable identifiers or contemporaneous documents support the connection. Explain unexplained timing differences, intermediary accounts, reversals and partial payments rather than forcing them into a single narrative. This approach gives ${audience} a clearer view of what the records demonstrate and where further evidence is needed.` },
+    { heading: 'Verify disputed instructions before relying on them', body: `Instructions may be relevant to a transfer or transaction, but their existence, authenticity, authority and implementation are separate questions. Preserve the original message or document, its metadata where available, the channel through which it arrived, and the response or execution record. Identify who issued the instruction, what authority they appeared to rely on, whether approval was required, and whether the action actually occurred. If an instruction is disputed, retain competing versions and record the precise point of disagreement. Do not infer consent, fraud or authority from a document's appearance alone. ${audience} should route authenticity and legal questions to appropriately qualified professionals.` },
+    { heading: 'Prepare cross-border records for careful referral', body: `Where assets, entities, counterparties or records span borders, capture the country and relevant jurisdiction for each item rather than using a single broad location label. Note local terminology, date and number formats, currency, translation status, registry source and any restrictions on access or onward disclosure. Keep the original-language document alongside any translation and identify who prepared the translation. A referral pack should explain the question requiring local advice without assuming that a procedure or ownership concept transfers unchanged between jurisdictions. For ${audience}, a concise jurisdiction schedule can help advisers identify which records require local verification and which questions should be answered before further steps are taken.` }
+  );
+  article.description = `${item.title}: a practical guide to source verification, ownership distinctions and defensible asset-tracing records.`;
+  article.summary = `Explains how ${audience.toLowerCase()} can assess ${subject.toLowerCase()}, separate evidence types, document uncertainty and prepare a reliable review handover.`;
+  return article;
+});
+library.set('asset-tracing', [
+  ...library.get('asset-tracing').slice(0,100),
+  ...assetTracingSecondHundred,
+  ...library.get('asset-tracing').slice(200)
+]);
+
 export const blog = blogTopics.map(([title, action], position) => {
   // Keep the established slugs while serving individually researched long-form copy.
   if (position < firstFiveBlogArticles.length) return firstFiveBlogArticles[position];
