@@ -1220,6 +1220,27 @@ library.set('asset-tracing', [
   ...library.get('asset-tracing').slice(400)
 ]);
 
+
+const assetTracingFifthHundred = library.get('asset-tracing').slice(400, 500).map((item,index) => {
+  const article = assetTracingLongFormArticle(item,index+400);
+  const audience = item.audience || item.scenario || 'the review team';
+  const subject = item.topic || item.title;
+  article.sections.push(
+    { heading: 'Turn evidence gaps into specific review questions', body: `For ${subject}, an evidence gap should be described precisely rather than treated as a general weakness. Identify the proposition that needs support, the record or source that is missing, the reason it matters, the steps already taken to locate it and any practical barrier to obtaining it. Distinguish a document that never existed from one that may exist but has not yet been located, one that is inaccessible, and one that has been requested but not received. Set out what alternative evidence might address the question and what it cannot establish. This helps ${audience} prioritise further enquiries in proportion to their likely value.` },
+    { heading: 'Set retention and review controls for source material', body: `Preserve relevant records in a way that protects their integrity and makes later retrieval practical. Identify the authoritative source copy where possible, retain received originals and maintain working copies for annotation or analysis. Apply an agreed naming convention, record version history and keep a simple index linking each item to its source, date, custodian and review purpose. Retention periods, legal holds, privacy obligations and contractual restrictions may differ across record types and jurisdictions; confirm the applicable requirements with the responsible adviser. Avoid collecting unrelated personal or confidential information merely because it is available. These controls allow ${audience} to keep a proportionate, auditable evidence set.` },
+    { heading: 'Prioritise enquiries by relevance and proportionality', body: `Not every unresolved issue deserves the same level of effort. Rank potential enquiries by how directly they address the tracing question, the reliability of the likely source, the urgency of preserving material, the cost and time involved, and the risk of disturbing evidence or breaching a restriction. Separate immediate preservation steps from later verification and optional background research. Record why an enquiry is proposed, who will approve it, who is responsible for carrying it out and what result would change the assessment. A proportionate plan helps ${audience} avoid repetitive searches and keeps the work focused on decisions that can realistically be informed by the available evidence.` },
+    { heading: 'Prepare findings that distinguish evidence from assessment', body: `A clear report should let a reader trace each material statement back to its supporting record. Present the question and scope, explain the sources and methods used, summarise the chronology and identify relevant assets, interests, movements and restrictions. Mark direct documentary facts separately from calculations, interpretations, assumptions and unresolved assertions. Where sources conflict, describe the conflict and the reason no conclusion has been reached. State the limits of searches and any important missing material. Avoid overstating certainty or using labels such as confirmed, owned or transferred unless the evidence and appropriate legal analysis support them. This structure gives ${audience} and their advisers a reliable basis for next decisions.` },
+    { heading: 'Create an accountable handover and follow-up plan', body: `A handover should identify the person receiving the work, the decisions still required, the records supplied, access arrangements, outstanding requests, deadlines and any preservation concerns. Include a concise issue log with an owner and next action for each unresolved point. Explain which findings are time-sensitive and which depend on specialist advice, formal registry extracts, forensic examination or cross-border process. Confirm that sensitive material is shared only through an approved channel and that the recipient understands any restrictions on use. Set a review date and define what new information would trigger an update. For ${audience}, an accountable handover prevents important caveats and follow-up tasks from being lost when responsibility changes.` }
+  );
+  article.description = `${item.title}: guidance on evidence gaps, source retention, proportionate enquiries, reporting and accountable handover.`;
+  article.summary = `Shows how ${audience.toLowerCase()} can prioritise missing evidence, preserve source records, report uncertainty and hand over tracing work with clear next steps.`;
+  return article;
+});
+library.set('asset-tracing', [
+  ...library.get('asset-tracing').slice(0,400),
+  ...assetTracingFifthHundred
+]);
+
 export const blog = blogTopics.map(([title, action], position) => {
   // Keep the established slugs while serving individually researched long-form copy.
   if (position < firstFiveBlogArticles.length) return firstFiveBlogArticles[position];
