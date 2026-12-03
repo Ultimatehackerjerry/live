@@ -254,6 +254,14 @@ export const eighthFiveBlogArticles = [
       [
         "Maintain the comparison as evidence evolves",
         "A comparison is a conclusion based on records available at a particular time. New documents, corrected statements or updated registry information may change the assessment. Keep version history and add a dated reassessment rather than silently replacing the earlier result. Record what new evidence changed the conclusion and whether any prior report or recipient needs an update. Apply retention and access controls to both original and revised comparisons. This approach preserves the history of the analysis and makes it possible to explain why an earlier conclusion differed from a later one. It also prevents a tentative lead from being treated as a permanent fact."
+      ],
+      [
+        "Check whether the comparison answers the actual question",
+        "The same pair of records may match for one purpose and remain insufficient for another. A match may be adequate to group two invoices for reconciliation, but not enough to establish legal ownership or authority to dispose of an asset. State the decision the comparison is intended to support and tailor the conclusion to that threshold. If the intended use changes, reassess whether the source quality and matching attributes are sufficient. Do not allow a preliminary operational match to be copied into a formal report as a stronger legal or factual conclusion. Where the consequence of a false match is significant, obtain an independent review before relying on the result."
+      ],
+      [
+        "Record quality checks and reviewer challenge",
+        "For material comparisons, ask another authorised reviewer to check the original values, normalisation steps, source independence and treatment of discrepancies. The reviewer should be able to reproduce the result from the cited records. Record the review date, any challenge raised and how it was resolved. If the reviewer disagrees, preserve the disagreement and explain whether it changes the assessment. A second review does not make weak source material reliable, but it can identify transcription mistakes, hidden assumptions and inconsistent methods. Use recurring errors to improve templates and training. The purpose is a transparent and repeatable method, not a ceremonial approval step."
       ]
     ]
   }
