@@ -4,7 +4,11 @@ GitHub Pages deployment for GreyHat Security's UK cybersecurity, digital forensi
 
 ## Live website
 
-https://ultimatehackerjerry.github.io/live/
+https://ultimatehackerjerry.xyz/
+
+## Custom domain
+
+The website is published at https://ultimatehackerjerry.xyz/ through GitHub Pages. The build writes a `CNAME` file into the deployment artifact and uses root-relative paths for the custom domain.
 
 ## Deployment
 
