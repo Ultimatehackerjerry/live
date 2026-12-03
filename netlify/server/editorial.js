@@ -15,6 +15,7 @@ import { nineteenthToTwentySecondFiveBlogArticles } from './blog-nineteenth-to-t
 import { twentyThirdToTwentySixthFiveBlogArticles } from './blog-twenty-third-to-twenty-sixth-five.js';
 import { twentySeventhToThirtySixthFiveBlogArticles } from './blog-twenty-seventh-to-thirty-sixth-five.js';
 import { thirtySeventhToFortySixthFiveBlogArticles } from './blog-thirty-seventh-to-forty-sixth-five.js';
+import { fortySeventhToSixtySixthFiveBlogArticles } from './blog-forty-seventh-to-sixty-sixth-five.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -303,6 +304,106 @@ Reviewing cryptographic key custody|Separate key administration from data access
 Assessing secure collaboration guest sharing|Review invitations, external domains, link settings, sensitive workspaces, expiry and owner accountability.
 Preparing security requirements for procurement|Translate business use, data sensitivity, integration and exit needs into testable supplier requirements.
 Reviewing incident recovery communications|Coordinate accurate updates, audience approvals, operational instructions and correction of uncertain information.
+Reviewing zero trust architecture implementation|Verify that access decisions are explicit, context-aware and consistently enforced across users, devices, workloads and services.
+Assessing identity threat detection coverage|Review signals, detection logic, response ownership and evidence that suspicious identity activity is investigated.
+Managing privileged identity management controls|Evaluate elevation approval, time limits, credential protection, monitoring and emergency access governance.
+Reviewing conditional access policy design|Check policy intent, coverage, exclusions, test results and safeguards against unintended lockouts.
+Securing authentication recovery processes|Assess identity proofing, recovery channels, approval steps and protection against social engineering.
+Reviewing passwordless authentication readiness|Evaluate supported methods, device trust, fallback routes, user support and recovery safeguards.
+Assessing phishing-resistant authentication coverage|Identify high-risk accounts and services, measure strong authentication adoption and track remaining exposure.
+Managing machine identity and workload credentials|Inventory non-human identities, establish ownership, limit permissions and control credential rotation.
+Reviewing API authentication and authorisation|Verify caller identity, permission scope, token handling, expiry, revocation and server-side enforcement.
+Assessing API rate limiting and abuse controls|Review quotas, anomaly detection, resource protections and response to abusive or automated requests.
+Managing API version retirement securely|Plan deprecation, client notification, access removal, data migration and evidence that obsolete endpoints are disabled.
+Reviewing web application session management|Assess session creation, renewal, expiry, invalidation, cookie protections and handling of concurrent sessions.
+Assessing web application security headers|Verify browser security headers, policy consistency, deployment coverage and compatibility testing.
+Reviewing cross-origin resource sharing settings|Check allowed origins, credentials, methods, headers and the business need for each cross-origin relationship.
+Managing file upload security controls|Assess type validation, size limits, storage isolation, malware scanning, access control and safe retrieval.
+Reviewing application error handling|Ensure errors avoid leaking secrets or internal details while retaining useful diagnostic evidence for authorised teams.
+Assessing database query security|Review parameterisation, input handling, privilege boundaries, stored procedures and evidence from application testing.
+Managing database backup encryption|Verify encryption scope, key ownership, restore compatibility, access restrictions and protection of exported copies.
+Reviewing database activity monitoring|Assess privileged and sensitive activity coverage, alert quality, retention and access to monitoring records.
+Securing data warehouse access|Review role design, row and column restrictions, exports, service identities and controls over analytical datasets.
+Assessing business intelligence sharing|Check workspace permissions, external sharing, embedded reports, refresh identities and sensitive output controls.
+Reviewing data lake security boundaries|Map ingestion, storage, processing and consumption permissions across datasets and analytical workloads.
+Managing data lineage and provenance records|Document source systems, transformations, ownership and limitations so information can be traced through its lifecycle.
+Assessing data quality risks in security decisions|Identify inaccurate, stale or incomplete records that could distort access, fraud or incident decisions.
+Reviewing data retention automation|Verify retention triggers, legal holds, deletion exceptions, system coverage and evidence of completed disposal.
+Managing secure deletion across replicas|Account for caches, replicas, snapshots, exports and backups when verifying a deletion request or retention expiry.
+Assessing data anonymisation and pseudonymisation|Evaluate re-identification risk, key separation, utility trade-offs and controls over transformed datasets.
+Reviewing privacy-enhancing technology controls|Assess design assumptions, access, key management, residual risk and independent validation of privacy techniques.
+Managing sensitive data discovery tools|Review scan coverage, classification accuracy, false positives, permissions and remediation ownership.
+Assessing data access governance|Confirm data owners, approved purposes, role assignments, recertification and oversight of exceptional access.
+Reviewing records management system security|Assess role separation, audit history, retention settings, export controls and integrity of official records.
+Securing electronic signatures and approval records|Verify signer identity, intent, document integrity, timestamps, authority and retention of supporting evidence.
+Reviewing document management sharing controls|Check external links, guest permissions, version history, downloads, watermarking and owner accountability.
+Assessing secure print and scan workflows|Review release authentication, stored jobs, scan destinations, address books and disposal of printed records.
+Managing removable media encryption|Set approved device rules, encryption requirements, exception handling, inventory and lost-media response.
+Reviewing endpoint data protection controls|Assess local storage, clipboard, printing, removable media and other paths for sensitive information.
+Assessing browser security configuration|Review managed settings, extension controls, isolation, update status and protections for business sessions.
+Managing browser extension risk|Inventory extensions, validate publisher and permissions, restrict installation and remove unnecessary components.
+Reviewing software allowlisting policy|Assess application control coverage, approval routes, update handling and bypass monitoring.
+Assessing endpoint attack surface reduction|Review policy deployment, exclusions, compatibility, alerting and evidence that protections remain active.
+Managing endpoint local administrator rights|Identify local administrators, justify exceptions, monitor elevation and remove standing access where possible.
+Reviewing mobile application protection policies|Assess data separation, app restrictions, copy and paste controls, encryption and managed access.
+Securing bring-your-own-device arrangements|Define eligibility, minimum safeguards, privacy boundaries, support duties and secure removal of business data.
+Reviewing mobile threat defence integration|Validate device signals, policy actions, alert routing, exception handling and operational ownership.
+Assessing IoT device inventory and ownership|Identify connected devices, business purpose, network placement, update support and accountable service owners.
+Securing operational technology remote access|Review engineering access, vendor sessions, safety constraints, approvals, monitoring and emergency procedures.
+Assessing industrial network segmentation|Map zones and conduits, validate permitted flows, document exceptions and coordinate testing with operational owners.
+Reviewing OT asset change management|Control firmware, logic and configuration changes with safety review, backups, approvals and rollback planning.
+Managing vulnerability disclosure intake|Provide a safe reporting route, triage submissions, coordinate remediation and communicate responsibly with researchers.
+Reviewing coordinated vulnerability disclosure|Assess policy clarity, response timelines, disclosure coordination, legal review and evidence of consistent handling.
+Assessing exploit intelligence prioritisation|Combine credible exploit information with asset exposure, business impact and available mitigation options.
+Managing emergency security patch decisions|Define decision authority, accelerated testing, deployment safeguards, exception recording and post-change review.
+Reviewing patch management for network devices|Verify supported versions, maintenance windows, configuration backups, rollout evidence and recovery arrangements.
+Assessing firmware security governance|Track firmware provenance, update support, signing, deployment approvals and rollback limitations.
+Managing secure boot and platform integrity|Verify trust anchors, measured boot evidence, configuration controls and response to integrity failures.
+Reviewing hardware security module operations|Assess role separation, key ceremony records, backup, physical safeguards and recovery testing.
+Managing certificate authority security|Review issuance authority, enrolment, revocation, audit records, key protection and separation of duties.
+Assessing certificate transparency monitoring|Check monitored domains, alert ownership, response procedures and handling of unexpected certificate issuance.
+Reviewing TLS configuration across services|Evaluate protocol versions, cipher choices, certificate validation, renewal and consistency across endpoints.
+Managing secrets rotation at scale|Set rotation ownership, dependency mapping, automation safeguards, failure handling and proof of completed changes.
+Reviewing cloud key management policies|Assess key creation, permissions, rotation, separation, logging, deletion and recovery responsibilities.
+Assessing cloud network security groups|Review inbound and outbound rules, public exposure, ownership, drift and recurring recertification.
+Managing cloud firewall policy governance|Coordinate rule requests, approvals, testing, change tracking, emergency changes and expiry of temporary access.
+Reviewing cloud workload protection coverage|Measure account, region and workload coverage, policy health, alert routing and unresolved exclusions.
+Assessing cloud container image provenance|Verify trusted registries, image signatures, build source, vulnerability status and deployment admission rules.
+Managing Kubernetes role-based access control|Review cluster roles, namespace boundaries, service accounts, bindings and privileged workload access.
+Reviewing Kubernetes admission controls|Assess policy coverage, bypass routes, exception approval and evidence that unsafe workloads are blocked.
+Securing container runtime configuration|Review runtime privileges, capabilities, host mounts, isolation, monitoring and secure defaults.
+Assessing infrastructure as code review controls|Verify peer review, policy checks, state protection, secret scanning and approval before production changes.
+Managing cloud landing zone governance|Define account structure, identity boundaries, logging, network patterns, policy baselines and exception authority.
+Reviewing cloud resource tagging and ownership|Check required metadata, accountable owners, cost and risk attribution, and handling of untagged resources.
+Assessing cloud security posture findings|Validate asset scope, finding accuracy, severity context, remediation ownership and closure evidence.
+Managing cloud configuration drift response|Detect material changes, distinguish authorised updates, restore intended state and document accepted deviations.
+Reviewing cloud disaster recovery design|Assess recovery dependencies, replicated data, identity access, provider constraints and realistic restoration tests.
+Assessing multi-cloud identity boundaries|Map trust relationships, federated roles, shared credentials and controls preventing unintended cross-environment access.
+Managing cloud administrator break-glass access|Protect emergency identities, test access, alert on use, preserve records and review after every activation.
+Reviewing cloud audit log retention|Confirm event sources, account coverage, central collection, access protection and retention aligned to investigation needs.
+Assessing cloud data residency controls|Verify service region settings, replication paths, support access and evidence for contractual data location commitments.
+Managing cloud egress and transfer costs securely|Review outbound pathways, transfer destinations, approvals, monitoring and risks created by unmanaged exports.
+Reviewing third-party security assurance reports|Check report period, scope, exclusions, exceptions, complementary controls and relevance to the service being used.
+Assessing supplier security remediation plans|Evaluate finding ownership, deadlines, interim safeguards, evidence and escalation for overdue commitments.
+Managing supplier security incident exercises|Test notification, evidence sharing, decision rights, communications and coordinated recovery with critical providers.
+Reviewing supplier access recertification|Verify sponsor confirmation, account scope, review cadence, revocation evidence and treatment of inactive access.
+Assessing fourth-party technology dependencies|Identify nested providers, critical dependencies, concentration risk and visibility of material service changes.
+Managing supplier security performance metrics|Use measurable coverage, incident, remediation and assurance indicators with clear owners and limitations.
+Reviewing contract security schedule changes|Assess changes to access, data use, incident duties, subcontracting, audit rights and service exit terms.
+Preparing a secure supplier transition|Coordinate data transfer, identity changes, system access, operational continuity and verification of the new arrangement.
+Assessing outsourced security operations|Review delegated authority, alert ownership, escalation, evidence access, service measures and retained internal accountability.
+Reviewing managed detection and response scope|Confirm monitored assets, exclusions, response permissions, service hours, escalation paths and reporting obligations.
+Managing security monitoring service changes|Control changes to data sources, detection logic, retention, integrations and operational responsibility.
+Assessing security alert fatigue|Measure alert volume, duplication, missed signals, analyst workload and the effect of tuning on detection coverage.
+Reviewing detection engineering quality|Evaluate rule purpose, data dependencies, test cases, false positives, version control and periodic validation.
+Managing threat hunting governance|Set hypotheses, authorised data access, privacy safeguards, documentation standards and escalation criteria.
+Assessing security operations playbook coverage|Check whether procedures cover realistic alerts, decision authority, evidence, containment and recovery handoffs.
+Reviewing incident severity classification|Test criteria against business impact, affected data, service disruption, uncertainty and escalation requirements.
+Managing incident evidence preservation|Define collection priorities, source integrity, access, transfer, retention and coordination with response actions.
+Assessing incident containment decisions|Record authority, options, operational impact, evidence needs, dependencies and criteria for lifting containment.
+Reviewing incident eradication verification|Confirm root cause treatment, persistence checks, credential resets, system rebuilds and evidence of clean operation.
+Managing incident recovery acceptance|Set recovery criteria, business owner approval, residual risk recording and enhanced monitoring after restoration.
+Assessing post-incident review effectiveness|Determine whether lessons have owners, measurable actions, deadlines and evidence of sustained improvement.
 `.trim().split('\n').map((line) => line.split('|'));
 
 export const library = new Map(collections.map((group) => [group.slug,
@@ -336,6 +437,7 @@ export const blog = blogTopics.map(([title, action], position) => {
   if (position >= 110 && position < 130) return twentyThirdToTwentySixthFiveBlogArticles[position - 110];
   if (position >= 130 && position < 180) return twentySeventhToThirtySixthFiveBlogArticles[position - 130];
   if (position >= 180 && position < 230) return thirtySeventhToFortySixthFiveBlogArticles[position - 180];
+  if (position >= 230 && position < 330) return fortySeventhToSixtySixthFiveBlogArticles[position - 230];
   const group = collections[[17, 18, 30, 37, 38, 39].includes(position) ? 3 : ([19, 20, 21, 22, 23, 43].includes(position) ? 4 : ([16, 24, 25, 26, 27, 28, 29, 35, 40, 41, 42, 45, 47, 48].includes(position) ? 0 : 2))];
   return { slug: slugify(title), title, summary: action, kind: 'Field Notes', sections: [
     ['Start here', action],
