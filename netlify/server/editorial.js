@@ -14,6 +14,7 @@ import { fifteenthToEighteenthFiveBlogArticles } from './blog-fifteenth-to-eight
 import { nineteenthToTwentySecondFiveBlogArticles } from './blog-nineteenth-to-twenty-second-five.js';
 import { twentyThirdToTwentySixthFiveBlogArticles } from './blog-twenty-third-to-twenty-sixth-five.js';
 import { twentySeventhToThirtySixthFiveBlogArticles } from './blog-twenty-seventh-to-thirty-sixth-five.js';
+import { thirtySeventhToFortySixthFiveBlogArticles } from './blog-thirty-seventh-to-forty-sixth-five.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -252,6 +253,56 @@ Reviewing security controls for remote support|Ensure remote assistance is appro
 Assessing the integrity of software release artifacts|Verify provenance, build identity, signing, storage and deployment of released software.
 Managing security exceptions for legacy systems|Document unavoidable weaknesses, compensating measures, accountable acceptance and retirement milestones.
 Preparing a practical cyber incident communications plan|Define audiences, approval paths, factual updates and coordination during a disruptive cyber event.
+Reviewing security architecture decisions|Evaluate trust boundaries, critical dependencies, failure modes and evidence that the approved design is implemented.
+Managing threat intelligence responsibly|Assess source quality, relevance, handling restrictions and how intelligence becomes a proportionate defensive action.
+Improving data loss prevention governance|Define sensitive data use cases, policy ownership, alert handling, exceptions and measures of operational effectiveness.
+Reviewing firewall rule lifecycle|Ensure network rules have business owners, justified purposes, review dates and controlled removal.
+Assessing wireless network security|Review authentication, segmentation, guest access, device onboarding, monitoring and configuration ownership.
+Managing VPN security and posture checks|Evaluate remote access identity, device health, session controls, exception handling and ongoing review.
+Reviewing external attack surface ownership|Identify internet-facing assets, accountable owners, change paths and processes for resolving unknown exposure.
+Preventing domain and DNS account takeover|Protect registrar access, recovery channels, DNS changes, approval evidence and emergency response.
+Governing security testing in production|Set safe limits, approval authority, monitoring, stop conditions and evidence handling for production tests.
+Reviewing secure code review practices|Check review coverage, reviewer independence, risk-based depth, exception records and remediation evidence.
+Assessing application security testing coverage|Connect static, dynamic and dependency testing to application risk, release decisions and verified fixes.
+Managing test data masking and synthetic data|Reduce exposure of real personal and business information in development, testing and demonstrations.
+Reviewing patch deployment evidence|Verify asset coverage, deployment status, failed updates, exceptions and validation after remediation.
+Managing endpoint configuration baselines|Define secure settings, approved deviations, drift detection, ownership and repeatable compliance evidence.
+Reviewing device compliance enforcement|Check how non-compliant endpoints are identified, restricted, remediated and returned to service.
+Assessing network egress controls|Understand permitted outbound destinations, monitoring, exceptions and safeguards against unauthorised data movement.
+Reviewing secure remote administration|Ensure administrative connections are approved, strongly authenticated, attributable, limited and monitored.
+Managing privileged session recording|Define when sessions are recorded, who can review them, how records are protected and how privacy is respected.
+Reviewing identity lifecycle automation|Validate joiner, mover and leaver events, exception paths, reconciliation and failure notifications.
+Managing guest and external user accounts|Set sponsor ownership, purpose, expiry, access boundaries and periodic confirmation for external identities.
+Reviewing directory synchronisation security|Assess source authority, connector privileges, filtering, change monitoring and recovery from synchronisation errors.
+Controlling service account lifecycle|Assign owners, document dependencies, restrict permissions, rotate credentials and retire unused identities.
+Reviewing secrets in infrastructure as code|Prevent credentials entering repositories, plans, state files, logs and deployment artifacts.
+Managing artifact registry permissions|Restrict publishing, deletion, promotion and retrieval while preserving traceability for software artifacts.
+Assessing package repository trust|Review upstream sources, package integrity, namespace risks, retention and response to compromised components.
+Reviewing software release signing|Verify signing authority, key protection, build provenance, verification steps and release exception handling.
+Managing change freeze exceptions|Record business necessity, risk review, approval, compensating controls and post-change validation.
+Reviewing production rollback readiness|Confirm rollback criteria, dependencies, decision authority, tested procedures and data consistency safeguards.
+Assessing business continuity test quality|Determine whether exercises test realistic dependencies, recovery objectives, communications and corrective actions.
+Reviewing crisis management decision records|Capture authority, information available, options considered, decisions, communications and subsequent review.
+Measuring security control performance|Choose meaningful measures that show coverage, operation, exceptions, trends and accountable improvement.
+Preparing control owner attestations|Make attestations evidence-based, time-bounded and explicit about exceptions, limitations and review responsibility.
+Improving risk acceptance workflows|Ensure risk decisions have appropriate authority, clear rationale, safeguards, expiry and reconsideration triggers.
+Managing insider risk governance|Coordinate proportionate safeguards, confidentiality, access controls and specialist review without presuming misconduct.
+Reviewing phishing report handling|Assess intake, triage, user feedback, evidence preservation and escalation for reported suspicious messages.
+Assessing data subject request security|Protect identity verification, case access, record collection, disclosure approval and secure delivery.
+Reviewing secure logging standards|Define event coverage, sensitive-data exclusions, access restrictions, retention and reliable time sources.
+Managing vulnerability prioritisation|Combine technical severity, exposure, asset importance, exploit context and remediation feasibility.
+Verifying penetration test remediation|Map each finding to a fix, retest evidence, residual risk and an authorised closure decision.
+Reviewing security architecture exceptions|Document design deviations, affected boundaries, compensating safeguards, approval and review conditions.
+Assessing cloud region resilience|Understand regional dependencies, data recovery, failover authority, provider limits and tested continuity.
+Managing immutable backup controls|Verify protection against alteration, deletion, unauthorised administration and premature expiry.
+Reviewing SaaS tenant administrator roles|Identify powerful roles, assigned people, emergency access, monitoring and recurring recertification.
+Assessing supplier subcontractor chains|Understand which subcontractors handle services or data and how assurance and notification duties flow down.
+Reviewing asset disposal certificates|Check whether disposal records identify the asset, sanitisation method, provider, date and verification.
+Managing certificate renewal operations|Assign certificate owners, monitor expiry, protect private keys and test renewal and revocation procedures.
+Reviewing cryptographic key custody|Separate key administration from data access and verify authorised use, backup, recovery and rotation.
+Assessing secure collaboration guest sharing|Review invitations, external domains, link settings, sensitive workspaces, expiry and owner accountability.
+Preparing security requirements for procurement|Translate business use, data sensitivity, integration and exit needs into testable supplier requirements.
+Reviewing incident recovery communications|Coordinate accurate updates, audience approvals, operational instructions and correction of uncertain information.
 `.trim().split('\n').map((line) => line.split('|'));
 
 export const library = new Map(collections.map((group) => [group.slug,
@@ -284,6 +335,7 @@ export const blog = blogTopics.map(([title, action], position) => {
   if (position >= 90 && position < 110) return nineteenthToTwentySecondFiveBlogArticles[position - 90];
   if (position >= 110 && position < 130) return twentyThirdToTwentySixthFiveBlogArticles[position - 110];
   if (position >= 130 && position < 180) return twentySeventhToThirtySixthFiveBlogArticles[position - 130];
+  if (position >= 180 && position < 230) return thirtySeventhToFortySixthFiveBlogArticles[position - 180];
   const group = collections[[17, 18, 30, 37, 38, 39].includes(position) ? 3 : ([19, 20, 21, 22, 23, 43].includes(position) ? 4 : ([16, 24, 25, 26, 27, 28, 29, 35, 40, 41, 42, 45, 47, 48].includes(position) ? 0 : 2))];
   return { slug: slugify(title), title, summary: action, kind: 'Field Notes', sections: [
     ['Start here', action],
