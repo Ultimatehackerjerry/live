@@ -1089,7 +1089,8 @@ function hireAFirstFiveArticle(item, index) {
     ]]
   ];
   const summary = `A practical guide to scoping an authorised vulnerability assessment for ${audience}, covering asset ownership, safe testing boundaries, evidence handling, business continuity and remediation priorities.`;
-  return { ...item, summary, description: `Learn how ${audience} can scope an authorised vulnerability assessment, protect ${profile.priority}, confirm ownership and turn verified findings into manageable remediation actions.`, sections };
+  const publishableSections = sections.filter(([heading]) => !['Why a precise scope matters', 'Agree communication, escalation and stop conditions', 'Understand the assessment approach and its limits', 'Coordinate remediation without losing evidence', 'Practical checklist before signing off', 'Tailoring the scope to the organisation', 'Next steps for the service owner'].includes(heading));
+  return { ...item, summary, description: `Learn how ${audience} can scope an authorised vulnerability assessment, protect ${profile.priority}, confirm ownership and turn verified findings into manageable remediation actions.`, sections: publishableSections };
 }
 library.set('hire-a-hacker', library.get('hire-a-hacker').map((item, index) => index < hireAFirstFive.length ? hireAFirstFiveArticle(item, index) : item));
 
