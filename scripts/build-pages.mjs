@@ -12,7 +12,7 @@ const wa = 'https://wa.me/14062315371?text=Hello%20Ultimate%20Hacker%20Jerry%2C%
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
 await cp(path.join(root, 'public/assets'), path.join(out, 'assets'), { recursive: true });
-await writeFile(path.join(out, 'CNAME'), 'ultimatehackerjerry.xyz\\n');
+await writeFile(path.join(out, 'CNAME'), 'ultimatehackerjerry.xyz\n');
 function render(title, body, description, route = '/') {
  let html = layout(title, body, description || siteDescription, { path: route });
  html = html.replaceAll('https://ultimatehackerjerry.netlify.app', site);
