@@ -10,6 +10,7 @@ import { eighthFiveBlogArticles } from './blog-eighth-five.js';
 import { ninthFiveBlogArticles } from './blog-ninth-five.js';
 import { tenthFiveBlogArticles } from './blog-tenth-five.js';
 import { eleventhToFourteenthFiveBlogArticles } from './blog-eleventh-to-fourteenth-five.js';
+import { fifteenthToEighteenthFiveBlogArticles } from './blog-fifteenth-to-eighteenth-five.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -138,6 +139,26 @@ Reviewing remote access pathways|Map how staff and providers connect remotely, w
 Recording decisions during incident response|Create a reliable decision log that explains who decided what, when, on which information and with what follow-up.
 Evaluating security awareness outcomes|Measure practical changes in staff behaviour and reporting quality rather than relying on attendance figures alone.
 Preparing an annual security assurance review|Bring together control evidence, unresolved risks, supplier changes and improvement priorities for a structured yearly review.
+Establishing ownership of security controls|Make control ownership explicit so reviews, exceptions and remediation do not fall between teams.
+Reviewing administrator account recovery|Check whether privileged accounts can be recovered securely without creating an easy route around normal controls.
+Preparing a practical phishing response|Coordinate reporting, containment and evidence preservation when a suspicious message reaches staff.
+Assessing the security of file-sharing practices|Review how business files are shared, who can access them and when external permissions expire.
+Managing software update exceptions|Document why updates are delayed, what exposure remains and when the exception must be reviewed.
+Checking the security of new technology purchases|Bring security, privacy, operational and supplier questions into procurement before a service is adopted.
+Reviewing access to customer support tools|Understand what support personnel can view or change and how sensitive actions are authorised.
+Planning a secure system decommission|Retire services without losing required records or leaving data, credentials and network routes behind.
+Assessing incident escalation thresholds|Define when an event needs management attention and how urgency is distinguished from uncertainty.
+Keeping vulnerability exceptions under control|Track accepted vulnerabilities with clear rationale, compensating measures and expiry conditions.
+Reviewing the use of shared mailboxes|Check ownership, delegated access, retention and monitoring for team email accounts.
+Preparing a secure change approval record|Document the purpose, impact, testing, authority and rollback plan for material system changes.
+Understanding data flow between business systems|Map where information originates, moves, is transformed and is accessed by other services.
+Reviewing security for mobile devices|Assess enrolment, authentication, updates, data separation and response when a device is lost.
+Creating a reliable supplier access register|Maintain a current record of external identities, approved purposes, system access and review dates.
+Testing incident contact arrangements|Verify that escalation contacts and alternate communication methods work when normal channels fail.
+Evaluating endpoint detection coverage|Check whether managed devices report consistently and whether alert ownership and response are clear.
+Managing records after an employee departure|Coordinate account closure, device return, business record preservation and appropriate access transfer.
+Reviewing the security of public-facing forms|Assess what information forms collect, where submissions go and how abuse or exposure is handled.
+Preparing a measurable security improvement plan|Translate review findings into prioritised work with owners, milestones and evidence of progress.
 `.trim().split('\n').map((line) => line.split('|'));
 
 export const library = new Map(collections.map((group) => [group.slug,
@@ -166,6 +187,7 @@ export const blog = blogTopics.map(([title, action], position) => {
   if (position >= 40 && position < 45) return ninthFiveBlogArticles[position - 40];
   if (position >= 45 && position < 50) return tenthFiveBlogArticles[position - 45];
   if (position >= 50 && position < 70) return eleventhToFourteenthFiveBlogArticles[position - 50];
+  if (position >= 70 && position < 90) return fifteenthToEighteenthFiveBlogArticles[position - 70];
   const group = collections[[17, 18, 30, 37, 38, 39].includes(position) ? 3 : ([19, 20, 21, 22, 23, 43].includes(position) ? 4 : ([16, 24, 25, 26, 27, 28, 29, 35, 40, 41, 42, 45, 47, 48].includes(position) ? 0 : 2))];
   return { slug: slugify(title), title, summary: action, kind: 'Field Notes', sections: [
     ['Start here', action],
