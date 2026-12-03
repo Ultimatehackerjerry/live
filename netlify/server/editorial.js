@@ -1167,6 +1167,28 @@ library.set('asset-tracing', [
   ...library.get('asset-tracing').slice(200)
 ]);
 
+
+const assetTracingThirdHundred = library.get('asset-tracing').slice(200, 300).map((item,index) => {
+  const article = assetTracingLongFormArticle(item,index+200);
+  const audience = item.audience || item.scenario || 'the review team';
+  const subject = item.topic || item.title;
+  article.sections.push(
+    { heading: 'Build a reliable chronology from dated evidence', body: `A chronology should show what happened, when it happened, how the date was established and which source supports the entry. For ${subject}, distinguish the date a document was created, the date it was signed, the date it was sent, the date it was received and the effective date of a transaction. These may differ materially. Preserve the original date format and record any conversion, time zone or calendar assumption. Where a date is approximate or inferred, label it clearly and explain the basis. Avoid placing uncertain events in a falsely precise sequence. This gives ${audience} a chronology that can be checked and revised without obscuring uncertainty.` },
+    { heading: 'Assess changes of control without assuming a transfer', body: `A change in practical control can be relevant even where the registered owner remains unchanged. Record the specific indicator relied on, such as a change in authorised signatories, management rights, voting arrangements, custody, access credentials or contractual decision-making power. Identify the relevant date and source, and distinguish an observed change from an interpretation about its legal effect. A new contact person or administrator does not automatically establish a transfer of ownership or beneficial interest. For ${audience}, documenting the precise nature of the change helps advisers decide whether additional corporate, contractual or operational records are needed.` },
+    { heading: 'Test asset identifiers against independent attributes', body: `Names and reference numbers can be reused, mistyped or changed. Before linking two records, compare additional attributes appropriate to the asset: registration details, serial or model numbers, location, dimensions, account metadata, transaction references, counterparties or dated descriptions. Record both matching and conflicting attributes. A strong match should be supported by more than a shared generic name, while a mismatch should not be hidden simply because the overall story appears plausible. Keep the original identifier and any normalised version so the transformation can be reproduced. This method helps ${audience} reduce mistaken identity and avoid merging distinct assets into one record.` },
+    { heading: 'Document encumbrances and competing claims', body: `An asset's apparent value or availability may be affected by security interests, liens, leases, options, retention-of-title terms, litigation claims or other restrictions. Record each possible encumbrance separately, including the source, date, parties, stated scope, status and any release or variation located. Do not assume that a historical entry remains effective, or that an informal statement proves a claim has been discharged. Equally, do not describe an asset as unencumbered merely because one search returned no result. For ${audience}, a carefully qualified encumbrance schedule highlights issues that require registry checks or specialist legal review.` },
+    { heading: 'Record negative searches and their limits', body: `A search that returns no result is evidence about the search performed, not necessarily proof that an asset, person or interest does not exist. Record the database or register searched, search terms and variants, date and time, filters, geographic scope, access limitations and any result reference. Note whether the source is comprehensive, current and searchable for the relevant period. A negative result may reflect spelling variation, historic records, jurisdictional boundaries, indexing delays or restricted access. ${audience} should preserve enough detail for another reviewer to repeat the search and understand what it could not establish.` }
+  );
+  article.description = `${item.title}: a structured approach to chronology, control changes, asset identification and competing claims.`;
+  article.summary = `Shows how ${audience.toLowerCase()} can test dated records, verify asset identifiers, document restrictions and explain the limits of negative searches.`;
+  return article;
+});
+library.set('asset-tracing', [
+  ...library.get('asset-tracing').slice(0,200),
+  ...assetTracingThirdHundred,
+  ...library.get('asset-tracing').slice(300)
+]);
+
 export const blog = blogTopics.map(([title, action], position) => {
   // Keep the established slugs while serving individually researched long-form copy.
   if (position < firstFiveBlogArticles.length) return firstFiveBlogArticles[position];
