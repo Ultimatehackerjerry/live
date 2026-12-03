@@ -11,6 +11,7 @@ import { ninthFiveBlogArticles } from './blog-ninth-five.js';
 import { tenthFiveBlogArticles } from './blog-tenth-five.js';
 import { eleventhToFourteenthFiveBlogArticles } from './blog-eleventh-to-fourteenth-five.js';
 import { fifteenthToEighteenthFiveBlogArticles } from './blog-fifteenth-to-eighteenth-five.js';
+import { nineteenthToTwentySecondFiveBlogArticles } from './blog-nineteenth-to-twenty-second-five.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -159,6 +160,26 @@ Evaluating endpoint detection coverage|Check whether managed devices report cons
 Managing records after an employee departure|Coordinate account closure, device return, business record preservation and appropriate access transfer.
 Reviewing the security of public-facing forms|Assess what information forms collect, where submissions go and how abuse or exposure is handled.
 Preparing a measurable security improvement plan|Translate review findings into prioritised work with owners, milestones and evidence of progress.
+Reviewing security responsibilities in a cloud contract|Clarify which cloud security duties belong to the customer, provider and any supporting supplier.
+Preparing a controlled access recertification|Reconfirm that user access remains necessary, approved and appropriate to current responsibilities.
+Assessing risks from browser extensions|Review extension permissions, provenance, deployment and ongoing oversight in managed environments.
+Managing sensitive data in test environments|Prevent production information from spreading into development, demonstration and quality assurance systems.
+Reviewing the security of application programming interfaces|Understand how APIs authenticate callers, authorise actions, limit use and expose useful audit evidence.
+Planning a proportionate log retention policy|Set retention periods that support operational needs while respecting storage, privacy and legal constraints.
+Checking whether incident lessons are implemented|Verify that agreed improvements change real processes rather than remaining as meeting notes.
+Reviewing access to physical server areas|Connect physical entry controls, visitor records and operational responsibilities for sensitive equipment.
+Managing secrets used by automated deployments|Control how deployment credentials are created, stored, rotated, accessed and retired.
+Assessing risks in business process automation|Review automated decisions, service identities, exception handling and recovery when workflows fail.
+Preparing a defensible security risk acceptance|Ensure risk decisions identify the exposure, authority, safeguards, expiry and conditions for reconsideration.
+Reviewing data deletion requests and evidence|Coordinate authorised deletion while preserving records that must lawfully be retained.
+Checking security monitoring handoffs|Make sure alerts move from detection to triage, ownership, escalation and documented closure.
+Managing third-party software components|Track component provenance, versions, known issues and the process for responding to supplier updates.
+Reviewing privileged changes to production systems|Check that sensitive production changes are authorised, attributable, tested and independently reviewed where appropriate.
+Preparing a secure employee device return|Coordinate device recovery, business data handling, access removal and documented custody at departure.
+Assessing resilience of identity services|Understand dependencies and fallback arrangements when authentication or identity infrastructure is unavailable.
+Reviewing security requirements for new projects|Translate business context into testable security requirements, owners and acceptance evidence.
+Managing evidence from security exercises|Preserve exercise records and decisions without confusing simulated events with actual incidents.
+Building a practical security governance calendar|Schedule recurring decisions, control reviews and assurance tasks with clear owners and evidence.
 `.trim().split('\n').map((line) => line.split('|'));
 
 export const library = new Map(collections.map((group) => [group.slug,
@@ -188,6 +209,7 @@ export const blog = blogTopics.map(([title, action], position) => {
   if (position >= 45 && position < 50) return tenthFiveBlogArticles[position - 45];
   if (position >= 50 && position < 70) return eleventhToFourteenthFiveBlogArticles[position - 50];
   if (position >= 70 && position < 90) return fifteenthToEighteenthFiveBlogArticles[position - 70];
+  if (position >= 90 && position < 110) return nineteenthToTwentySecondFiveBlogArticles[position - 90];
   const group = collections[[17, 18, 30, 37, 38, 39].includes(position) ? 3 : ([19, 20, 21, 22, 23, 43].includes(position) ? 4 : ([16, 24, 25, 26, 27, 28, 29, 35, 40, 41, 42, 45, 47, 48].includes(position) ? 0 : 2))];
   return { slug: slugify(title), title, summary: action, kind: 'Field Notes', sections: [
     ['Start here', action],
