@@ -48,7 +48,7 @@ for (const group of collections) {
  await page('/' + group.slug, group.name, pageHero(group.name,group.intro,'KNOWLEDGE LIBRARY') + content(listing(items,'/' + group.slug,new URLSearchParams())),group.intro);
  for (let index = 0; index < items.length; index++) {
   const item = items[index];
-  const related = group.slug === 'hire-a-hacker' ? [items[(index + 1) % items.length], items[(index + 25) % items.length]].filter((entry) => entry.slug !== item.slug).map((entry) => ({ title: entry.title, href: '/' + group.slug + '/' + entry.slug })) : [];
+  const related = [items[(index + 1) % items.length], items[(index + 25) % items.length]].filter((entry) => entry && entry.slug !== item.slug).map((entry) => ({ title: entry.title, href: '/' + group.slug + '/' + entry.slug }));
   await page('/' + group.slug + '/' + item.slug,item.title,articleView(item,'/' + group.slug,group.name,null,related),item.description || (group.name + ' guide: ' + item.title + '. ' + item.summary));
  }
 }
