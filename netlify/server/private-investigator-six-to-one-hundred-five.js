@@ -1,7 +1,7 @@
-// Original SEO-focused Private Investigator articles 6–105.
+// Original SEO-focused Private Investigator articles 6–105; established URL slugs retained.
 export const privateInvestigatorArticlesSixToOneHundredFive = [
   {
-    "slug": "private-investigator-case-intake-questions-to-ask-before-an-investigation",
+    "slug": "record-preservation-for-logistics-teams",
     "title": "Private investigator case intake: questions to ask before an investigation",
     "summary": "A practical private investigator guide to private investigator case intake, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Private investigator case intake: questions to ask before…",
@@ -35,7 +35,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-define-a-lawful-private-investigation-scope",
+    "slug": "record-preservation-for-healthcare-organisations",
     "title": "How to define a lawful private investigation scope",
     "summary": "A practical private investigator guide to define a lawful private investigation scope, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to define a lawful private investigation scope",
@@ -69,7 +69,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "private-investigator-evidence-checklist-for-new-cases",
+    "slug": "record-preservation-for-schools",
     "title": "Private investigator evidence checklist for new cases",
     "summary": "A practical private investigator guide to private investigator evidence checklist for new cases, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Private investigator evidence checklist for new cases",
@@ -103,7 +103,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-private-investigators-verify-client-provided-documents",
+    "slug": "record-preservation-for-saas-providers",
     "title": "How private investigators verify client-provided documents",
     "summary": "A practical private investigator guide to private investigators verify client-provided documents, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How private investigators verify client-provided documents",
@@ -137,7 +137,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "building-a-defensible-investigation-chronology",
+    "slug": "record-preservation-for-professional-practices",
     "title": "Building a defensible investigation chronology",
     "summary": "A practical private investigator guide to building a defensible investigation chronology, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Building a defensible investigation chronology",
@@ -171,7 +171,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "chain-of-custody-for-private-investigation-evidence",
+    "slug": "record-preservation-for-property-managers",
     "title": "Chain of custody for private investigation evidence",
     "summary": "A practical private investigator guide to chain of custody for private investigation evidence, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Chain of custody for private investigation evidence",
@@ -205,7 +205,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-handle-conflicting-witness-accounts",
+    "slug": "record-preservation-for-creative-agencies",
     "title": "How to handle conflicting witness accounts",
     "summary": "A practical private investigator guide to handle conflicting witness accounts, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to handle conflicting witness accounts",
@@ -239,7 +239,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "preparing-neutral-witness-interview-notes",
+    "slug": "record-preservation-for-online-marketplaces",
     "title": "Preparing neutral witness interview notes",
     "summary": "A practical private investigator guide to preparing neutral witness interview notes, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Preparing neutral witness interview notes",
@@ -273,7 +273,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-assess-the-reliability-of-an-information-source",
+    "slug": "record-preservation-for-membership-organisations",
     "title": "How to assess the reliability of an information source",
     "summary": "A practical private investigator guide to assess the reliability of an information source, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to assess the reliability of an information source",
@@ -307,7 +307,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "separating-facts-allegations-and-investigative-opinions",
+    "slug": "record-preservation-for-hospitality-teams",
     "title": "Separating facts, allegations and investigative opinions",
     "summary": "A practical private investigator guide to separating facts, allegations and investigative opinions, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Separating facts, allegations and investigative opinions",
@@ -341,7 +341,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "private-investigator-report-writing-a-professional-structure",
+    "slug": "record-preservation-for-remote-first-teams",
     "title": "Private investigator report writing: a professional structure",
     "summary": "A practical private investigator guide to private investigator report writing, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Private investigator report writing: a professional struc…",
@@ -375,7 +375,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-document-investigative-limitations",
+    "slug": "record-preservation-for-startups",
     "title": "How to document investigative limitations",
     "summary": "A practical private investigator guide to document investigative limitations, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to document investigative limitations",
@@ -409,7 +409,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "open-source-intelligence-research-for-private-investigators",
+    "slug": "record-preservation-for-acquisition-teams",
     "title": "Open-source intelligence research for private investigators",
     "summary": "A practical private investigator guide to open-source intelligence research for private investigators, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Open-source intelligence research for private investigators",
@@ -443,7 +443,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "preserving-social-media-evidence-lawfully",
+    "slug": "record-preservation-for-procurement-teams",
     "title": "Preserving social media evidence lawfully",
     "summary": "A practical private investigator guide to preserving social media evidence lawfully, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Preserving social media evidence lawfully",
@@ -477,7 +477,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "verifying-online-identity-without-assuming-account-ownership",
+    "slug": "record-preservation-for-accountancy-teams",
     "title": "Verifying online identity without assuming account ownership",
     "summary": "A practical private investigator guide to verifying online identity without assuming account ownership, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Verifying online identity without assuming account ownership",
@@ -511,7 +511,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-suspected-online-impersonation",
+    "slug": "record-preservation-for-cloud-operations",
     "title": "How to investigate a suspected online impersonation",
     "summary": "A practical private investigator guide to investigate a suspected online impersonation, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a suspected online impersonation",
@@ -545,7 +545,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "private-investigator-due-diligence-on-businesses",
+    "slug": "record-preservation-for-customer-support-teams",
     "title": "Private investigator due diligence on businesses",
     "summary": "A practical private investigator guide to private investigator due diligence on businesses, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Private investigator due diligence on businesses",
@@ -579,7 +579,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-verify-a-business-address-using-lawful-sources",
+    "slug": "record-preservation-for-legal-operations",
     "title": "How to verify a business address using lawful sources",
     "summary": "A practical private investigator guide to verify a business address using lawful sources, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to verify a business address using lawful sources",
@@ -613,7 +613,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-suspected-invoice-fraud-evidence-to-preserve",
+    "slug": "record-preservation-for-executive-teams",
     "title": "Investigating suspected invoice fraud: evidence to preserve",
     "summary": "A practical private investigator guide to investigating suspected invoice fraud, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating suspected invoice fraud: evidence to preserve",
@@ -647,7 +647,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "business-email-compromise-investigation-checklist",
+    "slug": "record-preservation-for-community-organisations",
     "title": "Business email compromise investigation checklist",
     "summary": "A practical private investigator guide to business email compromise investigation checklist, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Business email compromise investigation checklist",
@@ -681,7 +681,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-disputed-payment-instruction",
+    "slug": "evidence-provenance-for-small-businesses",
     "title": "How to investigate a disputed payment instruction",
     "summary": "A practical private investigator guide to investigate a disputed payment instruction, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a disputed payment instruction",
@@ -715,7 +715,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "tracing-a-missing-business-asset-through-records",
+    "slug": "evidence-provenance-for-retail-teams",
     "title": "Tracing a missing business asset through records",
     "summary": "A practical private investigator guide to tracing a missing business asset through records, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Tracing a missing business asset through records",
@@ -749,7 +749,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-employee-data-leak-responsibly",
+    "slug": "evidence-provenance-for-charities",
     "title": "Investigating a suspected employee data leak responsibly",
     "summary": "A practical private investigator guide to investigating a suspected employee data leak responsibly, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected employee data leak responsibly",
@@ -783,7 +783,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-review-access-logs-during-an-investigation",
+    "slug": "evidence-provenance-for-financial-operations",
     "title": "How to review access logs during an investigation",
     "summary": "A practical private investigator guide to review access logs during an investigation, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to review access logs during an investigation",
@@ -817,7 +817,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-unauthorised-access-to-a-business-account",
+    "slug": "evidence-provenance-for-manufacturers",
     "title": "Investigating unauthorised access to a business account",
     "summary": "A practical private investigator guide to investigating unauthorised access to a business account, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating unauthorised access to a business account",
@@ -851,7 +851,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-document-a-suspected-stalking-concern-safely",
+    "slug": "evidence-provenance-for-logistics-teams",
     "title": "How to document a suspected stalking concern safely",
     "summary": "A practical private investigator guide to document a suspected stalking concern safely, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to document a suspected stalking concern safely",
@@ -885,7 +885,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-harassment-allegations-with-impartiality",
+    "slug": "evidence-provenance-for-healthcare-organisations",
     "title": "Investigating harassment allegations with impartiality",
     "summary": "A practical private investigator guide to investigating harassment allegations with impartiality, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating harassment allegations with impartiality",
@@ -919,7 +919,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-private-investigators-handle-sensitive-personal-information",
+    "slug": "evidence-provenance-for-schools",
     "title": "How private investigators handle sensitive personal information",
     "summary": "A practical private investigator guide to private investigators handle sensitive personal information, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How private investigators handle sensitive personal infor…",
@@ -953,7 +953,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "private-investigator-confidentiality-practical-safeguards",
+    "slug": "evidence-provenance-for-saas-providers",
     "title": "Private investigator confidentiality: practical safeguards",
     "summary": "A practical private investigator guide to private investigator confidentiality, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Private investigator confidentiality: practical safeguards",
@@ -987,7 +987,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-verify-the-authenticity-of-photographs",
+    "slug": "evidence-provenance-for-professional-practices",
     "title": "How to verify the authenticity of photographs",
     "summary": "A practical private investigator guide to verify the authenticity of photographs, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to verify the authenticity of photographs",
@@ -1021,7 +1021,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-assess-video-evidence-and-missing-context",
+    "slug": "evidence-provenance-for-property-managers",
     "title": "How to assess video evidence and missing context",
     "summary": "A practical private investigator guide to assess video evidence and missing context, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to assess video evidence and missing context",
@@ -1055,7 +1055,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "cctv-evidence-preservation-a-practical-guide",
+    "slug": "evidence-provenance-for-creative-agencies",
     "title": "CCTV evidence preservation: a practical guide",
     "summary": "A practical private investigator guide to cctv evidence preservation, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "CCTV evidence preservation: a practical guide",
@@ -1089,7 +1089,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-property-damage-incident",
+    "slug": "evidence-provenance-for-online-marketplaces",
     "title": "Investigating a suspected property damage incident",
     "summary": "A practical private investigator guide to investigating a suspected property damage incident, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected property damage incident",
@@ -1123,7 +1123,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "property-ownership-research-using-official-records",
+    "slug": "evidence-provenance-for-membership-organisations",
     "title": "Property ownership research using official records",
     "summary": "A practical private investigator guide to property ownership research using official records, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Property ownership research using official records",
@@ -1157,7 +1157,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-landlord-and-tenant-dispute-fairly",
+    "slug": "evidence-provenance-for-hospitality-teams",
     "title": "How to investigate a landlord and tenant dispute fairly",
     "summary": "A practical private investigator guide to investigate a landlord and tenant dispute fairly, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a landlord and tenant dispute fairly",
@@ -1191,7 +1191,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-insurance-claim-inconsistency",
+    "slug": "evidence-provenance-for-remote-first-teams",
     "title": "Investigating a suspected insurance claim inconsistency",
     "summary": "A practical private investigator guide to investigating a suspected insurance claim inconsistency, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected insurance claim inconsistency",
@@ -1225,7 +1225,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-prepare-evidence-for-an-insurance-claim-review",
+    "slug": "evidence-provenance-for-startups",
     "title": "How to prepare evidence for an insurance claim review",
     "summary": "A practical private investigator guide to prepare evidence for an insurance claim review, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to prepare evidence for an insurance claim review",
@@ -1259,7 +1259,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-suspected-contractor-misconduct",
+    "slug": "evidence-provenance-for-acquisition-teams",
     "title": "Investigating suspected contractor misconduct",
     "summary": "A practical private investigator guide to investigating suspected contractor misconduct, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating suspected contractor misconduct",
@@ -1293,7 +1293,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "supplier-due-diligence-for-private-clients-and-businesses",
+    "slug": "evidence-provenance-for-procurement-teams",
     "title": "Supplier due diligence for private clients and businesses",
     "summary": "A practical private investigator guide to supplier due diligence for private clients and businesses, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Supplier due diligence for private clients and businesses",
@@ -1327,7 +1327,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-missing-shipment",
+    "slug": "evidence-provenance-for-accountancy-teams",
     "title": "How to investigate a missing shipment",
     "summary": "A practical private investigator guide to investigate a missing shipment, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a missing shipment",
@@ -1361,7 +1361,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-suspected-cargo-theft-through-records",
+    "slug": "evidence-provenance-for-cloud-operations",
     "title": "Investigating suspected cargo theft through records",
     "summary": "A practical private investigator guide to investigating suspected cargo theft through records, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating suspected cargo theft through records",
@@ -1395,7 +1395,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-document-a-workplace-incident-chronology",
+    "slug": "evidence-provenance-for-customer-support-teams",
     "title": "How to document a workplace incident chronology",
     "summary": "A practical private investigator guide to document a workplace incident chronology, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to document a workplace incident chronology",
@@ -1429,7 +1429,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-workplace-grievance-impartially",
+    "slug": "evidence-provenance-for-legal-operations",
     "title": "Investigating a workplace grievance impartially",
     "summary": "A practical private investigator guide to investigating a workplace grievance impartially, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a workplace grievance impartially",
@@ -1463,7 +1463,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-conduct-a-conflict-of-interest-check-before-an-investigation",
+    "slug": "evidence-provenance-for-executive-teams",
     "title": "How to conduct a conflict-of-interest check before an investigation",
     "summary": "A practical private investigator guide to conduct a conflict-of-interest check before an investigation, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to conduct a conflict-of-interest check before an inv…",
@@ -1497,7 +1497,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "private-investigator-engagement-letters-essential-clauses",
+    "slug": "evidence-provenance-for-community-organisations",
     "title": "Private investigator engagement letters: essential clauses",
     "summary": "A practical private investigator guide to private investigator engagement letters, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Private investigator engagement letters: essential clauses",
@@ -1531,7 +1531,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-verify-a-client-s-authority-to-request-an-investigation",
+    "slug": "incident-chronologies-for-small-businesses",
     "title": "How to verify a client's authority to request an investigation",
     "summary": "A practical private investigator guide to verify a client's authority to request an investigation, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to verify a client's authority to request an investig…",
@@ -1565,7 +1565,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "what-a-private-investigator-can-and-cannot-do",
+    "slug": "incident-chronologies-for-retail-teams",
     "title": "What a private investigator can and cannot do",
     "summary": "A practical private investigator guide to private investigator can and cannot do, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "What a private investigator can and cannot do",
@@ -1599,7 +1599,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "choosing-a-licensed-private-investigator-questions-to-ask",
+    "slug": "incident-chronologies-for-charities",
     "title": "Choosing a licensed private investigator: questions to ask",
     "summary": "A practical private investigator guide to choosing a licensed private investigator, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Choosing a licensed private investigator: questions to ask",
@@ -1633,7 +1633,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-compare-private-investigation-quotes",
+    "slug": "incident-chronologies-for-financial-operations",
     "title": "How to compare private investigation quotes",
     "summary": "A practical private investigator guide to compare private investigation quotes, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to compare private investigation quotes",
@@ -1667,7 +1667,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-private-investigators-should-manage-client-expectations",
+    "slug": "incident-chronologies-for-manufacturers",
     "title": "How private investigators should manage client expectations",
     "summary": "A practical private investigator guide to private investigators should manage client expectations, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How private investigators should manage client expectations",
@@ -1701,7 +1701,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "preparing-an-investigation-evidence-register",
+    "slug": "incident-chronologies-for-logistics-teams",
     "title": "Preparing an investigation evidence register",
     "summary": "A practical private investigator guide to preparing an investigation evidence register, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Preparing an investigation evidence register",
@@ -1735,7 +1735,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-preserve-original-emails-for-an-investigation",
+    "slug": "incident-chronologies-for-healthcare-organisations",
     "title": "How to preserve original emails for an investigation",
     "summary": "A practical private investigator guide to preserve original emails for an investigation, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to preserve original emails for an investigation",
@@ -1769,7 +1769,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-deleted-business-records-lawfully",
+    "slug": "incident-chronologies-for-schools",
     "title": "Investigating deleted business records lawfully",
     "summary": "A practical private investigator guide to investigating deleted business records lawfully, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating deleted business records lawfully",
@@ -1803,7 +1803,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-disputed-contract-signature",
+    "slug": "incident-chronologies-for-saas-providers",
     "title": "How to investigate a disputed contract signature",
     "summary": "A practical private investigator guide to investigate a disputed contract signature, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a disputed contract signature",
@@ -1837,7 +1837,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "verifying-the-history-of-a-digital-document",
+    "slug": "incident-chronologies-for-professional-practices",
     "title": "Verifying the history of a digital document",
     "summary": "A practical private investigator guide to verifying the history of a digital document, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Verifying the history of a digital document",
@@ -1871,7 +1871,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-document-a-suspected-forged-document",
+    "slug": "incident-chronologies-for-property-managers",
     "title": "How to document a suspected forged document",
     "summary": "A practical private investigator guide to document a suspected forged document, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to document a suspected forged document",
@@ -1905,7 +1905,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-business-identity-fraud",
+    "slug": "incident-chronologies-for-creative-agencies",
     "title": "Investigating a suspected business identity fraud",
     "summary": "A practical private investigator guide to investigating a suspected business identity fraud, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected business identity fraud",
@@ -1939,7 +1939,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-fake-website-impersonating-a-company",
+    "slug": "incident-chronologies-for-online-marketplaces",
     "title": "How to investigate a fake website impersonating a company",
     "summary": "A practical private investigator guide to investigate a fake website impersonating a company, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a fake website impersonating a company",
@@ -1973,7 +1973,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "domain-and-website-evidence-for-private-investigations",
+    "slug": "incident-chronologies-for-membership-organisations",
     "title": "Domain and website evidence for private investigations",
     "summary": "A practical private investigator guide to domain and website evidence for private investigations, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Domain and website evidence for private investigations",
@@ -2007,7 +2007,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-online-marketplace-scam",
+    "slug": "incident-chronologies-for-hospitality-teams",
     "title": "Investigating a suspected online marketplace scam",
     "summary": "A practical private investigator guide to investigating a suspected online marketplace scam, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected online marketplace scam",
@@ -2041,7 +2041,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-romance-scam-without-unsafe-contact",
+    "slug": "incident-chronologies-for-remote-first-teams",
     "title": "How to investigate a romance scam without unsafe contact",
     "summary": "A practical private investigator guide to investigate a romance scam without unsafe contact, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a romance scam without unsafe contact",
@@ -2075,7 +2075,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "recognising-recovery-fraud-after-an-online-scam",
+    "slug": "incident-chronologies-for-startups",
     "title": "Recognising recovery fraud after an online scam",
     "summary": "A practical private investigator guide to recognising recovery fraud after an online scam, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Recognising recovery fraud after an online scam",
@@ -2109,7 +2109,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-suspected-cryptocurrency-fraud-using-public-records",
+    "slug": "incident-chronologies-for-acquisition-teams",
     "title": "Investigating suspected cryptocurrency fraud using public records",
     "summary": "A practical private investigator guide to investigating suspected cryptocurrency fraud using public records, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating suspected cryptocurrency fraud using public…",
@@ -2143,7 +2143,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-prepare-cryptocurrency-evidence-for-an-investigator",
+    "slug": "incident-chronologies-for-procurement-teams",
     "title": "How to prepare cryptocurrency evidence for an investigator",
     "summary": "A practical private investigator guide to prepare cryptocurrency evidence for an investigator, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to prepare cryptocurrency evidence for an investigator",
@@ -2177,7 +2177,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "understanding-the-limits-of-cryptocurrency-tracing",
+    "slug": "incident-chronologies-for-accountancy-teams",
     "title": "Understanding the limits of cryptocurrency tracing",
     "summary": "A practical private investigator guide to understanding the limits of cryptocurrency tracing, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Understanding the limits of cryptocurrency tracing",
@@ -2211,7 +2211,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-data-breach-for-a-small-business",
+    "slug": "incident-chronologies-for-cloud-operations",
     "title": "Investigating a suspected data breach for a small business",
     "summary": "A practical private investigator guide to investigating a suspected data breach for a small business, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected data breach for a small business",
@@ -2245,7 +2245,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-preserve-cloud-account-evidence",
+    "slug": "incident-chronologies-for-customer-support-teams",
     "title": "How to preserve cloud account evidence",
     "summary": "A practical private investigator guide to preserve cloud account evidence, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to preserve cloud account evidence",
@@ -2279,7 +2279,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-suspicious-administrator-activity",
+    "slug": "incident-chronologies-for-legal-operations",
     "title": "Investigating suspicious administrator activity",
     "summary": "A practical private investigator guide to investigating suspicious administrator activity, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating suspicious administrator activity",
@@ -2313,7 +2313,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-review-third-party-access-during-an-investigation",
+    "slug": "incident-chronologies-for-executive-teams",
     "title": "How to review third-party access during an investigation",
     "summary": "A practical private investigator guide to review third-party access during an investigation, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to review third-party access during an investigation",
@@ -2347,7 +2347,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-privacy-complaint",
+    "slug": "incident-chronologies-for-community-organisations",
     "title": "Investigating a suspected privacy complaint",
     "summary": "A practical private investigator guide to investigating a suspected privacy complaint, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected privacy complaint",
@@ -2381,7 +2381,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-disputed-customer-service-interaction",
+    "slug": "access-review-boundaries-for-small-businesses",
     "title": "How to investigate a disputed customer service interaction",
     "summary": "A practical private investigator guide to investigate a disputed customer service interaction, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a disputed customer service interaction",
@@ -2415,7 +2415,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-suspected-misuse-of-company-property",
+    "slug": "access-review-boundaries-for-retail-teams",
     "title": "Investigating suspected misuse of company property",
     "summary": "A practical private investigator guide to investigating suspected misuse of company property, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating suspected misuse of company property",
@@ -2449,7 +2449,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-missing-laptop-or-mobile-device",
+    "slug": "access-review-boundaries-for-charities",
     "title": "How to investigate a missing laptop or mobile device",
     "summary": "A practical private investigator guide to investigate a missing laptop or mobile device, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a missing laptop or mobile device",
@@ -2483,7 +2483,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "private-investigation-of-a-suspected-insurance-identity-mismatch",
+    "slug": "access-review-boundaries-for-financial-operations",
     "title": "Private investigation of a suspected insurance identity mismatch",
     "summary": "A practical private investigator guide to private investigation of a suspected insurance identity mismatch, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Private investigation of a suspected insurance identity m…",
@@ -2517,7 +2517,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-suspected-benefits-or-expense-claim-discrepancy",
+    "slug": "access-review-boundaries-for-manufacturers",
     "title": "How to investigate a suspected benefits or expense claim discrepancy",
     "summary": "A practical private investigator guide to investigate a suspected benefits or expense claim discrepancy, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a suspected benefits or expense claim…",
@@ -2551,7 +2551,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-procurement-irregularities-fairly",
+    "slug": "access-review-boundaries-for-logistics-teams",
     "title": "Investigating procurement irregularities fairly",
     "summary": "A practical private investigator guide to investigating procurement irregularities fairly, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating procurement irregularities fairly",
@@ -2585,7 +2585,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-conflict-in-supplier-invoices",
+    "slug": "access-review-boundaries-for-healthcare-organisations",
     "title": "How to investigate a conflict in supplier invoices",
     "summary": "A practical private investigator guide to investigate a conflict in supplier invoices, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a conflict in supplier invoices",
@@ -2619,7 +2619,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-breach-of-confidentiality",
+    "slug": "access-review-boundaries-for-schools",
     "title": "Investigating a suspected breach of confidentiality",
     "summary": "A practical private investigator guide to investigating a suspected breach of confidentiality, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected breach of confidentiality",
@@ -2653,7 +2653,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-unauthorised-file-sharing",
+    "slug": "access-review-boundaries-for-saas-providers",
     "title": "How to investigate unauthorised file sharing",
     "summary": "A practical private investigator guide to investigate unauthorised file sharing, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate unauthorised file sharing",
@@ -2687,7 +2687,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-suspicious-changes-to-company-records",
+    "slug": "access-review-boundaries-for-professional-practices",
     "title": "Investigating suspicious changes to company records",
     "summary": "A practical private investigator guide to investigating suspicious changes to company records, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating suspicious changes to company records",
@@ -2721,7 +2721,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-suspected-records-retention-failure",
+    "slug": "access-review-boundaries-for-property-managers",
     "title": "How to investigate a suspected records retention failure",
     "summary": "A practical private investigator guide to investigate a suspected records retention failure, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a suspected records retention failure",
@@ -2755,7 +2755,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-breach-of-a-non-disclosure-agreement",
+    "slug": "access-review-boundaries-for-creative-agencies",
     "title": "Investigating a suspected breach of a non-disclosure agreement",
     "summary": "A practical private investigator guide to investigating a suspected breach of a non-disclosure agreement, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected breach of a non-disclosure agre…",
@@ -2789,7 +2789,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-disputed-business-meeting-record",
+    "slug": "access-review-boundaries-for-online-marketplaces",
     "title": "How to investigate a disputed business meeting record",
     "summary": "A practical private investigator guide to investigate a disputed business meeting record, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a disputed business meeting record",
@@ -2823,7 +2823,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-disputed-telephone-conversation",
+    "slug": "access-review-boundaries-for-membership-organisations",
     "title": "Investigating a disputed telephone conversation",
     "summary": "A practical private investigator guide to investigating a disputed telephone conversation, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a disputed telephone conversation",
@@ -2857,7 +2857,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-preserve-text-messages-for-an-investigation",
+    "slug": "access-review-boundaries-for-hospitality-teams",
     "title": "How to preserve text messages for an investigation",
     "summary": "A practical private investigator guide to preserve text messages for an investigation, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to preserve text messages for an investigation",
@@ -2891,7 +2891,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-breach-of-workplace-policy",
+    "slug": "access-review-boundaries-for-remote-first-teams",
     "title": "Investigating a suspected breach of workplace policy",
     "summary": "A practical private investigator guide to investigating a suspected breach of workplace policy, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected breach of workplace policy",
@@ -2925,7 +2925,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-an-anonymous-complaint-responsibly",
+    "slug": "access-review-boundaries-for-startups",
     "title": "How to investigate an anonymous complaint responsibly",
     "summary": "A practical private investigator guide to investigate an anonymous complaint responsibly, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate an anonymous complaint responsibly",
@@ -2959,7 +2959,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-false-online-review",
+    "slug": "access-review-boundaries-for-acquisition-teams",
     "title": "Investigating a suspected false online review",
     "summary": "A practical private investigator guide to investigating a suspected false online review, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected false online review",
@@ -2993,7 +2993,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-document-reputational-harm-from-online-content",
+    "slug": "access-review-boundaries-for-procurement-teams",
     "title": "How to document reputational harm from online content",
     "summary": "A practical private investigator guide to document reputational harm from online content, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to document reputational harm from online content",
@@ -3027,7 +3027,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-breach-of-a-non-compete-or-solicitation-restriction",
+    "slug": "access-review-boundaries-for-accountancy-teams",
     "title": "Investigating a suspected breach of a non-compete or solicitation restriction",
     "summary": "A practical private investigator guide to investigating a suspected breach of a non-compete or solicitation restriction, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected breach of a non-compete or soli…",
@@ -3061,7 +3061,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-suspected-misuse-of-customer-lists",
+    "slug": "access-review-boundaries-for-cloud-operations",
     "title": "How to investigate a suspected misuse of customer lists",
     "summary": "A practical private investigator guide to investigate a suspected misuse of customer lists, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a suspected misuse of customer lists",
@@ -3095,7 +3095,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-breach-of-a-franchise-agreement",
+    "slug": "access-review-boundaries-for-customer-support-teams",
     "title": "Investigating a suspected breach of a franchise agreement",
     "summary": "A practical private investigator guide to investigating a suspected breach of a franchise agreement, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected breach of a franchise agreement",
@@ -3129,7 +3129,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-a-disputed-delivery-or-service-completion",
+    "slug": "access-review-boundaries-for-legal-operations",
     "title": "How to investigate a disputed delivery or service completion",
     "summary": "A practical private investigator guide to investigate a disputed delivery or service completion, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate a disputed delivery or service completion",
@@ -3163,7 +3163,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-misuse-of-business-expense-cards",
+    "slug": "access-review-boundaries-for-executive-teams",
     "title": "Investigating a suspected misuse of business expense cards",
     "summary": "A practical private investigator guide to investigating a suspected misuse of business expense cards, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected misuse of business expense cards",
@@ -3197,7 +3197,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-investigate-suspicious-changes-to-supplier-bank-details",
+    "slug": "access-review-boundaries-for-community-organisations",
     "title": "How to investigate suspicious changes to supplier bank details",
     "summary": "A practical private investigator guide to investigate suspicious changes to supplier bank details, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to investigate suspicious changes to supplier bank de…",
@@ -3231,7 +3231,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-a-suspected-procurement-kickback-concern",
+    "slug": "disputed-communications-for-small-businesses",
     "title": "Investigating a suspected procurement kickback concern",
     "summary": "A practical private investigator guide to investigating a suspected procurement kickback concern, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating a suspected procurement kickback concern",
@@ -3265,7 +3265,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-preserve-evidence-after-a-suspected-fraud",
+    "slug": "disputed-communications-for-retail-teams",
     "title": "How to preserve evidence after a suspected fraud",
     "summary": "A practical private investigator guide to preserve evidence after a suspected fraud, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to preserve evidence after a suspected fraud",
@@ -3299,7 +3299,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "private-investigator-case-management-file-structure-and-controls",
+    "slug": "disputed-communications-for-charities",
     "title": "Private investigator case management: file structure and controls",
     "summary": "A practical private investigator guide to private investigator case management, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Private investigator case management: file structure and…",
@@ -3333,7 +3333,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "how-to-secure-a-private-investigation-evidence-file",
+    "slug": "disputed-communications-for-financial-operations",
     "title": "How to secure a private investigation evidence file",
     "summary": "A practical private investigator guide to secure a private investigation evidence file, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "How to secure a private investigation evidence file",
@@ -3367,7 +3367,7 @@ export const privateInvestigatorArticlesSixToOneHundredFive = [
     ]
   },
   {
-    "slug": "investigating-cross-border-business-records-lawfully",
+    "slug": "disputed-communications-for-manufacturers",
     "title": "Investigating cross-border business records lawfully",
     "summary": "A practical private investigator guide to investigating cross-border business records lawfully, with clear steps for lawful scope, evidence preservation, source assessment, privacy safeguards and professional reporting. Understand what records can establish, how to document uncertainty and when to refer decisions to qualified advisers.",
     "metaTitle": "Investigating cross-border business records lawfully",
