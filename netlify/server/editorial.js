@@ -13,6 +13,7 @@ import { eleventhToFourteenthFiveBlogArticles } from './blog-eleventh-to-fourtee
 import { fifteenthToEighteenthFiveBlogArticles } from './blog-fifteenth-to-eighteenth-five.js';
 import { nineteenthToTwentySecondFiveBlogArticles } from './blog-nineteenth-to-twenty-second-five.js';
 import { twentyThirdToTwentySixthFiveBlogArticles } from './blog-twenty-third-to-twenty-sixth-five.js';
+import { twentySeventhToThirtySixthFiveBlogArticles } from './blog-twenty-seventh-to-thirty-sixth-five.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -181,6 +182,56 @@ Assessing resilience of identity services|Understand dependencies and fallback a
 Reviewing security requirements for new projects|Translate business context into testable security requirements, owners and acceptance evidence.
 Managing evidence from security exercises|Preserve exercise records and decisions without confusing simulated events with actual incidents.
 Building a practical security governance calendar|Schedule recurring decisions, control reviews and assurance tasks with clear owners and evidence.
+Reviewing SaaS vendor security before adoption|Assess identity, data handling, integrations, resilience and contractual safeguards before approving a cloud service.
+Designing a secure API lifecycle|Control API ownership, authentication, authorisation, secrets, monitoring, versioning and retirement from design to shutdown.
+Managing application secrets safely|Reduce exposure of passwords, tokens, certificates and keys across development, deployment and operations.
+Creating a practical data classification scheme|Connect information sensitivity to handling, access, retention, sharing and disposal decisions.
+Reviewing network segmentation controls|Determine whether network boundaries meaningfully restrict access between users, workloads and sensitive services.
+Strengthening DNS security and governance|Review domain ownership, resolver configuration, change control, protective monitoring and recovery.
+Planning endpoint isolation during an incident|Define safe, authorised methods to contain compromised devices while preserving essential business operations.
+Investigating suspicious mailbox activity|Use authorised audit records to assess unusual sign-ins, mailbox rules, forwarding and delegated access.
+Assessing public cloud storage exposure|Identify unintended access to object stores, shared files, snapshots and exported datasets.
+Controlling emergency privileged access|Make urgent administrator access accountable, limited, monitored and subject to prompt review.
+Reviewing identity federation trust|Assess the security and operational impact of trust relationships between identity providers and applications.
+Evaluating single sign-on deployment readiness|Confirm application access, recovery, session controls and account lifecycle remain reliable after SSO rollout.
+Responding to multi-factor authentication fatigue|Review repeated authentication prompts and improve controls against approval manipulation.
+Reviewing physical access to technical areas|Assess authorisation, visitor handling, access logs and safeguards for rooms containing critical technology.
+Setting retention rules for security camera footage|Balance incident investigation needs, privacy, access controls and defensible deletion practices.
+Assessing container and orchestration security|Review workload identity, image provenance, secrets, cluster permissions and runtime exposure.
+Securing CI/CD pipeline permissions|Limit who can alter build workflows, access deployment credentials and promote software to production.
+Reviewing software dependency risk|Understand how third-party packages enter products and how vulnerable or abandoned dependencies are handled.
+Establishing a software bill of materials process|Create useful component inventories and connect them to release, vulnerability and supplier workflows.
+Managing vulnerability disclosure from researchers|Provide a safe, clear process for receiving, validating and coordinating reports of security weaknesses.
+Preparing for a ransomware recovery exercise|Test recovery decisions, dependencies, restoration evidence and business priorities without disrupting production.
+Reviewing backup restoration test results|Determine whether restoration evidence proves critical services and information can be recovered within agreed objectives.
+Managing database administrator access|Restrict powerful database permissions and ensure sensitive queries and changes are attributable.
+Assessing database encryption and key controls|Review encryption coverage, key custody, access separation, backup handling and operational recovery.
+Reviewing log integrity and tamper resistance|Establish whether important security records are complete, protected and usable for later investigation.
+Improving time synchronisation for investigations|Reduce timestamp ambiguity across endpoints, cloud services, network devices and evidence sources.
+Assessing security monitoring coverage|Check whether monitoring detects meaningful events across critical assets and operational pathways.
+Reviewing security alert triage quality|Determine whether alerts are prioritised consistently and escalated with sufficient context.
+Managing security operations handovers|Keep incident context, open alerts, risks and response responsibilities intact across shifts and teams.
+Preparing a cloud incident evidence checklist|Identify relevant cloud control-plane, identity, workload and provider records before an incident occurs.
+Reviewing cloud account ownership and separation|Ensure subscriptions, projects and accounts have clear owners and appropriate boundaries.
+Assessing cloud configuration drift|Detect and govern changes between approved cloud baselines and live resource settings.
+Securing cloud control-plane administration|Limit and monitor permissions that can alter cloud identity, networking, logging and core resources.
+Reviewing cloud workload identity|Replace unnecessary long-lived credentials with controlled identities and scoped workload permissions.
+Managing cross-account cloud access|Make access between cloud accounts explicit, restricted and reviewable.
+Assessing SaaS data export controls|Understand who can export business data, where exports are stored and how copies are governed.
+Reviewing secure file transfer arrangements|Ensure sensitive files move through approved channels with appropriate access, integrity and retention controls.
+Managing removable media exceptions|Control authorised use of portable storage where business or technical needs make it necessary.
+Assessing mobile application permissions|Review the data and device capabilities granted to business mobile applications.
+Reviewing mobile device offboarding|Ensure organisational data, accounts, certificates and management profiles are removed when devices leave service.
+Managing certificate lifecycle and expiry|Prevent service outages and trust failures caused by expired, misissued or unmanaged certificates.
+Reviewing public key infrastructure operations|Assess certificate issuance, trust anchors, administrator separation, audit and recovery procedures.
+Assessing secure email authentication|Review SPF, DKIM and DMARC configuration and how domain authentication failures are handled.
+Reviewing domain registrar security|Protect domain ownership and DNS administration against account compromise and unauthorised changes.
+Preparing a defensible data deletion process|Show that information is removed from active systems and residual copies are understood and governed.
+Assessing data minimisation in business workflows|Reduce unnecessary collection, copying and retention while preserving legitimate operational needs.
+Reviewing privacy and security incident coordination|Clarify how security teams, privacy specialists, legal advisers and business owners work together.
+Managing security risks in business process automation|Ensure automated workflows use approved identities, validated inputs, bounded actions and traceable outcomes.
+Reviewing robotic process automation access|Prevent bots from accumulating excessive permissions or using unmanaged credentials.
+Assessing AI service data handling|Understand what information an AI service receives, retains, shares or uses through connected features.
 Reviewing security controls for mergers and acquisitions|Assess technology, access, data and operational risks before and after an organisational transaction.
 Preparing a secure data migration plan|Control the movement, validation, access and retirement of information during system migration.
 Assessing the security of managed service providers|Review delegated administration, monitoring, subcontractors and evidence across managed services.
@@ -232,6 +283,7 @@ export const blog = blogTopics.map(([title, action], position) => {
   if (position >= 70 && position < 90) return fifteenthToEighteenthFiveBlogArticles[position - 70];
   if (position >= 90 && position < 110) return nineteenthToTwentySecondFiveBlogArticles[position - 90];
   if (position >= 110 && position < 130) return twentyThirdToTwentySixthFiveBlogArticles[position - 110];
+  if (position >= 130 && position < 180) return twentySeventhToThirtySixthFiveBlogArticles[position - 130];
   const group = collections[[17, 18, 30, 37, 38, 39].includes(position) ? 3 : ([19, 20, 21, 22, 23, 43].includes(position) ? 4 : ([16, 24, 25, 26, 27, 28, 29, 35, 40, 41, 42, 45, 47, 48].includes(position) ? 0 : 2))];
   return { slug: slugify(title), title, summary: action, kind: 'Field Notes', sections: [
     ['Start here', action],
