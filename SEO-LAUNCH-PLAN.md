@@ -7,7 +7,7 @@ Legend: DONE = changed in this code drop and tested locally · YOU = needs your 
 | Item | Status | Notes |
 |---|---|---|
 | Review pages, navigation, mobile layout | DONE | Rendered the home, contact, hub and guide pages at 1280px and 390px. Floating buttons (AI chat left, live chat centre, WhatsApp right) fit without overlap down to 320px. |
-| Broken links | DONE | Crawled all 2,566 sitemap URLs (11 core pages, 5 hubs, 50 blog posts, 2,500 guides): every URL returns 200, each has exactly one H1 and a canonical tag. 70 distinct internal links from the key pages all resolve. |
+| Broken links | DONE | Crawled the original 2,566 sitemap URLs (since consolidated to 166: 11 core pages, 5 hubs, 50 blog posts, 100 guides): every URL returns 200, each has exactly one H1 and a canonical tag. 70 distinct internal links from the key pages all resolve. |
 | Technical fixes | DONE | Search-result URLs (`?q=`) are `noindex` and canonicalised to the hub; `?page=N` self-canonicalises; 404s are `noindex`; HSTS header added. |
 | Domain and HTTPS | DONE / YOU | Netlify serves HTTPS. All canonicals use `SITE_URL` (default the netlify.app address). **If you attach a custom domain, set `SITE_URL` to it** so canonicals and sitemaps use the right address, then re-verify it in Search Console as a new property. |
 | Contact number hidden | DONE | The business number is no longer in any page, schema or chat reply. WhatsApp is reached through `/whatsapp` (redirect), so the number is not in the page source either. |
@@ -47,5 +47,5 @@ Verification is installed two ways: the meta tag (primary, on every page) and th
 | `/private-investigator` | Digital investigations | digital private investigator UK; digital evidence investigation |
 | `/services` | Service comparison | vulnerability assessment; web application security testing; incident response UK |
 
-### Risk to manage: scaled, templated guides
-The five 500-guide libraries (2,500 pages) are generated from 20 topics × 25 sectors per library with shared wording. Google can treat large volumes of near-identical pages as low-value, which can hold back the whole site. Recommended: index the core pages and blog first, then rewrite the 50–100 guides closest to your services with original detail before submitting the guide sitemaps. If you'd rather not wait, tell me and I'll add `noindex` to the 2,500 guides until they are improved.
+### Scaled, templated guides – addressed
+The 2,500 templated guides were consolidated into 100 topic guides (20 per library). The 2,500 old URLs 301-redirect to them and the sitemaps list only the 100 new URLs plus core pages and blog. Remaining task (NEXT): the 100 guides are still short and partly shared wording. Rewrite the ones closest to your services with original, expert detail (examples, checklists, FAQs) and, in Search Console, submit the updated sitemaps and use Validate Fix / request re-crawl for the hubs.

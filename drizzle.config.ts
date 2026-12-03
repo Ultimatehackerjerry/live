@@ -1,6 +1,7 @@
-// Plain config object (no runtime import) so drizzle-kit can load it even when run via npx.
-export default {
+import { defineConfig } from 'drizzle-kit';
+
+export default defineConfig({
   dialect: 'postgresql',
   schema: './db/schema.ts',
   out: 'netlify/database/migrations',
-};
+});
