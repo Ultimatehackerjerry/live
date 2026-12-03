@@ -12,6 +12,7 @@ import { tenthFiveBlogArticles } from './blog-tenth-five.js';
 import { eleventhToFourteenthFiveBlogArticles } from './blog-eleventh-to-fourteenth-five.js';
 import { fifteenthToEighteenthFiveBlogArticles } from './blog-fifteenth-to-eighteenth-five.js';
 import { nineteenthToTwentySecondFiveBlogArticles } from './blog-nineteenth-to-twenty-second-five.js';
+import { twentyThirdToTwentySixthFiveBlogArticles } from './blog-twenty-third-to-twenty-sixth-five.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -180,6 +181,26 @@ Assessing resilience of identity services|Understand dependencies and fallback a
 Reviewing security requirements for new projects|Translate business context into testable security requirements, owners and acceptance evidence.
 Managing evidence from security exercises|Preserve exercise records and decisions without confusing simulated events with actual incidents.
 Building a practical security governance calendar|Schedule recurring decisions, control reviews and assurance tasks with clear owners and evidence.
+Reviewing security controls for mergers and acquisitions|Assess technology, access, data and operational risks before and after an organisational transaction.
+Preparing a secure data migration plan|Control the movement, validation, access and retirement of information during system migration.
+Assessing the security of managed service providers|Review delegated administration, monitoring, subcontractors and evidence across managed services.
+Managing cryptographic key ownership and recovery|Establish clear ownership, access safeguards, backup and recovery for business encryption keys.
+Reviewing account provisioning workflows|Check that new accounts receive approved access and that changes are traceable and timely.
+Evaluating the security of collaboration platforms|Review sharing settings, guest access, retention, integrations and oversight of collaboration services.
+Preparing a controlled forensic acquisition|Plan authorised collection so relevant digital material is preserved, documented and handled consistently.
+Reviewing security incident notification clauses|Check whether supplier contracts define practical notification triggers, contacts, timing and cooperation.
+Assessing risks from unsupported technology|Identify unsupported systems, business dependencies, compensating safeguards and a realistic retirement plan.
+Managing data transfers across jurisdictions|Map international data flows and coordinate security, privacy and legal review of transfer arrangements.
+Reviewing access to backup repositories|Ensure backup data and administration are separated, restricted, monitored and recoverable.
+Preparing a secure release management process|Connect release approvals, testing, deployment evidence, rollback and post-release monitoring.
+Assessing the quality of vulnerability scan results|Validate scope, asset coverage, false positives, severity context and remediation decisions.
+Reviewing business email forwarding rules|Identify unauthorised forwarding, risky mailbox rules and gaps in oversight of message routing.
+Managing security risks in mergers of IT environments|Plan identity, network, endpoint and data integration without creating unmanaged trust paths.
+Preparing an evidence-based supplier exit|Confirm access removal, data return, deletion evidence, transition support and residual dependencies.
+Reviewing security controls for remote support|Ensure remote assistance is approved, attributable, time-limited and appropriately monitored.
+Assessing the integrity of software release artifacts|Verify provenance, build identity, signing, storage and deployment of released software.
+Managing security exceptions for legacy systems|Document unavoidable weaknesses, compensating measures, accountable acceptance and retirement milestones.
+Preparing a practical cyber incident communications plan|Define audiences, approval paths, factual updates and coordination during a disruptive cyber event.
 `.trim().split('\n').map((line) => line.split('|'));
 
 export const library = new Map(collections.map((group) => [group.slug,
@@ -210,6 +231,7 @@ export const blog = blogTopics.map(([title, action], position) => {
   if (position >= 50 && position < 70) return eleventhToFourteenthFiveBlogArticles[position - 50];
   if (position >= 70 && position < 90) return fifteenthToEighteenthFiveBlogArticles[position - 70];
   if (position >= 90 && position < 110) return nineteenthToTwentySecondFiveBlogArticles[position - 90];
+  if (position >= 110 && position < 130) return twentyThirdToTwentySixthFiveBlogArticles[position - 110];
   const group = collections[[17, 18, 30, 37, 38, 39].includes(position) ? 3 : ([19, 20, 21, 22, 23, 43].includes(position) ? 4 : ([16, 24, 25, 26, 27, 28, 29, 35, 40, 41, 42, 45, 47, 48].includes(position) ? 0 : 2))];
   return { slug: slugify(title), title, summary: action, kind: 'Field Notes', sections: [
     ['Start here', action],
