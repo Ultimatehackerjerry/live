@@ -46,7 +46,11 @@ await page('/contact','Contact',contact,'Email Ultimate Hacker Jerry or message 
 for (const group of collections) {
  const items = library.get(group.slug) || [];
  await page('/' + group.slug, group.name, pageHero(group.name,group.intro,'KNOWLEDGE LIBRARY') + content(listing(items,'/' + group.slug,new URLSearchParams())),group.intro);
- for (const item of items) await page('/' + group.slug + '/' + item.slug,item.title,articleView(item,'/' + group.slug,group.name,null,[]),group.name + ' guide: ' + item.title + '. ' + item.summary);
+ for (let index = 0; index < items.length; index++) {
+  const item = items[index];
+  const related = group.slug === 'hire-a-hacker' ? [items[(index + 1) % items.length], items[(index + 25) % items.length]].filter((entry) => entry.slug !== item.slug).map((entry) => ({ title: entry.title, href: '/' + group.slug + '/' + entry.slug })) : [];
+  await page('/' + group.slug + '/' + item.slug,item.title,articleView(item,'/' + group.slug,group.name,null,related),item.description || (group.name + ' guide: ' + item.title + '. ' + item.summary));
+ }
 }
 await page('/blog','Blog',pageHero('Blog','Field notes on authorised security and investigations.','RESOURCES & DISCUSSION') + content(listing(blog,'/blog',new URLSearchParams())),'Practical field notes on authorised security testing, digital forensics and lawful investigations.');
 for (const item of blog) await page('/blog/' + item.slug,item.title,articleView(item,'/blog','Blog',null,[]),item.summary);
