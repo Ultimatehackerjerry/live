@@ -899,6 +899,31 @@ library.set('crypto-investigations', [
 ]);
 
 
+const cryptoThirdHundred = library.get('crypto-investigations').slice(200, 300).map((item, index) => {
+  const article = cryptoLongFormArticle(item, index + 200);
+  const subject = item.title.split(' for ')[0].toLowerCase();
+  const audience = item.title.split(' for ').slice(1).join(' for ') || 'case owners';
+  const caseSections = [
+    ['Establish the record baseline', `For ${subject}, first establish what records should exist, who holds them and which period they cover. Make an inventory before interpreting individual entries. Include the source system, account or wallet context where lawfully available, export date, time zone and any known retention limits. For ${audience}, this baseline helps reveal whether the file set is complete enough to support the question being asked. An empty period is not automatically evidence that no activity occurred; it may indicate an incomplete export, a retention gap or a different record source.`],
+    ['Validate identifiers and data formats', `Check that transaction references, network names, asset tickers, decimal precision and account references have been transcribed correctly. Preserve the original value exactly as received, then use a separate normalised field for sorting or comparison. Do not assume that an identical ticker always identifies the same token or that a shortened address is sufficient to identify a destination. Note the explorer or provider used for each verification and the date you checked it. If a source has changed or become unavailable, retain the earlier capture and record that limitation.`],
+    ['Consider custody and service-provider roles', `Determine whether the records describe a self-hosted wallet, an exchange account, a payment processor, a broker, a custodian or another intermediary. These arrangements can create separate internal and public-ledger events. A provider may allocate a deposit to an account after a transaction is confirmed, while a withdrawal may be queued or batched before it appears on-chain. Explain which event each record represents. Do not treat an address label or service cluster as proof that a particular customer controlled every address associated with it.`],
+    ['Record confidence without overstating it', `Use clear categories such as directly observed, supported by a supplied record, corroborated by an independent source, provisional or unresolved. Explain the reason for the category and what could change it. Avoid invented numerical confidence scores unless a documented and validated method supports them. A concise explanation of evidence strength is more transparent than a precise-looking score whose meaning the reader cannot reproduce. For ${audience}, the report should make it possible to distinguish a verified transaction event from a hypothesis about who initiated it.`],
+    ['Plan a controlled review handover', `At handover, provide the scope, evidence register, chronology, discrepancy log, report version and list of outstanding questions. Identify restricted records and the person responsible for access decisions. Explain any retention or deletion date that applies to working copies. The receiving team should know which conclusions are safe to rely on, which require further corroboration and which actions need legal or provider involvement. Record acknowledgement of receipt so that responsibility for the next step is clear.`]
+  ];
+  article.sections = [...article.sections, ...caseSections];
+  article.description = article.summary;
+  article.publishedAt = item.publishedAt || '2026-12-02';
+  article.featured = index < 5;
+  return article;
+});
+library.set('crypto-investigations', [
+  ...library.get('crypto-investigations').slice(0, 200),
+  ...cryptoThirdHundred,
+  ...library.get('crypto-investigations').slice(300)
+]);
+
+
+
 export const blog = blogTopics.map(([title, action], position) => {
   // Keep the established slugs while serving individually researched long-form copy.
   if (position < firstFiveBlogArticles.length) return firstFiveBlogArticles[position];
