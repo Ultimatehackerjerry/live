@@ -606,11 +606,6 @@ Building a risk-based control testing calendar|A practical guide to building a r
 Managing overdue security remediation|A practical guide to managing overdue security remediation, covering ownership, scope, operating evidence, risk decisions, remediation and verification across the relevant technology and business processes.
 Assessing control owner evidence quality|A practical guide to assessing control owner evidence quality, covering ownership, scope, operating evidence, risk decisions, remediation and verification across the relevant technology and business processes.
 Reviewing security governance committee decisions|A practical guide to reviewing security governance committee decisions, covering ownership, scope, operating evidence, risk decisions, remediation and verification across the relevant technology and business processes.
-Preparing a cyber risk register refresh|A practical guide to preparing a cyber risk register refresh, covering ownership, scope, operating evidence, risk decisions, remediation and verification across the relevant technology and business processes.
-Managing security exception expiry|A practical guide to managing security exception expiry, covering ownership, scope, operating evidence, risk decisions, remediation and verification across the relevant technology and business processes.
-Assessing control design versus operating effectiveness|A practical guide to assessing control design versus operating effectiveness, covering ownership, scope, operating evidence, risk decisions, remediation and verification across the relevant technology and business processes.
-Reviewing independent assurance action plans|A practical guide to reviewing independent assurance action plans, covering ownership, scope, operating evidence, risk decisions, remediation and verification across the relevant technology and business processes.
-Measuring sustained security improvement|A practical guide to measuring sustained security improvement, covering ownership, scope, operating evidence, risk decisions, remediation and verification across the relevant technology and business processes.
 `.trim().split('\n').map((line) => line.split('|'));
 
 export const library = new Map(collections.map((group) => [group.slug,
