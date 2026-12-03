@@ -876,6 +876,29 @@ function cryptoLongFormArticle(item, index) {
 const cryptoFirstHundred = library.get('crypto-investigations').slice(0, 100).map(cryptoLongFormArticle);
 library.set('crypto-investigations', [...cryptoFirstHundred, ...library.get('crypto-investigations').slice(100)]);
 
+const cryptoSecondHundred = library.get('crypto-investigations').slice(100, 200).map((item, index) => {
+  const article = cryptoLongFormArticle(item, index + 100);
+  const title = item.title.toLowerCase();
+  const audience = item.title.split(' for ').slice(1).join(' for ') || 'investigative teams';
+  const focusedSections = [
+    ['Scope and authority for this review', `Before reviewing ${title}, identify the person or organisation authorising the work, the records they are entitled to provide and any third-party systems that are outside scope. Record the relevant date range and the purpose of the review. A request to investigate a concern does not itself confer authority to enter an account, obtain restricted provider data or access a wallet. If the authority is unclear, pause collection and ask the client to resolve it through the appropriate account holder, provider or qualified adviser.`],
+    ['Build a source-to-finding map', `Create a simple map connecting each important conclusion to the record that supports it. Include the source owner, original file or reference, date received, verification status and any transformation applied. For ${audience}, this map makes it easier to distinguish a direct network observation from a statement supplied by a customer, an exchange export or an interpretation made during analysis. If a source cannot be checked, label it accordingly and do not let it silently become the foundation for a stronger claim.`],
+    ['Check consistency before drawing conclusions', `Compare identifiers, network names, asset units, timestamps and amounts across the available records. Small differences may reflect fees, rounding, local time display, internal provider processing or an entirely separate event. Preserve the raw values and document any normalisation in a separate field. Where two records cannot be reconciled, record the discrepancy and the evidence needed to resolve it. Consistency checks should make the analysis repeatable, not create an appearance of certainty that the source material does not support.`],
+    ['Document decisions and unresolved points', `For every material decision, note who made it, when it was made, what evidence was available and whether the decision was provisional. Maintain an open-questions list for missing statements, unclear custody, uncertain attribution and records that may be held by a third party. Assign each question an owner and a proportionate next action. A well-documented unresolved issue is more useful than a confident answer based on an assumption.`]
+  ];
+  article.sections = [...article.sections, ...focusedSections];
+  article.description = article.summary;
+  article.publishedAt = item.publishedAt || '2026-12-02';
+  article.featured = index < 5;
+  return article;
+});
+library.set('crypto-investigations', [
+  ...library.get('crypto-investigations').slice(0, 100),
+  ...cryptoSecondHundred,
+  ...library.get('crypto-investigations').slice(200)
+]);
+
+
 export const blog = blogTopics.map(([title, action], position) => {
   // Keep the established slugs while serving individually researched long-form copy.
   if (position < firstFiveBlogArticles.length) return firstFiveBlogArticles[position];
