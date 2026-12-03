@@ -92,6 +92,14 @@ export const eighthFiveBlogArticles = [
       [
         "Turn the review into an improvement cycle",
         "A mature awareness programme uses reviews to improve both knowledge and the systems around staff. Revisit the objective, safeguards and measures before repeating an exercise. Check whether previous actions were completed and whether reporting behaviour or process clarity improved. Use staff feedback to identify confusing policies, inaccessible training or unrealistic expectations. Keep the programme proportionate and transparent about how information is used. A well-scoped review protects participants, tests a meaningful control and produces improvements the organisation can verify."
+      ],
+      [
+        "Evaluate whether the process is accessible",
+        "An awareness activity can produce misleading results if participants cannot use the reporting route or if instructions assume a particular device, language or working pattern. Consider accessibility needs, shift schedules, remote locations and staff who do not routinely use corporate email. Provide reasonable alternatives and ensure the exercise does not disadvantage people because of their role or circumstances. Test the participant journey with a small authorised group before wider use. Check that the reporting mechanism is available on supported devices and that a person receives a clear acknowledgement after reporting. These practical details are part of the control being assessed: a policy that staff cannot reach or understand will not reliably support secure behaviour."
+      ],
+      [
+        "Document outcomes and limits",
+        "The final summary should state the objective, approved scope, dates, participant population, method, aggregate observations and actions. Explain exclusions, technical limitations and any changes made during execution. If an event was affected by an unrelated outage or genuine security incident, describe that context rather than treating the result as a clean measure. Do not infer an individual's intent from a single action or non-response. Where a participant raises a real concern, route it through the normal process and record how it was handled. Keep conclusions proportionate to the evidence. A short report that explains what the review can and cannot demonstrate is more valuable than a precise-looking score with no context."
       ]
     ]
   },
@@ -138,6 +146,14 @@ export const eighthFiveBlogArticles = [
       [
         "Make notes useful for later review",
         "A good contact note allows someone who was not present to understand the purpose of the contact, the material points raised, the actions agreed and the questions that remain open. Use a consistent template, neutral language and a clear link to source records. Review notes promptly while details are fresh, but label later amendments honestly. Train staff on what not to record as well as what to include. These practices support continuity, privacy and reliable decision-making. They do not make every statement true; they make the origin and limits of each statement easier to assess."
+      ],
+      [
+        "Record follow-up commitments",
+        "When a conversation produces an action, record the action, the person or role responsible and the date by which it should be reviewed. Distinguish a commitment made by the speaker from an action accepted by the organisation. If a participant says they will provide a document, note whether it was later received and where it is stored. Do not mark a task complete solely because a reminder was sent. Link the outcome to the relevant case or service record and update the chronology when material evidence arrives. This makes contact notes useful for continuity while preventing a tentative statement from becoming an assumed fact in a later report."
+      ],
+      [
+        "Use templates without losing context",
+        "A consistent template can prompt staff to capture the time, participants, purpose, key points, source references and follow-up. It should not force every conversation into identical language or encourage unnecessary personal detail. Allow a note-taker to record that a field was not known or not applicable. Include a place to identify whether the contact was inbound or outbound and whether the note was checked by another authorised person. Templates should be reviewed when policy, systems or legal requirements change. Train staff to write in plain, neutral language and to correct errors transparently. The quality of the note depends on the care of the person creating it, not simply on the form they use."
       ]
     ]
   },
@@ -184,6 +200,60 @@ export const eighthFiveBlogArticles = [
       [
         "Plan a responsible handover",
         "If the work is being passed to counsel, a bank, an insurer or another authorised professional, prepare an index of records and explain the provenance and limitations of each item. Confirm the recipient's authority and use an approved secure transfer method. Identify urgent preservation concerns separately from longer-term questions. Record what was shared, when and under whose instruction. Retain a copy of the handover index and the decision that authorised disclosure. Do not send credentials or unrestricted access to a client's accounts. A controlled handover allows the next professional to assess the material independently and decide what additional steps, if any, are appropriate."
+      ],
+      [
+        "Check jurisdiction and specialist boundaries",
+        "An asset may be located, registered, held or administered in different jurisdictions, each with distinct rules about records, privacy, disclosure and enforcement. Do not assume that a record available online can be used for every purpose or that a client can authorise access to information held by an unrelated party. Identify where a referral to a lawyer, regulated professional or competent authority is needed. Avoid giving legal conclusions about title, beneficial ownership, freezing orders or recovery rights unless appropriately qualified and instructed. Record the jurisdictional assumptions that informed the review and the questions that remain for counsel. This protects the integrity of the work and helps the recipient decide what formal process may be available."
+      ],
+      [
+        "Use careful language for digital assets",
+        "Digital asset records require particular care because the same visible identifier can be discussed without proving who controls it. Record the network, asset type, transaction reference, timestamp and source used for each observation. Do not treat a wallet label supplied by an explorer or a third party as verified identity evidence. Distinguish a transfer recorded on a public ledger from a deposit credited by a custodian, and distinguish both from a person's legal entitlement to the asset. Do not seek or accept seed phrases, private keys or account passwords. Where the question concerns an exchange account or custodial service, rely on records the client is authorised to provide and use the provider's official process for any further request."
+      ]
+    ]
+  },
+  {
+    "title": "Comparing competing asset references",
+    "summary": "A disciplined method for comparing names, account identifiers, property references and transaction records without merging unrelated assets or overstating a match.",
+    "sections": [
+      [
+        "Why similar references are not automatically the same",
+        "Asset reviews often contain records that appear to describe the same thing but use different names, formats or identifiers. A company may trade under several names, an account may be represented by a shortened reference and a property may have both a postal address and a formal registry identifier. Similarity can be a useful lead, but it is not proof that two records refer to the same asset. A mistaken match can distort a chronology, misdirect a request or cause an unsupported allegation to enter a report. Treat comparison as a documented analytical task. Preserve each source reference independently and state exactly which attributes support or weaken a proposed match."
+      ],
+      [
+        "Preserve the original values",
+        "Before normalising records, retain the exact identifier as it appears in the source, including punctuation, spacing, leading zeros, currency symbols and any case distinctions that may matter. Record the source document, page or field, date and custodian. Create a separate normalised value for searching or sorting, and document the transformation applied. Never overwrite an original value with a cleaned version. A reference that appears incomplete may contain a meaningful prefix or check digit. Keeping the original allows another reviewer to reproduce the comparison and assess whether normalisation introduced an error."
+      ],
+      [
+        "Choose attributes that meaningfully identify the asset",
+        "The attributes used for comparison should reflect the type of asset. A company record may include registration number, jurisdiction, legal name and incorporation date. A property comparison may use a parcel or title reference, locality and registered description. A payment record may include amount, currency, date, sender and recipient references. A digital transaction may require network, transaction hash, asset contract and timestamp. A name or street address alone is usually weak evidence because it can be shared, abbreviated or changed. Explain why each attribute is relevant and whether it is expected to remain stable over time."
+      ],
+      [
+        "Check source quality and date",
+        "Two matching values from the same copied spreadsheet do not provide independent corroboration. Identify whether records originate from separate systems or whether one may have been derived from the other. Check the date of each source and whether the information reflects a historical snapshot or current status. A register extract may have been updated after the event under review. A statement may cover only part of a period. Record the source's scope, limitations and collection method. If a record cannot be authenticated or its provenance is unclear, label it accordingly. Source quality should influence the weight of a match, not merely the number of matching fields."
+      ],
+      [
+        "Use a transparent comparison method",
+        "Create a comparison table with one row per source record and columns for original identifier, normalised value, source, date, matching attributes, conflicting attributes and assessment. Use categories such as exact match, probable match, possible match, inconsistent or insufficient information, and define what each category means. Avoid a numerical confidence score unless its method is documented and appropriate. Explain which attributes are decisive and which are only contextual. If a match depends on an assumption, state the assumption. This makes the reasoning reviewable and allows another analyst to challenge or reproduce it without relying on an unexplained conclusion."
+      ],
+      [
+        "Investigate discrepancies instead of hiding them",
+        "Conflicting information may indicate a typo, a change of name, an outdated record, a data-entry error or two genuinely different assets. Do not choose the version that best fits a preferred theory. Record the discrepancy, identify the source that supplied each value and consider whether a further lawful record could resolve it. If the conflict cannot be resolved, preserve both versions and mark the relationship as uncertain. A report should explain whether the discrepancy affects the overall conclusion or only a limited detail. Transparent disagreement is often more useful than a falsely tidy dataset."
+      ],
+      [
+        "Avoid false matches from common names and reused identifiers",
+        "Common names, shared addresses and reused internal reference numbers create a high risk of false positives. Add discriminating attributes such as jurisdiction, date of birth only where lawful and necessary, registration number, asset class or an independently verified relationship. Do not collect extra personal information simply to improve a match. If a sensitive attribute is essential, obtain appropriate approval and store it in a restricted record. For identifiers that may be recycled, such as account or telephone references, check the relevant time period. Explain how you ruled out plausible alternatives and what alternatives remain."
+      ],
+      [
+        "Keep identity and control separate from reference matching",
+        "Even an exact match between two records may establish only that the records share an identifier. It does not necessarily establish who owns, possesses or controls the asset. A company record may identify a registered entity but not the ultimate beneficial owner. A wallet address may appear in multiple records without identifying the person who operated it. A bank statement may show a payment destination without proving the recipient's legal entitlement. State the narrow proposition supported by the match and identify what additional evidence would be needed for any stronger attribution. This distinction is essential when findings may be used in a dispute or formal referral."
+      ],
+      [
+        "Document the result for another reviewer",
+        "The comparison report should state the question, records reviewed, method, matching and conflicting attributes, outcome and limitations. Link each conclusion to its source record and preserve the original files. Include enough detail for another authorised reviewer to repeat the comparison, but do not reproduce sensitive identifiers in an unrestricted summary. If the result is only a possible match, use that language consistently in the chronology and executive summary. Record any further checks recommended and who is authorised to request them. A concise explanation of why a match is accepted, rejected or unresolved is more defensible than a list of names with no reasoning."
+      ],
+      [
+        "Maintain the comparison as evidence evolves",
+        "A comparison is a conclusion based on records available at a particular time. New documents, corrected statements or updated registry information may change the assessment. Keep version history and add a dated reassessment rather than silently replacing the earlier result. Record what new evidence changed the conclusion and whether any prior report or recipient needs an update. Apply retention and access controls to both original and revised comparisons. This approach preserves the history of the analysis and makes it possible to explain why an earlier conclusion differed from a later one. It also prevents a tentative lead from being treated as a permanent fact."
       ]
     ]
   }
