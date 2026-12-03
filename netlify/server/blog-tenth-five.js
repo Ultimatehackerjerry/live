@@ -42,6 +42,10 @@ export const tenthFiveBlogArticles = [
       [
         "Close only when the next action is clear",
         "Closure does not require certainty about every detail, but it does require a defensible reason to stop active triage. The record should state whether the alert was substantiated, not substantiated or inconclusive; what evidence supports that status; and whether further monitoring or investigation is required. Identify remediation tasks separately from incident findings, with owners and target dates. If the matter is referred to another team, confirm acceptance rather than assuming that sending an email completed the handoff. Retain the original alert and relevant records under policy. A well-managed uncertain alert leaves the organisation with a clear account of what was checked, what remains unknown and who is responsible next."
+      ],
+      [
+        "Avoid conclusions that outrun the alert",
+        "The final triage note should not turn a weak indicator into a definitive narrative. Describe the alert in terms that another responder can reproduce: the source, event identifier, affected asset, observed time and relevant query or detection rule where available. If a detection rule is known to generate false positives in a particular environment, record that context without dismissing the event automatically. If the available records cannot establish whether access was successful, say that success could not be verified. This wording matters when the record is later used by management, an insurer, a regulator or an adviser who was not present during the response. Keep technical detail in a restricted annex when broad circulation would create unnecessary exposure. The summary should preserve the decision trail, not create certainty that the underlying evidence does not support. Revisit the assessment when genuinely new evidence appears, and link the update to the original alert rather than silently replacing the first record."
       ]
     ]
   },
@@ -88,6 +92,10 @@ export const tenthFiveBlogArticles = [
       [
         "Approve changes and close the engagement",
         "Changes to assets, methods, dates, recipients or deliverables should be approved by a named person before the consultant acts on them. Record the change, reason, risk assessment and updated permission. At completion, confirm that access has been revoked, temporary changes have been reversed or accepted, records have been returned or handled as agreed, and deliverables have been received. List unresolved issues and identify who owns each follow-up action. Ask the consultant to confirm any retained material and its deletion schedule. Close the engagement only when both parties understand what was done, what was not done and whether any further work requires a new authorisation."
+      ],
+      [
+        "Use a written change-control step",
+        "A scope change should be treated as a controlled decision, not a casual instruction during a call. The request should identify the additional asset or activity, why it is needed, who has authority to approve it and what new risks or costs it introduces. The consultant should confirm whether the proposed change is technically feasible and whether third-party permission is required. Update the written scope, dates, deliverables and data-handling terms before the additional work starts. If the requested change is urgent, use the agreed emergency approval route and document it as soon as practical. A clear change record protects both parties from later disagreement about what was authorised. It also prevents a small discovery from becoming an unbounded investigation simply because the next step appeared convenient. Keep superseded scope versions so a reviewer can reconstruct which permissions applied at each stage."
       ]
     ]
   },
@@ -134,6 +142,10 @@ export const tenthFiveBlogArticles = [
       [
         "Use a clear structure and review process",
         "A practical structure is: purpose and decision, scope, key observations, impact, limitations, recommended actions and unresolved matters. Use headings that communicate meaning rather than dramatic labels. Check every number, date, name and reference against its source. Ask a reviewer who was not responsible for the analysis to challenge whether the wording overstates the evidence or omits an important caveat. Confirm that the summary and detailed report do not contradict each other. Record the version, author, review date and approval status. The final test is simple: can a busy reader explain what is known, what is not known, what decision is needed and who will act without guessing?"
+      ],
+      [
+        "Make the summary usable without the author",
+        "An executive summary may be forwarded to a board member or decision-maker who has never met the analyst. Avoid unexplained abbreviations, internal project names and references such as the issue above that depend on surrounding conversation. Define essential terms once and use consistent labels for systems, dates and teams. If a number is an estimate, identify the basis and range; if it is a count from a sample, state the sample size and selection method. Explain whether a recommendation requires funding, operational downtime or a separate approval. Include a contact role for questions and identify the controlled report version from which the summary was prepared. A reader should be able to understand the decision and its limits without asking the author to translate the document. This does not mean repeating every technical detail. It means supplying enough context for the summary to stand on its own while directing authorised readers to the supporting evidence."
       ]
     ]
   },
@@ -180,6 +192,10 @@ export const tenthFiveBlogArticles = [
       [
         "Set conditions for reopening",
         "A closed case may need to be revisited if credible new evidence emerges, a related incident occurs, a legal request is received or a material assumption changes. Define what kinds of information would justify reopening and who can approve it. Record how new information should be submitted and linked to the original case without altering the historic record. A reopening decision should have a fresh scope, authority and resource assessment. If no new information is expected, say so; do not imply continuous monitoring where none exists. A clear closure decision gives the organisation a reasoned stopping point while preserving a responsible route to respond if circumstances change."
+      ],
+      [
+        "Distinguish closure from a successful outcome",
+        "A case may be properly closed even when the evidence remains inconclusive, the suspected event cannot be attributed or the organisation decides that further work is not proportionate. Be explicit about the reason. Do not label an inconclusive matter as resolved, and do not imply that no incident occurred merely because the review found insufficient evidence. Conversely, do not keep an investigation active simply to avoid recording an uncomfortable uncertainty. The closure decision should state what was achieved within the approved scope and what remains outside it. If a separate process continues, identify its owner and reference. This distinction supports accurate reporting and prevents performance measures from rewarding superficial closure rates. It also helps future reviewers understand that the organisation made a reasoned decision rather than losing track of an unresolved issue. Where new facts materially change the position, the defined reopening route should be available."
       ]
     ]
   },
@@ -226,6 +242,10 @@ export const tenthFiveBlogArticles = [
       [
         "Make the appointment accountable",
         "Before work begins, complete due diligence, approve the written scope, identify the sponsor and confirm the contract and data-handling terms. Establish who can approve changes, receive urgent findings and accept residual risk. Schedule a kickoff to confirm contacts, access, communication and stop procedures. At completion, verify that access is revoked, deliverables are received, data is handled as agreed and follow-up actions have owners. Review the engagement against the original purpose: did it answer the decision question, stay within authority and explain its limitations? An independent partner should leave the organisation with clearer evidence and better decisions, not dependence on unexplained claims or continuing access."
+      ],
+      [
+        "Ask how quality is reviewed",
+        "Find out who checks the provider’s work before it reaches you. For a small engagement, this may be a peer review of key findings; for a complex matter, it may involve a senior technical reviewer, quality lead or specialist adviser. Ask how disagreements between the analyst and reviewer are recorded and how factual corrections are handled. Understand whether the person who performed the work also approves the final conclusion. Independence within the provider’s own quality process does not replace your organisation’s responsibility to assess the result, but it can reduce avoidable errors and unsupported claims. Ask for a description of quality checks that is specific enough to evaluate without demanding another client’s confidential material. A provider should be able to explain how it checks accuracy, reproducibility, scope compliance and appropriate treatment of uncertainty. The answer is often more informative than a generic claim that every report is peer reviewed."
       ]
     ]
   }
