@@ -18,6 +18,7 @@ import { thirtySeventhToFortySixthFiveBlogArticles } from './blog-thirty-seventh
 import { fortySeventhToSixtySixthFiveBlogArticles } from './blog-forty-seventh-to-sixty-sixth-five.js';
 import { sixtySeventhToEightySixthFiveBlogArticles } from './blog-sixty-seventh-to-eighty-sixth-five.js';
 import { eightySeventhToOneHundredSixthFiveBlogArticles } from './blog-eighty-seventh-to-one-hundred-sixth-five.js';
+import { oneHundredSeventhToOneHundredTwentySixthFiveBlogArticles } from './blog-one-hundred-seventh-to-one-hundred-twenty-sixth-five.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -606,6 +607,106 @@ Building a risk-based control testing calendar|A practical guide to building a r
 Managing overdue security remediation|A practical guide to managing overdue security remediation, covering ownership, scope, operating evidence, risk decisions, remediation and verification across the relevant technology and business processes.
 Assessing control owner evidence quality|A practical guide to assessing control owner evidence quality, covering ownership, scope, operating evidence, risk decisions, remediation and verification across the relevant technology and business processes.
 Reviewing security governance committee decisions|A practical guide to reviewing security governance committee decisions, covering ownership, scope, operating evidence, risk decisions, remediation and verification across the relevant technology and business processes.
+Assessing security architecture review boards|A practical, evidence-led guide to assessing security architecture review boards, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing technical debt with security implications|A practical, evidence-led guide to managing technical debt with security implications, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing security requirements for new services|A practical, evidence-led guide to reviewing security requirements for new services, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Validating security assumptions in system designs|A practical, evidence-led guide to validating security assumptions in system designs, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing secure architecture exceptions|A practical, evidence-led guide to managing secure architecture exceptions, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing trust boundaries in distributed systems|A practical, evidence-led guide to assessing trust boundaries in distributed systems, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing service-to-service authorisation|A practical, evidence-led guide to reviewing service-to-service authorisation, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing event-driven architecture security|A practical, evidence-led guide to managing event-driven architecture security, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Securing message queues and streaming platforms|A practical, evidence-led guide to securing message queues and streaming platforms, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing microservices ingress and egress controls|A practical, evidence-led guide to assessing microservices ingress and egress controls, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing enterprise secrets discovery coverage|A practical, evidence-led guide to reviewing enterprise secrets discovery coverage, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing credentials embedded in scripts|A practical, evidence-led guide to managing credentials embedded in scripts, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing token lifetime and revocation design|A practical, evidence-led guide to assessing token lifetime and revocation design, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing delegated authorisation grants|A practical, evidence-led guide to reviewing delegated authorisation grants, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Securing service account lifecycle automation|A practical, evidence-led guide to securing service account lifecycle automation, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing identity proofing for high-risk changes|A practical, evidence-led guide to assessing identity proofing for high-risk changes, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing privileged session recording controls|A practical, evidence-led guide to reviewing privileged session recording controls, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing just-in-time access approvals|A practical, evidence-led guide to managing just-in-time access approvals, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing access certification campaign quality|A practical, evidence-led guide to assessing access certification campaign quality, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing dormant identity detection|A practical, evidence-led guide to reviewing dormant identity detection, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Securing enterprise file transfer gateways|A practical, evidence-led guide to securing enterprise file transfer gateways, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing content disarm and reconstruction controls|A practical, evidence-led guide to assessing content disarm and reconstruction controls, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing data loss prevention policy tuning|A practical, evidence-led guide to reviewing data loss prevention policy tuning, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing endpoint data transfer exceptions|A practical, evidence-led guide to managing endpoint data transfer exceptions, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing insider risk alert governance|A practical, evidence-led guide to assessing insider risk alert governance, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing secure collaboration with external counsel|A practical, evidence-led guide to reviewing secure collaboration with external counsel, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing confidential board information|A practical, evidence-led guide to managing confidential board information, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing information barriers between teams|A practical, evidence-led guide to assessing information barriers between teams, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Securing customer data used in support diagnostics|A practical, evidence-led guide to securing customer data used in support diagnostics, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing production data in test environments|A practical, evidence-led guide to reviewing production data in test environments, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing software release approval evidence|A practical, evidence-led guide to assessing software release approval evidence, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing emergency code deployment controls|A practical, evidence-led guide to managing emergency code deployment controls, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing build runner isolation|A practical, evidence-led guide to reviewing build runner isolation, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Securing artifact repositories and registries|A practical, evidence-led guide to securing artifact repositories and registries, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing package signing verification|A practical, evidence-led guide to assessing package signing verification, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing open-source licence and security intake|A practical, evidence-led guide to reviewing open-source licence and security intake, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing dependency update service accounts|A practical, evidence-led guide to managing dependency update service accounts, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing malicious package response readiness|A practical, evidence-led guide to assessing malicious package response readiness, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing software repository branch protection|A practical, evidence-led guide to reviewing software repository branch protection, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Securing developer workstation administration|A practical, evidence-led guide to securing developer workstation administration, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing web application business logic abuse|A practical, evidence-led guide to assessing web application business logic abuse, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing anti-automation and bot controls|A practical, evidence-led guide to reviewing anti-automation and bot controls, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing account recovery fraud scenarios|A practical, evidence-led guide to managing account recovery fraud scenarios, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Securing customer notification preference changes|A practical, evidence-led guide to securing customer notification preference changes, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing checkout and payment workflow integrity|A practical, evidence-led guide to assessing checkout and payment workflow integrity, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing payment processor integration security|A practical, evidence-led guide to reviewing payment processor integration security, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing webhook authentication and replay protection|A practical, evidence-led guide to managing webhook authentication and replay protection, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing reconciliation control failures|A practical, evidence-led guide to assessing reconciliation control failures, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing refund and chargeback access|A practical, evidence-led guide to reviewing refund and chargeback access, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Securing financial operations reporting exports|A practical, evidence-led guide to securing financial operations reporting exports, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing cloud control tower governance|A practical, evidence-led guide to assessing cloud control tower governance, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing cloud organisation policy exceptions|A practical, evidence-led guide to reviewing cloud organisation policy exceptions, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing cloud subscription ownership changes|A practical, evidence-led guide to managing cloud subscription ownership changes, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Securing cloud metadata service access|A practical, evidence-led guide to securing cloud metadata service access, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing serverless function permission scope|A practical, evidence-led guide to assessing serverless function permission scope, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing cloud-native workload isolation|A practical, evidence-led guide to reviewing cloud-native workload isolation, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing ephemeral compute evidence collection|A practical, evidence-led guide to managing ephemeral compute evidence collection, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing cloud backup vault separation|A practical, evidence-led guide to assessing cloud backup vault separation, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing cloud storage lifecycle policies|A practical, evidence-led guide to reviewing cloud storage lifecycle policies, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Securing cross-region replication arrangements|A practical, evidence-led guide to securing cross-region replication arrangements, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing network access control effectiveness|A practical, evidence-led guide to assessing network access control effectiveness, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing zero trust network policy exceptions|A practical, evidence-led guide to reviewing zero trust network policy exceptions, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing remote access device posture checks|A practical, evidence-led guide to managing remote access device posture checks, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Securing administrative network jump hosts|A practical, evidence-led guide to securing administrative network jump hosts, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing network discovery data quality|A practical, evidence-led guide to assessing network discovery data quality, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing wireless infrastructure change controls|A practical, evidence-led guide to reviewing wireless infrastructure change controls, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing network address translation evidence|A practical, evidence-led guide to managing network address translation evidence, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing internet exposure monitoring|A practical, evidence-led guide to assessing internet exposure monitoring, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Securing network time services|A practical, evidence-led guide to securing network time services, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing network service decommissioning|A practical, evidence-led guide to reviewing network service decommissioning, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing security operations data quality|A practical, evidence-led guide to assessing security operations data quality, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing alert enrichment source reliability|A practical, evidence-led guide to reviewing alert enrichment source reliability, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing detection rule change approvals|A practical, evidence-led guide to managing detection rule change approvals, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing security orchestration permissions|A practical, evidence-led guide to assessing security orchestration permissions, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing automated response safeguards|A practical, evidence-led guide to reviewing automated response safeguards, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing threat intelligence sharing agreements|A practical, evidence-led guide to managing threat intelligence sharing agreements, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing threat actor attribution confidence|A practical, evidence-led guide to assessing threat actor attribution confidence, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing intelligence collection requirements|A practical, evidence-led guide to reviewing intelligence collection requirements, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing indicators of compromise lifecycle|A practical, evidence-led guide to managing indicators of compromise lifecycle, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing threat hunting hypothesis quality|A practical, evidence-led guide to assessing threat hunting hypothesis quality, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing cyber tabletop exercise realism|A practical, evidence-led guide to reviewing cyber tabletop exercise realism, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing executive crisis communications approval|A practical, evidence-led guide to managing executive crisis communications approval, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing business impact analysis assumptions|A practical, evidence-led guide to assessing business impact analysis assumptions, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing cyber recovery decision logs|A practical, evidence-led guide to reviewing cyber recovery decision logs, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing crisis escalation across jurisdictions|A practical, evidence-led guide to managing crisis escalation across jurisdictions, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing evidence integrity in cloud investigations|A practical, evidence-led guide to assessing evidence integrity in cloud investigations, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing forensic collection from SaaS platforms|A practical, evidence-led guide to reviewing forensic collection from saas platforms, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing investigation access to employee devices|A practical, evidence-led guide to managing investigation access to employee devices, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing forensic timeline reconstruction limits|A practical, evidence-led guide to assessing forensic timeline reconstruction limits, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing chain of custody for exported data|A practical, evidence-led guide to reviewing chain of custody for exported data, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing sensitive investigation findings disclosure|A practical, evidence-led guide to managing sensitive investigation findings disclosure, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing investigation report reproducibility|A practical, evidence-led guide to assessing investigation report reproducibility, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing independent technical peer review|A practical, evidence-led guide to reviewing independent technical peer review, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing conflicts in third-party investigations|A practical, evidence-led guide to managing conflicts in third-party investigations, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing investigation closure quality|A practical, evidence-led guide to assessing investigation closure quality, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing cyber risk appetite statements|A practical, evidence-led guide to reviewing cyber risk appetite statements, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Managing risk indicators and escalation thresholds|A practical, evidence-led guide to managing risk indicators and escalation thresholds, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Assessing security control ownership transitions|A practical, evidence-led guide to assessing security control ownership transitions, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing governance evidence for auditors|A practical, evidence-led guide to reviewing governance evidence for auditors, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Measuring remediation sustainability over time|A practical, evidence-led guide to measuring remediation sustainability over time, covering scope, ownership, evidence, risk decisions, remediation and verification.
 `.trim().split('\n').map((line) => line.split('|'));
 
 export const library = new Map(collections.map((group) => [group.slug,
@@ -642,6 +743,7 @@ export const blog = blogTopics.map(([title, action], position) => {
   if (position >= 230 && position < 330) return fortySeventhToSixtySixthFiveBlogArticles[position - 230];
   if (position >= 330 && position < 430) return sixtySeventhToEightySixthFiveBlogArticles[position - 330];
   if (position >= 430 && position < 530) return eightySeventhToOneHundredSixthFiveBlogArticles[position - 430];
+  if (position >= 530 && position < 630) return oneHundredSeventhToOneHundredTwentySixthFiveBlogArticles[position - 530];
   const group = collections[[17, 18, 30, 37, 38, 39].includes(position) ? 3 : ([19, 20, 21, 22, 23, 43].includes(position) ? 4 : ([16, 24, 25, 26, 27, 28, 29, 35, 40, 41, 42, 45, 47, 48].includes(position) ? 0 : 2))];
   return { slug: slugify(title), title, summary: action, kind: 'Field Notes', sections: [
     ['Start here', action],
