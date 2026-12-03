@@ -36,6 +36,7 @@ import { newsSeventhArticle } from './news-seventh-article.js';
 import { newsEighthArticle } from './news-eighth-article.js';
 import { newsNinthArticle } from './news-ninth-article.js';
 import { newsTenthArticle } from './news-tenth-article.js';
+import { rewriteAssetTracingArticle } from './asset-tracing-content.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -1292,6 +1293,9 @@ library.set('asset-tracing', [
   ...library.get('asset-tracing').slice(0,400),
   ...assetTracingFifthHundred
 ]);
+
+// Replace the repeated generated Asset Tracing template across all 500 guides.
+library.set('asset-tracing', library.get('asset-tracing').map(rewriteAssetTracingArticle));
 
 export const blog = blogTopics.map(([title, action], position) => {
   // Keep the established slugs while serving individually researched long-form copy.
