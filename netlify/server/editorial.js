@@ -951,6 +951,18 @@ library.set('crypto-investigations', [
 ]);
 
 
+// Apply consistent, unique editorial metadata to every generated collection record.
+for (const [collectionSlug, items] of library) {
+  const group = collections.find((entry) => entry.slug === collectionSlug);
+  items.forEach((item, index) => {
+    item.kind = item.kind || group?.name || collectionSlug;
+    item.topic = item.topic || item.title;
+    item.summary = item.summary || `${item.title}: practical guidance, decision points and next steps for ${group?.name || collectionSlug}.`;
+    item.description = `${item.title} — ${item.summary} Learn the scope, evidence, responsibilities and practical next steps.`.slice(0, 300);
+    item.publishedAt = item.publishedAt || '2026-12-02';
+    item.featured = index < 3;
+  });
+}
 
 export const blog = blogTopics.map(([title, action], position) => {
   // Keep the established slugs while serving individually researched long-form copy.
@@ -983,3 +995,14 @@ export const blog = blogTopics.map(([title, action], position) => {
     ['What to expect', group.outcome],
   ] };
 });
+
+// Give every blog entry the same discoverability metadata as collection articles.
+blog.forEach((item, index) => {
+  item.kind = item.kind || 'Field Notes';
+  item.topic = item.topic || item.title;
+  item.summary = item.summary || item.title;
+  item.description = `${item.title} — ${item.summary} Practical context, evidence considerations and clear next steps.`.slice(0, 300);
+  item.publishedAt = item.publishedAt || '2026-12-02';
+  item.featured = index < 3;
+});
+
