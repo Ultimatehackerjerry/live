@@ -832,7 +832,7 @@ export const library = new Map(collections.map((group) => [group.slug,
     if (group.slug === 'private-investigator' && privateInvestigatorPosition >= 405 && privateInvestigatorPosition < 505) return privateInvestigatorArticlesFourHundredSixToFiveHundredFive[privateInvestigatorPosition - 405];
     const firstStep = guidance[group.slug].trim().split('\n')[angleIndex];
     const title = `${angle} for ${scenario.toLowerCase()}`;
-    return { slug: slugify(title), title, summary: `A practical look at ${risk} when ${scenario.toLowerCase()} need to make an informed decision.`, kind: group.name, sections: [
+    return { slug: slugify(title), title, summary: `A practical look at ${risk} when ${scenario.toLowerCase()} need to make an informed decision.`, description: `${angle} guidance for ${scenario.toLowerCase()}, with practical steps for ownership, authorisation, risk decisions and follow-through.`, topic: angle, publishedAt: '2026-12-02', featured: group.slug === 'hire-a-hacker' && angleIndex === 0 && scenarioIndex < 3, kind: group.name, sections: [
       ['The issue to address', `For ${scenario.toLowerCase()}, this topic needs to account for ${risk}. ${firstStep}`],
       [heading, action],
       ['How we can assist', `${group.approach} For this engagement, ask your internal owner to identify how ${risk} could affect what we are allowed to review.`],
