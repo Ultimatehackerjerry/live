@@ -19,6 +19,7 @@ import { fortySeventhToSixtySixthFiveBlogArticles } from './blog-forty-seventh-t
 import { sixtySeventhToEightySixthFiveBlogArticles } from './blog-sixty-seventh-to-eighty-sixth-five.js';
 import { eightySeventhToOneHundredSixthFiveBlogArticles } from './blog-eighty-seventh-to-one-hundred-sixth-five.js';
 import { oneHundredSeventhToOneHundredTwentySixthFiveBlogArticles } from './blog-one-hundred-seventh-to-one-hundred-twenty-sixth-five.js';
+import { oneHundredTwentySeventhToOneHundredFortySixthFiveBlogArticles } from './blog-one-hundred-twenty-seventh-to-one-hundred-forty-sixth-five.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -707,6 +708,106 @@ Managing risk indicators and escalation thresholds|A practical, evidence-led gui
 Assessing security control ownership transitions|A practical, evidence-led guide to assessing security control ownership transitions, covering scope, ownership, evidence, risk decisions, remediation and verification.
 Reviewing governance evidence for auditors|A practical, evidence-led guide to reviewing governance evidence for auditors, covering scope, ownership, evidence, risk decisions, remediation and verification.
 Measuring remediation sustainability over time|A practical, evidence-led guide to measuring remediation sustainability over time, covering scope, ownership, evidence, risk decisions, remediation and verification.
+Reviewing security architecture for mergers|An evidence-led guide to reviewing security architecture for mergers, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing cyber risk in business acquisitions|An evidence-led guide to assessing cyber risk in business acquisitions, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing technology integration security milestones|An evidence-led guide to managing technology integration security milestones, covering scope, accountability, validation, risk decisions, remediation and governance.
+Securing data migration during organisational change|An evidence-led guide to securing data migration during organisational change, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing identity consolidation after acquisition|An evidence-led guide to reviewing identity consolidation after acquisition, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing security controls in divestitures|An evidence-led guide to assessing security controls in divestitures, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing secure separation of shared services|An evidence-led guide to managing secure separation of shared services, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing transitional service agreement access|An evidence-led guide to reviewing transitional service agreement access, covering scope, accountability, validation, risk decisions, remediation and governance.
+Securing business-critical carve-out environments|An evidence-led guide to securing business-critical carve-out environments, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing inherited technology vulnerabilities|An evidence-led guide to assessing inherited technology vulnerabilities, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing security during data centre migration|An evidence-led guide to managing security during data centre migration, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing application portfolio risk rationalisation|An evidence-led guide to reviewing application portfolio risk rationalisation, covering scope, accountability, validation, risk decisions, remediation and governance.
+Securing legacy platform replacement programmes|An evidence-led guide to securing legacy platform replacement programmes, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing infrastructure migration rollback plans|An evidence-led guide to assessing infrastructure migration rollback plans, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing security acceptance for platform cutovers|An evidence-led guide to managing security acceptance for platform cutovers, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing enterprise network architecture principles|An evidence-led guide to reviewing enterprise network architecture principles, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing resilience of internet edge services|An evidence-led guide to assessing resilience of internet edge services, covering scope, accountability, validation, risk decisions, remediation and governance.
+Securing domain name and DNS registrar changes|An evidence-led guide to securing domain name and dns registrar changes, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing public certificate transparency findings|An evidence-led guide to managing public certificate transparency findings, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing external attack surface ownership|An evidence-led guide to reviewing external attack surface ownership, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing exposed development and staging systems|An evidence-led guide to assessing exposed development and staging systems, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing unauthorised cloud resource discovery|An evidence-led guide to managing unauthorised cloud resource discovery, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing security of public code repositories|An evidence-led guide to reviewing security of public code repositories, covering scope, accountability, validation, risk decisions, remediation and governance.
+Securing software demonstration environments|An evidence-led guide to securing software demonstration environments, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing sandbox isolation for untrusted files|An evidence-led guide to assessing sandbox isolation for untrusted files, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing secure data exchange with regulators|An evidence-led guide to managing secure data exchange with regulators, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing secure evidence disclosure procedures|An evidence-led guide to reviewing secure evidence disclosure procedures, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing information request authenticity|An evidence-led guide to assessing information request authenticity, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing sensitive records in legal proceedings|An evidence-led guide to managing sensitive records in legal proceedings, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing litigation support technology access|An evidence-led guide to reviewing litigation support technology access, covering scope, accountability, validation, risk decisions, remediation and governance.
+Securing confidential investigation workspaces|An evidence-led guide to securing confidential investigation workspaces, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing access to privileged legal documents|An evidence-led guide to assessing access to privileged legal documents, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing secure transfer to external experts|An evidence-led guide to managing secure transfer to external experts, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing disclosure logs and recipient tracking|An evidence-led guide to reviewing disclosure logs and recipient tracking, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing redaction quality before publication|An evidence-led guide to assessing redaction quality before publication, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing security risks in public disclosures|An evidence-led guide to managing security risks in public disclosures, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing customer notification accuracy after incidents|An evidence-led guide to reviewing customer notification accuracy after incidents, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing breach notification decision evidence|An evidence-led guide to assessing breach notification decision evidence, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing regulator communication approval workflows|An evidence-led guide to managing regulator communication approval workflows, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing incident facts before public statements|An evidence-led guide to reviewing incident facts before public statements, covering scope, accountability, validation, risk decisions, remediation and governance.
+Securing crisis communications distribution lists|An evidence-led guide to securing crisis communications distribution lists, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing cyber event impact on safety systems|An evidence-led guide to assessing cyber event impact on safety systems, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing security for connected building systems|An evidence-led guide to managing security for connected building systems, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing building management network segmentation|An evidence-led guide to reviewing building management network segmentation, covering scope, accountability, validation, risk decisions, remediation and governance.
+Securing physical security system integrations|An evidence-led guide to securing physical security system integrations, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing access control system resilience|An evidence-led guide to assessing access control system resilience, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing security of visitor management platforms|An evidence-led guide to managing security of visitor management platforms, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing alarm monitoring supplier access|An evidence-led guide to reviewing alarm monitoring supplier access, covering scope, accountability, validation, risk decisions, remediation and governance.
+Securing facilities maintenance remote access|An evidence-led guide to securing facilities maintenance remote access, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing physical access audit trail quality|An evidence-led guide to assessing physical access audit trail quality, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing secure disposal of IT equipment|An evidence-led guide to reviewing secure disposal of it equipment, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing media sanitisation verification|An evidence-led guide to managing media sanitisation verification, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing data destruction service providers|An evidence-led guide to assessing data destruction service providers, covering scope, accountability, validation, risk decisions, remediation and governance.
+Securing hardware asset return logistics|An evidence-led guide to securing hardware asset return logistics, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing equipment chain of custody|An evidence-led guide to reviewing equipment chain of custody, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing lost device response decisions|An evidence-led guide to managing lost device response decisions, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing endpoint telemetry privacy controls|An evidence-led guide to assessing endpoint telemetry privacy controls, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing employee monitoring governance|An evidence-led guide to reviewing employee monitoring governance, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing lawful security monitoring boundaries|An evidence-led guide to managing lawful security monitoring boundaries, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing security awareness programme effectiveness|An evidence-led guide to assessing security awareness programme effectiveness, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing role-based security training design|An evidence-led guide to reviewing role-based security training design, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing training completion exceptions|An evidence-led guide to managing training completion exceptions, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing security knowledge retention|An evidence-led guide to assessing security knowledge retention, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing simulation exercise measurement|An evidence-led guide to reviewing simulation exercise measurement, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing security communications during change|An evidence-led guide to managing security communications during change, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing security culture survey limitations|An evidence-led guide to assessing security culture survey limitations, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing security champions programme governance|An evidence-led guide to reviewing security champions programme governance, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing security policy exception approvals|An evidence-led guide to managing security policy exception approvals, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing policy control mapping quality|An evidence-led guide to assessing policy control mapping quality, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing control framework crosswalks|An evidence-led guide to reviewing control framework crosswalks, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing overlapping compliance obligations|An evidence-led guide to managing overlapping compliance obligations, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing evidence reuse across assurance reviews|An evidence-led guide to assessing evidence reuse across assurance reviews, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing audit finding root cause quality|An evidence-led guide to reviewing audit finding root cause quality, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing repeat audit observations|An evidence-led guide to managing repeat audit observations, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing corrective action effectiveness|An evidence-led guide to assessing corrective action effectiveness, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing internal audit technology dependencies|An evidence-led guide to reviewing internal audit technology dependencies, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing independent assurance provider access|An evidence-led guide to managing independent assurance provider access, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing security testing independence|An evidence-led guide to assessing security testing independence, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing penetration test scope exclusions|An evidence-led guide to reviewing penetration test scope exclusions, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing remediation after penetration testing|An evidence-led guide to managing remediation after penetration testing, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing red team rules of engagement|An evidence-led guide to assessing red team rules of engagement, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing purple team exercise outcomes|An evidence-led guide to reviewing purple team exercise outcomes, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing vulnerability scanning coverage gaps|An evidence-led guide to managing vulnerability scanning coverage gaps, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing authenticated scanning credentials|An evidence-led guide to assessing authenticated scanning credentials, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing security testing in cloud environments|An evidence-led guide to reviewing security testing in cloud environments, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing test data confidentiality|An evidence-led guide to managing test data confidentiality, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing application security test coverage|An evidence-led guide to assessing application security test coverage, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing secure code review sampling|An evidence-led guide to reviewing secure code review sampling, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing threat modelling workshop outcomes|An evidence-led guide to managing threat modelling workshop outcomes, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing security design review turnaround|An evidence-led guide to assessing security design review turnaround, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing security architecture waiver renewals|An evidence-led guide to reviewing security architecture waiver renewals, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing security requirements traceability|An evidence-led guide to managing security requirements traceability, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing security acceptance criteria|An evidence-led guide to assessing security acceptance criteria, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing system go-live security readiness|An evidence-led guide to reviewing system go-live security readiness, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing post-launch security stabilisation|An evidence-led guide to managing post-launch security stabilisation, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing operational handover completeness|An evidence-led guide to assessing operational handover completeness, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing security support model maturity|An evidence-led guide to reviewing security support model maturity, covering scope, accountability, validation, risk decisions, remediation and governance.
+Managing security knowledge transfer to operations|An evidence-led guide to managing security knowledge transfer to operations, covering scope, accountability, validation, risk decisions, remediation and governance.
+Assessing runbook accuracy during incidents|An evidence-led guide to assessing runbook accuracy during incidents, covering scope, accountability, validation, risk decisions, remediation and governance.
+Reviewing operational security maintenance windows|An evidence-led guide to reviewing operational security maintenance windows, covering scope, accountability, validation, risk decisions, remediation and governance.
 `.trim().split('\n').map((line) => line.split('|'));
 
 export const library = new Map(collections.map((group) => [group.slug,
@@ -744,6 +845,7 @@ export const blog = blogTopics.map(([title, action], position) => {
   if (position >= 330 && position < 430) return sixtySeventhToEightySixthFiveBlogArticles[position - 330];
   if (position >= 430 && position < 530) return eightySeventhToOneHundredSixthFiveBlogArticles[position - 430];
   if (position >= 530 && position < 630) return oneHundredSeventhToOneHundredTwentySixthFiveBlogArticles[position - 530];
+  if (position >= 630 && position < 730) return oneHundredTwentySeventhToOneHundredFortySixthFiveBlogArticles[position - 630];
   const group = collections[[17, 18, 30, 37, 38, 39].includes(position) ? 3 : ([19, 20, 21, 22, 23, 43].includes(position) ? 4 : ([16, 24, 25, 26, 27, 28, 29, 35, 40, 41, 42, 45, 47, 48].includes(position) ? 0 : 2))];
   return { slug: slugify(title), title, summary: action, kind: 'Field Notes', sections: [
     ['Start here', action],
