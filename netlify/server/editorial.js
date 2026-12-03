@@ -32,6 +32,7 @@ import { newsThirdArticle } from './news-third-article.js';
 import { newsFourthArticle } from './news-fourth-article.js';
 import { newsFifthArticle } from './news-fifth-article.js';
 import { newsSixthArticle } from './news-sixth-article.js';
+import { newsSeventhArticle } from './news-seventh-article.js';
 
 export const collections = [
   { slug: 'private-investigator', name: 'Private Investigator', icon: 'search', intro: 'Evidence-led digital investigations with clear boundaries, reliable documentation and defensible conclusions.', approach: 'We begin with a defined investigative question and identify records you are entitled to share. We document provenance and gaps so your team or counsel can distinguish corroborated findings from allegations.', outcome: 'An evidence inventory, a chronology and a report that separates facts from open questions.' },
@@ -831,6 +832,7 @@ export const library = new Map(collections.map((group) => [group.slug,
     if (group.slug === 'news' && angleIndex === 0 && scenarioIndex === 3) return newsFourthArticle;
     if (group.slug === 'news' && angleIndex === 0 && scenarioIndex === 4) return newsFifthArticle;
     if (group.slug === 'news' && angleIndex === 0 && scenarioIndex === 5) return newsSixthArticle;
+    if (group.slug === 'news' && angleIndex === 0 && scenarioIndex === 6) return newsSeventhArticle;
     if (group.slug === 'private-investigator' && angleIndex === 0 && scenarioIndex < privateInvestigatorFirstFiveArticles.length) return privateInvestigatorFirstFiveArticles[scenarioIndex];
     const privateInvestigatorPosition = angleIndex * scenarios.length + scenarioIndex;
     if (group.slug === 'private-investigator' && privateInvestigatorPosition >= 5 && privateInvestigatorPosition < 105) return privateInvestigatorArticlesSixToOneHundredFive[privateInvestigatorPosition - 5];
