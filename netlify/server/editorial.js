@@ -925,6 +925,30 @@ library.set('crypto-investigations', [
 ]);
 
 
+const cryptoFourthHundred = library.get('crypto-investigations').slice(300, 400).map((item, index) => {
+  const article = cryptoLongFormArticle(item, index + 300);
+  const subject = item.title.split(' for ')[0].toLowerCase();
+  const audience = item.title.split(' for ').slice(1).join(' for ') || 'case owners';
+  const batchFourSections = [
+    ['Define cross-chain boundaries', `When ${subject} involves more than one blockchain, treat each network as a separate evidence environment before attempting to connect activity. Record the network, native asset, token contract where applicable, transaction identifier and the exact event being discussed. A bridge deposit, validator action, relayer event and destination-chain credit may be related, but they are not interchangeable records. Build a timeline that shows the source-chain event, the bridge or service process and the destination-chain event, while marking any missing link. Do not infer that two transfers belong to the same person merely because their amounts or timing are similar. For ${audience}, a clear boundary prevents a plausible technical connection from becoming an unsupported identity claim.`],
+    ['Reconcile amounts, fees and valuation', `Keep the amount transferred, network fee, service fee, token quantity and fiat valuation in separate fields. Record the asset and unit for every figure, including decimal precision and the valuation timestamp. A displayed fiat estimate may depend on the price source, market, timezone and conversion method used by a platform. It should not be presented as the amount received by a person unless the underlying records support that conclusion. Where records disagree, preserve both values, identify their sources and explain whether the difference could result from fees, rounding, exchange rates, batching or timing. Never silently overwrite an original amount with a calculated figure. This makes later review reproducible and helps ${audience} understand which numbers are observed and which are derived.`],
+    ['Structure requests to exchanges and providers', `Before contacting an exchange, custodian or other service provider, identify the lawful basis, authorised requester, relevant account or identifier, date range and specific records sought. Requests should be narrow enough to be actionable and broad enough to capture the relevant event sequence. Depending on the provider and applicable law, useful records may include account registration details, login history, deposit and withdrawal ledgers, order history, internal transfer records and correspondence. Do not assume that a public blockchain address maps directly to a customer account. Preserve the request, proof of authority, delivery method, response and any stated limitations. If a provider cannot locate records, document the exact search scope rather than treating the response as proof that the activity did not occur.`],
+    ['Separate automated alerts from evidence', `Blockchain analytics platforms and monitoring systems can help prioritise review, but an alert is a lead rather than a final finding. Record the product, version or report date, rule or threshold that generated the alert and the underlying transactions it references. Check whether the alert depends on attribution labels, clustering assumptions, exposure thresholds or third-party data. Seek independent corroboration where a conclusion could materially affect a person or organisation. Explain false-positive risks, indirect exposure and the limits of attribution. A useful report distinguishes the platform output from the analyst's interpretation and from facts independently established by source records. This distinction protects ${audience} from relying on a risk label as if it were proof of conduct or identity.`],
+    ['Turn findings into proportionate decisions', `A sound investigation should connect each proposed action to a stated objective and an identified evidence basis. Separate urgent preservation steps from decisions that restrict access, accuse a person or disclose sensitive information. Identify who has authority to approve each step, what additional corroboration is required and when the decision should be reviewed. Where uncertainty remains, state it plainly and choose a reversible, proportionate response where possible. Include alternative explanations and the evidence that would support or weaken them. The final record should let another reviewer trace the path from source material to observation, interpretation and recommendation without having to rely on undocumented assumptions. For ${audience}, this creates an accountable handover and a defensible basis for the next decision.`]
+  ];
+  article.sections = [...article.sections, ...batchFourSections];
+  article.description = article.summary;
+  article.publishedAt = item.publishedAt || '2026-12-02';
+  article.featured = index < 5;
+  return article;
+});
+library.set('crypto-investigations', [
+  ...library.get('crypto-investigations').slice(0, 300),
+  ...cryptoFourthHundred,
+  ...library.get('crypto-investigations').slice(400)
+]);
+
+
 
 export const blog = blogTopics.map(([title, action], position) => {
   // Keep the established slugs while serving individually researched long-form copy.
