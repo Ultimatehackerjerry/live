@@ -59,7 +59,7 @@ const js = `const menu=document.querySelector('.menu-toggle');const nav=document
 await writeFile(path.join(out,'assets/static.js'),js);
 await writeFile(path.join(out,'404.html'),render('Page not found',pageHero('Page not found','That page may have moved or does not exist.') + content('<p><a href="/services">Explore our services</a> or <a href="/blog">visit the blog</a>.</p>')));
 await writeFile(path.join(out,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: ' + site + '/sitemap.xml\n');
-const urls=[...new Set(['/','/services','/contact',...Object.keys(info),...collections.flatMap(g=>['/' + g.slug,...(library.get(g.slug)||[]).map(i=>'/' + g.slug + '/' + i.slug)]),'/blog',...blog.map(i=>'/blog/' + i.slug)])];
+const urls=[...new Set(['/','/services','/contact',...Object.keys(info),...collections.flatMap(g=>['/' + g.slug,...(library.get(g.slug)||[]).map(i=>'/' + g.slug + '/' + i.slug)]),'/blog',...blog.filter(i=>i && typeof i.slug === 'string' && i.slug.trim()).map(i=>'/blog/' + i.slug)])];
 const xmlEscape = value => value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&apos;');
 const entries=urls.map(u=>'<url><loc>'+xmlEscape(site+(u==='/'?'/':u+'/'))+'</loc></url>').join('');
 await writeFile(path.join(out,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+entries+'</urlset>\n');
